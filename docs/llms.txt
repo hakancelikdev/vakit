@@ -157,8 +157,8 @@ The ten principles the app is built on, in the app's own words
 - **There should be no ads.** Worship asks for stillness. The app is completely ad-free.
 - **No feature should sit behind a payment.** Worship is everyone's right. There is no locked feature, no privileged tier, no trial period.
 - **Everyone should be able to use it.** Someone who cannot read, sees poorly or cannot see at all should use it with ease: screen reader, large type, high contrast, content you can listen to.
-- **It should be correct.** A prayer time cannot be "about right". The Diyanet, Umm Al-Qura, Singapore and Moonsighting methods are verified against the calendars published by the authorities behind them; we are working to verify the others too. Every text carrying a ruling rests on an official source and names it.
-- **It should work anywhere in the world.** In the north where the sun does not set for days, at the equator, on a journey — it still gives the right time. "We have no users there" is not a reason.
+- **It should be correct.** For a prayer time, "about right" is not good enough for us. The Diyanet, Umm Al-Qura, Singapore and Moonsighting methods are verified against the calendars published by the authorities behind them; we are working to verify the others too. Every text carrying a ruling rests on an official source and names it.
+- **It should work anywhere in the world.** In the north where the sun does not set for days, at the equator, on a journey — it still gives the times, and says so plainly where a time has to be estimated. "We have no users there" is not a reason.
 - **It should not ask who you are.** No account is required; your name, e-mail and phone are never asked. Your worship records sync in your own iCloud space; your data is never sold or used for ads.
 - **It should not overwhelm you.** No flood of notifications, no streak pressure, no badge race. It steps aside when you don't need it.
 - **It should speak everyone's language.** It speaks 25 languages, right-to-left ones included. Muslims are everywhere; so should the app be.
@@ -199,4 +199,4 @@ The home page exists in every interface language:
 - [Terms of use](https://vakit.hakancelik.dev/en/terms.html) ([Turkish](https://vakit.hakancelik.dev/terms.html))
 - [Website source](https://github.com/hakancelikdev/vakit)
 
-Last updated: 2026-11-25
+Last updated: 2026-11-30

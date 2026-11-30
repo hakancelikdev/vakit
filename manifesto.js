@@ -32,12 +32,12 @@ module.exports = {
       {
         "id": "correct",
         "title": "Doğru olmalı",
-        "body": "Namaz vakti \"yaklaşık\" olamaz. Diyanet, Umm Al-Qura, Singapur ve Moonsighting yöntemleri, yöntemi yayımlayan kurumun kendi takvimiyle karşılaştırılarak doğrulanır; diğer yöntemleri de doğrulamak için çalışıyoruz. Hüküm içeren her metin resmî kaynağa dayanır ve kaynağı yazılır."
+        "body": "Namaz vaktinde \"yaklaşık\" bizim için yeterli değildir. Diyanet, Umm Al-Qura, Singapur ve Moonsighting yöntemleri, yöntemi yayımlayan kurumun kendi takvimiyle karşılaştırılarak doğrulanır; diğer yöntemleri de doğrulamak için çalışıyoruz. Hüküm içeren her metin resmî kaynağa dayanır ve kaynağı yazılır."
       },
       {
         "id": "worldwide",
         "title": "Dünyanın her yerinde çalışmalı",
-        "body": "Güneşin günlerce batmadığı kuzeyde de, ekvatorda da, yolculukta da doğru vakti verir. \"Orada kullanıcımız yok\" bir gerekçe değildir."
+        "body": "Güneşin günlerce batmadığı kuzeyde de, ekvatorda da, yolculukta da vakti verir; vaktin takdirle belirlendiği yerde bunu açıkça söyler. \"Orada kullanıcımız yok\" bir gerekçe değildir."
       },
       {
         "id": "privacy",
@@ -88,12 +88,12 @@ module.exports = {
       {
         "id": "correct",
         "title": "It should be correct",
-        "body": "A prayer time cannot be \"about right\". The Diyanet, Umm Al-Qura, Singapore and Moonsighting methods are verified against the calendars published by the authorities behind them; we are working to verify the others too. Every text carrying a ruling rests on an official source and names it."
+        "body": "For a prayer time, \"about right\" is not good enough for us. The Diyanet, Umm Al-Qura, Singapore and Moonsighting methods are verified against the calendars published by the authorities behind them; we are working to verify the others too. Every text carrying a ruling rests on an official source and names it."
       },
       {
         "id": "worldwide",
         "title": "It should work anywhere in the world",
-        "body": "In the north where the sun does not set for days, at the equator, on a journey — it still gives the right time. \"We have no users there\" is not a reason."
+        "body": "In the north where the sun does not set for days, at the equator, on a journey — it still gives the times, and says so plainly where a time has to be estimated. \"We have no users there\" is not a reason."
       },
       {
         "id": "privacy",
@@ -144,12 +144,12 @@ module.exports = {
       {
         "id": "correct",
         "title": "ينبغي أن يكون صحيحًا",
-        "body": "وقت الصلاة لا يكون \"تقريبيًا\". تُتحقَّق طرق رئاسة الشؤون الدينية وأم القرى وسنغافورة ولجنة تحري الهلال بمقارنتها بالتقاويم التي تنشرها الجهات المسؤولة عنها، ونعمل على التحقق من الطرق الأخرى أيضًا. وكل نص يحمل حكمًا يستند إلى مصدر رسمي ويُذكر مصدره."
+        "body": "في وقت الصلاة، \"التقريبي\" لا يكفينا. تُتحقَّق طرق رئاسة الشؤون الدينية وأم القرى وسنغافورة ولجنة تحري الهلال بمقارنتها بالتقاويم التي تنشرها الجهات المسؤولة عنها، ونعمل على التحقق من الطرق الأخرى أيضًا. وكل نص يحمل حكمًا يستند إلى مصدر رسمي ويُذكر مصدره."
       },
       {
         "id": "worldwide",
         "title": "ينبغي أن يعمل في كل بقاع الأرض",
-        "body": "في الشمال حيث لا تغيب الشمس أيامًا، وعند خط الاستواء، وفي السفر أيضًا يعطي الوقت الصحيح. \"لا مستخدمين لنا هناك\" ليس عذرًا."
+        "body": "في الشمال حيث لا تغيب الشمس أيامًا، وعند خط الاستواء، وفي السفر أيضًا يعطي الوقت؛ ويصرّح بذلك حيث يُحدَّد الوقت بالتقدير. \"لا مستخدمين لنا هناك\" ليس عذرًا."
       },
       {
         "id": "privacy",
@@ -200,12 +200,12 @@ module.exports = {
       {
         "id": "correct",
         "title": "Doğru olmalıdır",
-        "body": "Namaz vaxtı \"təxmini\" ola bilməz. Diyanət, Ümmül-Qura, Sinqapur və Hilal Müşahidə Komitəsi metodları onlara cavabdeh qurumların dərc etdiyi təqvimlərlə tutuşdurularaq yoxlanılır; digərlərini də yoxlamaq üçün çalışırıq. Hökm daşıyan hər mətn rəsmi mənbəyə söykənir və mənbəyi yazılır."
+        "body": "Namaz vaxtında \"təxmini\" bizim üçün kifayət deyil. Diyanət, Ümmül-Qura, Sinqapur və Hilal Müşahidə Komitəsi metodları onlara cavabdeh qurumların dərc etdiyi təqvimlərlə tutuşdurularaq yoxlanılır; digərlərini də yoxlamaq üçün çalışırıq. Hökm daşıyan hər mətn rəsmi mənbəyə söykənir və mənbəyi yazılır."
       },
       {
         "id": "worldwide",
         "title": "Dünyanın hər yerində işləməlidir",
-        "body": "Günəşin günlərlə batmadığı şimalda da, ekvatorda da, səfərdə də doğru vaxtı verir. \"Orada istifadəçimiz yoxdur\" bəhanə deyil."
+        "body": "Günəşin günlərlə batmadığı şimalda da, ekvatorda da, səfərdə də vaxtı verir; vaxtın təqdirlə müəyyən edildiyi yerdə bunu açıq deyir. \"Orada istifadəçimiz yoxdur\" bəhanə deyil."
       },
       {
         "id": "privacy",
@@ -256,12 +256,12 @@ module.exports = {
       {
         "id": "correct",
         "title": "সঠিক হওয়া উচিত",
-        "body": "নামাজের সময় \"আনুমানিক\" হতে পারে না। দিয়ানেত, উম্মুল কুরা, সিঙ্গাপুর ও মুনসাইটিং পদ্ধতিগুলো সেগুলোর পেছনের কর্তৃপক্ষের প্রকাশিত পঞ্জিকার সঙ্গে মিলিয়ে যাচাই করা হয়েছে; বাকিগুলো যাচাই করতেও আমরা কাজ করছি। বিধান বহনকারী প্রতিটি লেখা সরকারি উৎসে দাঁড়ায় এবং উৎস লেখা থাকে।"
+        "body": "নামাজের সময়ের ক্ষেত্রে \"আনুমানিক\" আমাদের কাছে যথেষ্ট নয়। দিয়ানেত, উম্মুল কুরা, সিঙ্গাপুর ও মুনসাইটিং পদ্ধতিগুলো সেগুলোর পেছনের কর্তৃপক্ষের প্রকাশিত পঞ্জিকার সঙ্গে মিলিয়ে যাচাই করা হয়েছে; বাকিগুলো যাচাই করতেও আমরা কাজ করছি। বিধান বহনকারী প্রতিটি লেখা সরকারি উৎসে দাঁড়ায় এবং উৎস লেখা থাকে।"
       },
       {
         "id": "worldwide",
         "title": "পৃথিবীর সব জায়গায় কাজ করা উচিত",
-        "body": "যে উত্তরে সূর্য দিনের পর দিন ডোবে না সেখানেও, বিষুবরেখায়ও, সফরেও সঠিক সময় দেয়। \"ওখানে আমাদের ব্যবহারকারী নেই\" কোনো কারণ নয়।"
+        "body": "যে উত্তরে সূর্য দিনের পর দিন ডোবে না সেখানেও, বিষুবরেখায়ও, সফরেও সময় দেয়; যেখানে সময় অনুমান করে নির্ধারণ করতে হয়, সেখানে তা স্পষ্ট করে জানায়। \"ওখানে আমাদের ব্যবহারকারী নেই\" কোনো কারণ নয়।"
       },
       {
         "id": "privacy",
@@ -312,12 +312,12 @@ module.exports = {
       {
         "id": "correct",
         "title": "Den bør være korrekt",
-        "body": "En bedetid kan ikke være \"cirka\". Metoderne fra Diyanet, Umm Al-Qura, Singapore og Moonsighting-komitéen er efterprøvet mod de kalendere, som myndighederne bag dem udgiver; vi arbejder på også at efterprøve de øvrige. Enhver tekst med en afgørelse hviler på en officiel kilde, som nævnes."
+        "body": "For en bedetid er \"cirka\" ikke godt nok for os. Metoderne fra Diyanet, Umm Al-Qura, Singapore og Moonsighting-komitéen er efterprøvet mod de kalendere, som myndighederne bag dem udgiver; vi arbejder på også at efterprøve de øvrige. Enhver tekst med en afgørelse hviler på en officiel kilde, som nævnes."
       },
       {
         "id": "worldwide",
         "title": "Den bør virke overalt i verden",
-        "body": "Mod nord hvor solen ikke går ned i dagevis, ved ækvator og på rejsen giver den stadig det rigtige tidspunkt. \"Vi har ingen brugere der\" er ikke en grund."
+        "body": "Mod nord hvor solen ikke går ned i dagevis, ved ækvator og på rejsen giver den stadig tiderne; hvor en tid må anslås, siger den det åbent. \"Vi har ingen brugere der\" er ikke en grund."
       },
       {
         "id": "privacy",
@@ -368,12 +368,12 @@ module.exports = {
       {
         "id": "correct",
         "title": "Sie sollte richtig sein",
-        "body": "Eine Gebetszeit kann nicht \"ungefähr\" sein. Die Methoden Diyanet, Umm al-Qura, Singapur und Moonsighting werden mit den Kalendern abgeglichen, die die dahinterstehenden Stellen veröffentlichen; an der Prüfung der übrigen arbeiten wir. Jeder Text mit einer Rechtsauskunft stützt sich auf eine offizielle Quelle und nennt sie."
+        "body": "Bei einer Gebetszeit reicht uns \"ungefähr\" nicht. Die Methoden Diyanet, Umm al-Qura, Singapur und Moonsighting werden mit den Kalendern abgeglichen, die die dahinterstehenden Stellen veröffentlichen; an der Prüfung der übrigen arbeiten wir. Jeder Text mit einer Rechtsauskunft stützt sich auf eine offizielle Quelle und nennt sie."
       },
       {
         "id": "worldwide",
         "title": "Sie sollte überall auf der Welt funktionieren",
-        "body": "Im Norden, wo die Sonne tagelang nicht untergeht, am Äquator und unterwegs nennt sie weiterhin die richtige Zeit. \"Dort haben wir keine Nutzer\" ist kein Grund."
+        "body": "Im Norden, wo die Sonne tagelang nicht untergeht, am Äquator und unterwegs nennt sie weiterhin die Zeiten; wo eine Zeit geschätzt werden muss, sagt sie das offen. \"Dort haben wir keine Nutzer\" ist kein Grund."
       },
       {
         "id": "privacy",
@@ -424,12 +424,12 @@ module.exports = {
       {
         "id": "correct",
         "title": "Debería ser exacta",
-        "body": "Un tiempo de oración no puede ser \"aproximado\". Los métodos Diyanet, Umm al-Qura, Singapur y Moonsighting se verifican con los calendarios publicados por las autoridades que los respaldan; trabajamos para verificar también los demás. Todo texto con un dictamen se apoya en una fuente oficial y la cita."
+        "body": "En un tiempo de oración, \"aproximado\" no nos basta. Los métodos Diyanet, Umm al-Qura, Singapur y Moonsighting se verifican con los calendarios publicados por las autoridades que los respaldan; trabajamos para verificar también los demás. Todo texto con un dictamen se apoya en una fuente oficial y la cita."
       },
       {
         "id": "worldwide",
         "title": "Debería funcionar en cualquier parte del mundo",
-        "body": "En el norte donde el sol no se pone durante días, en el ecuador y de viaje sigue dando la hora correcta. \"Allí no tenemos usuarios\" no es una razón."
+        "body": "En el norte donde el sol no se pone durante días, en el ecuador y de viaje sigue dando la hora, y lo dice con claridad allí donde la hora tiene que estimarse. \"Allí no tenemos usuarios\" no es una razón."
       },
       {
         "id": "privacy",
@@ -480,12 +480,12 @@ module.exports = {
       {
         "id": "correct",
         "title": "باید درست باشد",
-        "body": "وقت نماز «تقریبی» نمی‌شود. روش‌های دیانت، ام‌القری، سنگاپور و کمیته رؤیت هلال با تقویم‌هایی سنجیده می‌شوند که مرجع هر کدام منتشر کرده است؛ برای سنجش روش‌های دیگر هم کار می‌کنیم. هر متنی که حکمی دارد بر منبع رسمی تکیه می‌کند و منبعش نوشته می‌شود."
+        "body": "در وقت نماز، «تقریبی» برای ما بس نیست. روش‌های دیانت، ام‌القری، سنگاپور و کمیته رؤیت هلال با تقویم‌هایی سنجیده می‌شوند که مرجع هر کدام منتشر کرده است؛ برای سنجش روش‌های دیگر هم کار می‌کنیم. هر متنی که حکمی دارد بر منبع رسمی تکیه می‌کند و منبعش نوشته می‌شود."
       },
       {
         "id": "worldwide",
         "title": "باید در هر جای جهان کار کند",
-        "body": "در شمالی که خورشید روزها غروب نمی‌کند، در خط استوا و در سفر هم وقت درست را می‌دهد. «آنجا کاربری نداریم» دلیل نیست."
+        "body": "در شمالی که خورشید روزها غروب نمی‌کند، در خط استوا و در سفر هم وقت را می‌دهد؛ و هر جا وقت با تقدیر تعیین می‌شود، این را آشکارا می‌گوید. «آنجا کاربری نداریم» دلیل نیست."
       },
       {
         "id": "privacy",
@@ -536,12 +536,12 @@ module.exports = {
       {
         "id": "correct",
         "title": "Ngal foti wonde goonga",
-        "body": "Waktu juulde wonataa \"ɗoon-ɗoon\". Peeje Diyanet, Umm Al-Qura, Singapore e Moonsighting ina ƴeewndaa e jantooje ɗe laamuuji ɗi ɗee peeje iwri yaltini; hiɗen golla ngam ƴeewndude goɗɗe ɗee kadi. Kala binndi jogiiɗi ñaawoore ina tuugnoo e ɓernde laamu, ɓernde mum ina windee."
+        "body": "E waktu juulde, \"ɗoon-ɗoon\" yonaani min. Peeje Diyanet, Umm Al-Qura, Singapore e Moonsighting ina ƴeewndaa e jantooje ɗe laamuuji ɗi ɗee peeje iwri yaltini; hiɗen golla ngam ƴeewndude goɗɗe ɗee kadi. Kala binndi jogiiɗi ñaawoore ina tuugnoo e ɓernde laamu, ɓernde mum ina windee."
       },
       {
         "id": "worldwide",
         "title": "Ngal foti gollaade nokku kala e aduna",
-        "body": "To rewo ɗo naange ngen mutataa balɗe keewɗe, to hakkunde leydi, e nder njillu kadi ngal ina hokka waktu goonga. \"Alaa en jeyaaɓe ɗoon\" wonaa sabaabu."
+        "body": "To rewo ɗo naange ngen mutataa balɗe keewɗe, to hakkunde leydi, e nder njillu kadi ngal ina hokka waktu; ɗo waktu on woni hisaabu tan, ngal ina wiya ɗum ko laaɓi. \"Alaa en jeyaaɓe ɗoon\" wonaa sabaabu."
       },
       {
         "id": "privacy",
@@ -592,12 +592,12 @@ module.exports = {
       {
         "id": "correct",
         "title": "Elle devrait être juste",
-        "body": "Une heure de prière ne peut pas être « approximative ». Les méthodes Diyanet, Umm Al-Qura, Singapour et Moonsighting sont vérifiées avec les calendriers publiés par les autorités dont elles émanent ; nous travaillons à vérifier aussi les autres. Tout texte portant un avis s'appuie sur une source officielle et la cite."
+        "body": "Pour une heure de prière, « approximatif » ne nous suffit pas. Les méthodes Diyanet, Umm Al-Qura, Singapour et Moonsighting sont vérifiées avec les calendriers publiés par les autorités dont elles émanent ; nous travaillons à vérifier aussi les autres. Tout texte portant un avis s'appuie sur une source officielle et la cite."
       },
       {
         "id": "worldwide",
         "title": "Elle devrait fonctionner partout dans le monde",
-        "body": "Au nord où le soleil ne se couche pas pendant des jours, à l'équateur et en voyage, elle donne toujours l'heure juste. « Nous n'avons pas d'utilisateurs là-bas » n'est pas une raison."
+        "body": "Au nord où le soleil ne se couche pas pendant des jours, à l'équateur et en voyage, elle donne toujours les heures ; là où une heure doit être estimée, elle le dit clairement. « Nous n'avons pas d'utilisateurs là-bas » n'est pas une raison."
       },
       {
         "id": "privacy",
@@ -648,12 +648,12 @@ module.exports = {
       {
         "id": "correct",
         "title": "सही होना चाहिए",
-        "body": "नमाज़ का वक़्त \"लगभग\" नहीं हो सकता। दियानत, उम्मुल क़ुरा, सिंगापुर और मूनसाइटिंग विधियाँ उनके पीछे की संस्थाओं के प्रकाशित कैलेंडरों से मिलाकर जाँची गई हैं; बाक़ी विधियों को भी जाँचने पर हम काम कर रहे हैं। हुक्म वाला हर मतन आधिकारिक स्रोत पर टिका है और स्रोत लिखा जाता है।"
+        "body": "नमाज़ के वक़्त में \"लगभग\" हमारे लिए काफ़ी नहीं। दियानत, उम्मुल क़ुरा, सिंगापुर और मूनसाइटिंग विधियाँ उनके पीछे की संस्थाओं के प्रकाशित कैलेंडरों से मिलाकर जाँची गई हैं; बाक़ी विधियों को भी जाँचने पर हम काम कर रहे हैं। हुक्म वाला हर मतन आधिकारिक स्रोत पर टिका है और स्रोत लिखा जाता है।"
       },
       {
         "id": "worldwide",
         "title": "दुनिया में हर जगह चलना चाहिए",
-        "body": "जहाँ उत्तर में सूरज कई दिन नहीं डूबता, भूमध्य रेखा पर और सफ़र में भी सही वक़्त देता है। \"वहाँ हमारे उपयोगकर्ता नहीं हैं\" कोई वजह नहीं।"
+        "body": "जहाँ उत्तर में सूरज कई दिन नहीं डूबता, भूमध्य रेखा पर और सफ़र में भी वक़्त देता है; जहाँ वक़्त अंदाज़े से तय करना पड़ता है, वहाँ यह साफ़ बताता है। \"वहाँ हमारे उपयोगकर्ता नहीं हैं\" कोई वजह नहीं।"
       },
       {
         "id": "privacy",
@@ -704,12 +704,12 @@ module.exports = {
       {
         "id": "correct",
         "title": "Harus benar",
-        "body": "Waktu salat tidak boleh \"kira-kira\". Metode Diyanet, Umm Al-Qura, Singapura, dan Moonsighting diverifikasi dengan kalender yang diterbitkan otoritas di baliknya; kami sedang berupaya memverifikasi metode lainnya juga. Setiap teks yang memuat hukum bersandar pada sumber resmi dan sumbernya dicantumkan."
+        "body": "Untuk waktu salat, \"kira-kira\" belum cukup bagi kami. Metode Diyanet, Umm Al-Qura, Singapura, dan Moonsighting diverifikasi dengan kalender yang diterbitkan otoritas di baliknya; kami sedang berupaya memverifikasi metode lainnya juga. Setiap teks yang memuat hukum bersandar pada sumber resmi dan sumbernya dicantumkan."
       },
       {
         "id": "worldwide",
         "title": "Harus bekerja di mana pun di dunia",
-        "body": "Di utara tempat matahari tak terbenam berhari-hari, di khatulistiwa, dan dalam perjalanan pun tetap memberi waktu yang benar. \"Di sana kami tidak punya pengguna\" bukan alasan."
+        "body": "Di utara tempat matahari tak terbenam berhari-hari, di khatulistiwa, dan dalam perjalanan pun tetap memberi waktunya; di tempat yang waktunya harus diperkirakan, hal itu dinyatakan dengan jelas. \"Di sana kami tidak punya pengguna\" bukan alasan."
       },
       {
         "id": "privacy",
@@ -760,12 +760,12 @@ module.exports = {
       {
         "id": "correct",
         "title": "Dovrebbe essere esatta",
-        "body": "Un orario di preghiera non può essere \"circa\". I metodi Diyanet, Umm Al-Qura, Singapore e Moonsighting sono verificati con i calendari pubblicati dalle autorità che li definiscono; stiamo lavorando per verificare anche gli altri. Ogni testo che porta un responso si appoggia a una fonte ufficiale e la cita."
+        "body": "Per un orario di preghiera, \"circa\" a noi non basta. I metodi Diyanet, Umm Al-Qura, Singapore e Moonsighting sono verificati con i calendari pubblicati dalle autorità che li definiscono; stiamo lavorando per verificare anche gli altri. Ogni testo che porta un responso si appoggia a una fonte ufficiale e la cita."
       },
       {
         "id": "worldwide",
         "title": "Dovrebbe funzionare ovunque nel mondo",
-        "body": "Al nord dove il sole non tramonta per giorni, all'equatore e in viaggio continua a dare l'ora giusta. \"Lì non abbiamo utenti\" non è una ragione."
+        "body": "Al nord dove il sole non tramonta per giorni, all'equatore e in viaggio continua a dare gli orari; dove un orario va stimato, lo dice apertamente. \"Lì non abbiamo utenti\" non è una ragione."
       },
       {
         "id": "privacy",
@@ -816,12 +816,12 @@ module.exports = {
       {
         "id": "correct",
         "title": "正しくあるべきだ",
-        "body": "礼拝時刻に「およそ」はありません。宗務庁、ウンム・アル＝クラー、シンガポール、月観測委員会の方式は、それぞれを定めた機関が公表するカレンダーと照合して検証しています。ほかの方式の検証も進めています。判断を含む文はすべて公式の典拠にもとづき、その典拠を明記します。"
+        "body": "礼拝時刻の「およそ」は、私たちには十分ではありません。宗務庁、ウンム・アル＝クラー、シンガポール、月観測委員会の方式は、それぞれを定めた機関が公表するカレンダーと照合して検証しています。ほかの方式の検証も進めています。判断を含む文はすべて公式の典拠にもとづき、その典拠を明記します。"
       },
       {
         "id": "worldwide",
         "title": "世界のどこでも動くべきだ",
-        "body": "太陽が何日も沈まない北でも、赤道でも、旅先でも正しい時刻を示します。「そこに利用者がいない」は理由になりません。"
+        "body": "太陽が何日も沈まない北でも、赤道でも、旅先でも時刻を示し、時刻を推定で定めるほかない場所では、そのことをはっきり伝えます。「そこに利用者がいない」は理由になりません。"
       },
       {
         "id": "privacy",
@@ -872,12 +872,12 @@ module.exports = {
       {
         "id": "correct",
         "title": "Mesti tepat",
-        "body": "Waktu solat tidak boleh \"lebih kurang\". Kaedah Diyanet, Umm Al-Qura, Singapura dan Moonsighting disahkan dengan takwim yang diterbitkan oleh pihak berkuasa di belakangnya; kami sedang berusaha mengesahkan kaedah lain juga. Setiap teks yang membawa hukum bersandar pada sumber rasmi dan sumbernya dinyatakan."
+        "body": "Bagi waktu solat, \"lebih kurang\" tidak memadai bagi kami. Kaedah Diyanet, Umm Al-Qura, Singapura dan Moonsighting disahkan dengan takwim yang diterbitkan oleh pihak berkuasa di belakangnya; kami sedang berusaha mengesahkan kaedah lain juga. Setiap teks yang membawa hukum bersandar pada sumber rasmi dan sumbernya dinyatakan."
       },
       {
         "id": "worldwide",
         "title": "Mesti berfungsi di mana-mana di dunia",
-        "body": "Di utara tempat matahari tidak terbenam berhari-hari, di khatulistiwa dan dalam perjalanan pun ia tetap memberi waktu yang betul. \"Kami tiada pengguna di sana\" bukan alasan."
+        "body": "Di utara tempat matahari tidak terbenam berhari-hari, di khatulistiwa dan dalam perjalanan pun ia tetap memberi waktunya; di tempat yang waktunya perlu dianggarkan, ia menyatakannya dengan jelas. \"Kami tiada pengguna di sana\" bukan alasan."
       },
       {
         "id": "privacy",
@@ -928,12 +928,12 @@ module.exports = {
       {
         "id": "correct",
         "title": "Ze hoort te kloppen",
-        "body": "Een gebedstijd kan niet \"ongeveer\" kloppen. De methoden van Diyanet, Umm Al-Qura, Singapore en Moonsighting worden getoetst aan de kalenders die de bijbehorende instanties publiceren; aan de toetsing van de andere werken we nog. Elke tekst met een uitspraak steunt op een officiële bron en noemt die."
+        "body": "Bij een gebedstijd is \"ongeveer\" voor ons niet goed genoeg. De methoden van Diyanet, Umm Al-Qura, Singapore en Moonsighting worden getoetst aan de kalenders die de bijbehorende instanties publiceren; aan de toetsing van de andere werken we nog. Elke tekst met een uitspraak steunt op een officiële bron en noemt die."
       },
       {
         "id": "worldwide",
         "title": "Ze hoort overal ter wereld te werken",
-        "body": "In het noorden waar de zon dagenlang niet ondergaat, op de evenaar en onderweg geeft ze nog steeds de juiste tijd. \"Daar hebben we geen gebruikers\" is geen reden."
+        "body": "In het noorden waar de zon dagenlang niet ondergaat, op de evenaar en onderweg geeft ze nog steeds de tijden; waar een tijd geschat moet worden, zegt ze dat duidelijk. \"Daar hebben we geen gebruikers\" is geen reden."
       },
       {
         "id": "privacy",
@@ -984,12 +984,12 @@ module.exports = {
       {
         "id": "correct",
         "title": "Deve estar certa",
-        "body": "Um horário de oração não pode ser \"por alto\". Os métodos Diyanet, Umm Al-Qura, Singapura e Moonsighting são verificados com os calendários publicados pelas autoridades que os definem; estamos a trabalhar para verificar também os restantes. Todo o texto que traz um parecer assenta numa fonte oficial e cita-a."
+        "body": "Num horário de oração, \"por alto\" não nos basta. Os métodos Diyanet, Umm Al-Qura, Singapura e Moonsighting são verificados com os calendários publicados pelas autoridades que os definem; estamos a trabalhar para verificar também os restantes. Todo o texto que traz um parecer assenta numa fonte oficial e cita-a."
       },
       {
         "id": "worldwide",
         "title": "Deve funcionar em qualquer parte do mundo",
-        "body": "No norte onde o sol não se põe durante dias, no equador e em viagem continua a dar a hora certa. \"Não temos utilizadores ali\" não é uma razão."
+        "body": "No norte onde o sol não se põe durante dias, no equador e em viagem continua a dar a hora, e di-lo claramente onde a hora tem de ser estimada. \"Não temos utilizadores ali\" não é uma razão."
       },
       {
         "id": "privacy",
@@ -1040,12 +1040,12 @@ module.exports = {
       {
         "id": "correct",
         "title": "Оно должно быть точным",
-        "body": "Время молитвы не бывает «примерным». Методы Диянета, Умм аль-Кура, Сингапура и Комитета наблюдения за Луной сверяются с календарями, которые публикуют стоящие за ними органы; над проверкой остальных мы тоже работаем. Каждый текст с религиозным заключением опирается на официальный источник и называет его."
+        "body": "Для времени молитвы «примерно» нам недостаточно. Методы Диянета, Умм аль-Кура, Сингапура и Комитета наблюдения за Луной сверяются с календарями, которые публикуют стоящие за ними органы; над проверкой остальных мы тоже работаем. Каждый текст с религиозным заключением опирается на официальный источник и называет его."
       },
       {
         "id": "worldwide",
         "title": "Оно должно работать в любой точке мира",
-        "body": "На севере, где солнце не заходит сутками, на экваторе и в пути оно всё равно даёт верное время. «Там у нас нет пользователей» — не причина."
+        "body": "На севере, где солнце не заходит сутками, на экваторе и в пути оно всё равно даёт время и прямо говорит, где время приходится оценивать. «Там у нас нет пользователей» — не причина."
       },
       {
         "id": "privacy",
@@ -1096,12 +1096,12 @@ module.exports = {
       {
         "id": "correct",
         "title": "Duhet të jetë i saktë",
-        "body": "Koha e namazit nuk mund të jetë \"përafërsisht\". Metodat e Diyanet-it, Umm Al-Qura-s, Singaporit dhe Moonsighting Committee verifikohen me kalendarët e botuar nga autoritetet që qëndrojnë pas tyre; po punojmë që t'i verifikojmë edhe të tjerat. Çdo tekst që mbart një vendim mbështetet në burim zyrtar dhe e përmend atë."
+        "body": "Për kohën e namazit, \"përafërsisht\" nuk na mjafton. Metodat e Diyanet-it, Umm Al-Qura-s, Singaporit dhe Moonsighting Committee verifikohen me kalendarët e botuar nga autoritetet që qëndrojnë pas tyre; po punojmë që t'i verifikojmë edhe të tjerat. Çdo tekst që mbart një vendim mbështetet në burim zyrtar dhe e përmend atë."
       },
       {
         "id": "worldwide",
         "title": "Duhet të punojë kudo në botë",
-        "body": "Në veri ku dielli nuk perëndon me ditë, në ekuator dhe në udhëtim jep prapë kohën e saktë. \"Atje nuk kemi përdorues\" nuk është arsye."
+        "body": "Në veri ku dielli nuk perëndon me ditë, në ekuator dhe në udhëtim e jep prapë kohën, dhe e thotë hapur aty ku koha duhet përcaktuar me vlerësim. \"Atje nuk kemi përdorues\" nuk është arsye."
       },
       {
         "id": "privacy",
@@ -1152,12 +1152,12 @@ module.exports = {
       {
         "id": "correct",
         "title": "Inapaswa kuwa sahihi",
-        "body": "Wakati wa swala hauwezi kuwa \"takriban\". Njia za Diyanet, Umm Al-Qura, Singapore na Moonsighting zimethibitishwa kwa kalenda zilizochapishwa na mamlaka zinazozisimamia; tunafanya kazi kuthibitisha nyingine pia. Kila maandishi yenye hukumu hutegemea chanzo rasmi na chanzo hutajwa."
+        "body": "Kwa wakati wa swala, \"takriban\" haitutoshi. Njia za Diyanet, Umm Al-Qura, Singapore na Moonsighting zimethibitishwa kwa kalenda zilizochapishwa na mamlaka zinazozisimamia; tunafanya kazi kuthibitisha nyingine pia. Kila maandishi yenye hukumu hutegemea chanzo rasmi na chanzo hutajwa."
       },
       {
         "id": "worldwide",
         "title": "Inapaswa kufanya kazi kila mahali duniani",
-        "body": "Kaskazini ambako jua halitui kwa siku nyingi, kwenye ikweta na safarini pia hutoa wakati sahihi. \"Hatuna watumiaji huko\" si sababu."
+        "body": "Kaskazini ambako jua halitui kwa siku nyingi, kwenye ikweta na safarini pia hutoa nyakati; na pale ambapo wakati ni wa makadirio, husema hivyo waziwazi. \"Hatuna watumiaji huko\" si sababu."
       },
       {
         "id": "privacy",
@@ -1208,12 +1208,12 @@ module.exports = {
       {
         "id": "correct",
         "title": "ต้องถูกต้อง",
-        "body": "เวลาละหมาดจะ \"ประมาณ\" ไม่ได้ วิธีของกรมกิจการศาสนาตุรกี อุมมุลกุรอ สิงคโปร์ และคณะกรรมการดูดวงจันทร์ ได้รับการตรวจสอบกับปฏิทินที่หน่วยงานเจ้าของวิธีเผยแพร่ และเรากำลังทำงานเพื่อตรวจสอบวิธีอื่น ๆ ด้วย ทุกข้อความที่มีข้อวินิจฉัยอ้างอิงแหล่งที่มาอย่างเป็นทางการพร้อมระบุแหล่งที่มา"
+        "body": "สำหรับเวลาละหมาด \"ประมาณ\" ยังไม่พอสำหรับเรา วิธีของกรมกิจการศาสนาตุรกี อุมมุลกุรอ สิงคโปร์ และคณะกรรมการดูดวงจันทร์ ได้รับการตรวจสอบกับปฏิทินที่หน่วยงานเจ้าของวิธีเผยแพร่ และเรากำลังทำงานเพื่อตรวจสอบวิธีอื่น ๆ ด้วย ทุกข้อความที่มีข้อวินิจฉัยอ้างอิงแหล่งที่มาอย่างเป็นทางการพร้อมระบุแหล่งที่มา"
       },
       {
         "id": "worldwide",
         "title": "ต้องใช้งานได้ทุกที่ในโลก",
-        "body": "ทางเหนือที่ดวงอาทิตย์ไม่ตกหลายวัน ที่เส้นศูนย์สูตร และระหว่างเดินทาง ก็ยังบอกเวลาที่ถูกต้อง \"ที่นั่นเราไม่มีผู้ใช้\" ไม่ใช่เหตุผล"
+        "body": "ทางเหนือที่ดวงอาทิตย์ไม่ตกหลายวัน ที่เส้นศูนย์สูตร และระหว่างเดินทาง ก็ยังบอกเวลา และบอกอย่างชัดเจนในที่ที่เวลาต้องกำหนดด้วยการประมาณ \"ที่นั่นเราไม่มีผู้ใช้\" ไม่ใช่เหตุผล"
       },
       {
         "id": "privacy",
@@ -1264,12 +1264,12 @@ module.exports = {
       {
         "id": "correct",
         "title": "توغرا بولۇشى كېرەك",
-        "body": "ناماز ۋاقتى «تەخمىنەن» بولالمايدۇ. Diyanet، ئۇممۇل قۇرا، سىنگاپور ۋە ھىلال كۆزىتىش كومىتېتى ئۇسۇللىرى مەسئۇل ئورگانلىرى ئېلان قىلغان كالېندارلار بىلەن سېلىشتۇرۇپ دەلىللىنىدۇ؛ باشقا ئۇسۇللارنى دەلىللەش ئۈچۈنمۇ ئىشلەۋاتىمىز. ھۆكۈم بار ھەر بىر تېكىست رەسمىي مەنبەگە ئاساسلىنىدۇ ۋە مەنبەسى يېزىلىدۇ."
+        "body": "ناماز ۋاقتىدا «تەخمىنەن» بىز ئۈچۈن يېتەرلىك ئەمەس. Diyanet، ئۇممۇل قۇرا، سىنگاپور ۋە ھىلال كۆزىتىش كومىتېتى ئۇسۇللىرى مەسئۇل ئورگانلىرى ئېلان قىلغان كالېندارلار بىلەن سېلىشتۇرۇپ دەلىللىنىدۇ؛ باشقا ئۇسۇللارنى دەلىللەش ئۈچۈنمۇ ئىشلەۋاتىمىز. ھۆكۈم بار ھەر بىر تېكىست رەسمىي مەنبەگە ئاساسلىنىدۇ ۋە مەنبەسى يېزىلىدۇ."
       },
       {
         "id": "worldwide",
         "title": "دۇنيانىڭ ھەممە يېرىدە ئىشلىشى كېرەك",
-        "body": "قۇياش كۈنلەپ پاتمايدىغان شىمالدىمۇ، ئېكۋاتوردىمۇ، سەپەردىمۇ توغرا ۋاقىتنى بېرىدۇ. «ئۇ يەردە ئىشلەتكۈچىمىز يوق» دېگەن سەۋەب بولالمايدۇ."
+        "body": "قۇياش كۈنلەپ پاتمايدىغان شىمالدىمۇ، ئېكۋاتوردىمۇ، سەپەردىمۇ ۋاقىتنى بېرىدۇ؛ ۋاقىت مۆلچەر بىلەن بەلگىلىنىدىغان يەردە بۇنى ئوچۇق ئېيتىدۇ. «ئۇ يەردە ئىشلەتكۈچىمىز يوق» دېگەن سەۋەب بولالمايدۇ."
       },
       {
         "id": "privacy",
@@ -1320,12 +1320,12 @@ module.exports = {
       {
         "id": "correct",
         "title": "درست ہونی چاہیے",
-        "body": "نماز کا وقت \"تقریباً\" نہیں ہو سکتا۔ دیانت، ام القریٰ، سنگاپور اور رویتِ ہلال کمیٹی کے طریقے ان کے ذمہ دار اداروں کی شائع کردہ تقویموں سے جانچے جاتے ہیں؛ باقی طریقوں کی جانچ پر بھی ہم کام کر رہے ہیں۔ حکم رکھنے والا ہر متن سرکاری ماخذ پر قائم ہے اور ماخذ لکھا جاتا ہے۔"
+        "body": "نماز کے وقت میں \"تقریباً\" ہمارے لیے کافی نہیں۔ دیانت، ام القریٰ، سنگاپور اور رویتِ ہلال کمیٹی کے طریقے ان کے ذمہ دار اداروں کی شائع کردہ تقویموں سے جانچے جاتے ہیں؛ باقی طریقوں کی جانچ پر بھی ہم کام کر رہے ہیں۔ حکم رکھنے والا ہر متن سرکاری ماخذ پر قائم ہے اور ماخذ لکھا جاتا ہے۔"
       },
       {
         "id": "worldwide",
         "title": "دنیا میں ہر جگہ کام کرنی چاہیے",
-        "body": "شمال میں جہاں سورج کئی دن نہیں ڈوبتا، خطِ استوا پر اور سفر میں بھی درست وقت دیتی ہے۔ \"وہاں ہمارے صارفین نہیں\" کوئی وجہ نہیں۔"
+        "body": "شمال میں جہاں سورج کئی دن نہیں ڈوبتا، خطِ استوا پر اور سفر میں بھی وقت دیتی ہے؛ اور جہاں وقت اندازے سے طے ہوتا ہے وہاں یہ صاف بتاتی ہے۔ \"وہاں ہمارے صارفین نہیں\" کوئی وجہ نہیں۔"
       },
       {
         "id": "privacy",
@@ -1376,12 +1376,12 @@ module.exports = {
       {
         "id": "correct",
         "title": "必须准确",
-        "body": "礼拜时间不能\"大概\"。宗教事务部、乌姆·库拉、新加坡和观月委员会的方法都已与其背后机构公布的历书核对；其他方法我们也在努力核对。凡涉及教法判断的文字都依据官方来源，并写明出处。"
+        "body": "在礼拜时间上，\"大概\"对我们来说是不够的。宗教事务部、乌姆·库拉、新加坡和观月委员会的方法都已与其背后机构公布的历书核对；其他方法我们也在努力核对。凡涉及教法判断的文字都依据官方来源，并写明出处。"
       },
       {
         "id": "worldwide",
         "title": "应当在世界任何地方都能用",
-        "body": "在太阳数日不落的北方、在赤道、在旅途中，它一样给出正确的时间。\"那里没有我们的用户\"不是理由。"
+        "body": "在太阳数日不落的北方、在赤道、在旅途中，它一样给出时间；在时间须靠估算确定的地方，它会明确说明。\"那里没有我们的用户\"不是理由。"
       },
       {
         "id": "privacy",
