@@ -21,7 +21,7 @@ Checkpoint 2026-12-03 (same filter, 2026-11-26 → 12-01, 6 days) — the jump c
 - "vakit" CTR 0.6% → 2.4% · `/en/` 2.9% · `/ur/` home only 2 impr (its queries likely moved to Urdu city pages — watch)
 - city pages on page 1 with ~0 clicks: en lahore 147 impr pos 15.7, en dubai 126 / 10.8, ms mecca 103 / 10.9, `/th/` 197 / 8.9
 - sitemap 227/244 indexed
-Then shipped (188b4ce): today's times + month table + time-bearing description baked at deploy (VAKIT_NOW, 6-hourly redeploy) and Thai city pages; sitemap resubmitted 2026-12-03 (Request Indexing for /th/wela-lamat/bangkok.html errored twice in GSC).
+Then shipped (188b4ce): today's times + month table + time-bearing description baked at deploy (VAKIT_NOW, 6-hourly redeploy) and Thai city pages; sitemap resubmitted 2026-12-03; indexing requested for /th/wela-lamat/bangkok.html and mecca.html (GSC errored at first, went through on a later try).
 
 **Why:** the change only means something against these numbers.
 **How to apply:** from 2026-12-10 on, compare city-page CTR (Dubai, Lahore, Mecca at pos ~10) against the checkpoint, plus Türkiye position and `/en/` + `/ur/` CTR; check `/th/wela-lamat/` got indexed. Urdu copy was checked by a native speaker (2026-11-25); the Thai copy has not been.
