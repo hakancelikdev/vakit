@@ -352,7 +352,7 @@ for (const lang of Object.keys(CT.CITY_COPY)) {
   });
 }
 for (const lang of Object.keys(CT.CITY_COPY)) {
-  test(`${lang}: Ramazan oruç süreleri sayfası 33 şehirle, listeden bağlı, site haritasında`, () => {
+  test(`${lang}: Ramazan oruç süreleri sayfası tüm şehirlerle, listeden bağlı, site haritasında`, () => {
     const href = `${hubHref(lang)}${CT.CITY_COPY[lang].fastSlug.replace("{year}", "2027")}.html`;
     const p = fs.readFileSync(path.join("docs", href), "utf8");
     assert.strictEqual((p.match(/<tr><td><a /g) || []).length, Object.keys(CT.CITY_PAGES).length, "şehir sayısı");
@@ -362,3 +362,38 @@ for (const lang of Object.keys(CT.CITY_COPY)) {
     assert.ok(SM.includes(`<loc>${C.SITE.origin}${href}</loc>`), "site haritasında yok");
   });
 }
+
+// Deploy anında (VAKIT_NOW, deploy.yml) şehir sayfaları bugünün vakitlerini, ayın tablosunu ve
+// vakitli açıklamayı düz HTML'de taşır — Google'ın sonuçta gösterdiği o. VAKIT_NOW yokken
+// (commit'lenen docs/) hiçbiri yok, böylece CI'ın tazelik karşılaştırması tarihten bağımsız kalır.
+const { spawnSync } = require("child_process");
+const dated = (id, lang, now) => {
+  const r = spawnSync(process.execPath, ["-e", `process.stdout.write(require("./build.js").cityPage(${JSON.stringify(id)}, ${JSON.stringify(lang)}))`], {
+    env: { ...process.env, VAKIT_NOW: now },
+    encoding: "utf8",
+    maxBuffer: 1 << 26,
+  });
+  assert.strictEqual(r.status, 0, r.stderr);
+  return r.stdout;
+};
+for (const lang of Object.keys(CT.CITY_COPY)) {
+  test(`${lang}: VAKIT_NOW ile şehir sayfası bugünün vakitlerini ve ayın tablosunu HTML'de taşır`, () => {
+    const id = Object.keys(CT.CITY_PAGES).find((c) => CT.CITY_PAGES[c].langs.includes(lang));
+    const T = JSON.parse(fs.readFileSync(path.join("cities", "times", `${id}.json`), "utf8"));
+    // 12:00Z her şehirde aynı takvim günü (UTC-5 … UTC+8).
+    const row = T.days.find((d) => d[0] === "2026-12-15");
+    const p = dated(id, lang, "2026-12-15T12:00:00Z");
+    assert.ok(!p.includes("--:--"), "saat bandında yer tutucu kaldı");
+    for (const x of row.slice(4)) assert.ok(p.includes(`<span class="clock-t">${x}</span>`), `bantta ${x} yok`);
+    const desc = p.match(/<meta name="description" content="([^"]*)"/)[1];
+    for (const x of [row[4], row[6], row[8]]) assert.ok(desc.includes(x), `açıklamada ${x} yok`);
+    assert.ok(p.includes('id="month"'), "ay tablosu yok");
+    assert.strictEqual((p.match(/<tr data-date="2026-12-/g) || []).length, 31, "ay tablosu 31 gün değil");
+    assert.ok(p.includes('<tr data-date="2026-12-15" class="today">'), "bugün işaretli değil");
+    assert.ok(!/\{(month|date|fajr|sunrise|dhuhr|asr|maghrib|isha|city|cityIn|year)\}/.test(p), "doldurulmamış yer tutucu");
+  });
+}
+test("VAKIT_NOW olmadan şehir sayfası tarihe bağlı içerik taşımaz (commit'lenen docs/)", () => {
+  const p = fs.readFileSync(path.join("docs", cityHref("dubai", "en")), "utf8");
+  assert.ok(p.includes("--:--") && !p.includes('id="month"') && !p.includes('class="today"'));
+});

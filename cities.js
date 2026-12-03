@@ -50,8 +50,8 @@ const CITY_PAGES = {
   manchester: city(53.4808, -2.2426, 15, ["en", "ur", "tr"], { en: "Manchester", ur: "مانچسٹر", tr: "Manchester" }, { tr: "Manchester'da" }),
   "new-york": city(40.7128, -74.006, 2, ["en", "ur", "ar", "tr"], { en: "New York", ur: "نیویارک", ar: "نيويورك", tr: "New York" }),
   dubai: city(25.2048, 55.2708, 16, ["ar", "en", "ur", "tr"], { ar: "دبي", en: "Dubai", ur: "دبئی", tr: "Dubai" }),
-  mecca: city(21.4225, 39.8262, 4, ["ar", "en", "ur", "tr", "id", "ms"], { ar: "مكة المكرمة", en: "Mecca", ur: "مکہ مکرمہ", tr: "Mekke", id: "Makkah", ms: "Makkah" }),
-  medina: city(24.4672, 39.6024, 4, ["ar", "en", "ur", "tr", "id", "ms"], { ar: "المدينة المنورة", en: "Medina", ur: "مدینہ منورہ", tr: "Medine", id: "Madinah", ms: "Madinah" }),
+  mecca: city(21.4225, 39.8262, 4, ["ar", "en", "ur", "tr", "id", "ms", "th"], { ar: "مكة المكرمة", en: "Mecca", ur: "مکہ مکرمہ", tr: "Mekke", id: "Makkah", ms: "Makkah", th: "มักกะห์" }),
+  medina: city(24.4672, 39.6024, 4, ["ar", "en", "ur", "tr", "id", "ms", "th"], { ar: "المدينة المنورة", en: "Medina", ur: "مدینہ منورہ", tr: "Medine", id: "Madinah", ms: "Madinah", th: "มะดีนะห์" }),
   cairo: city(30.0444, 31.2357, 5, ["ar", "en", "tr"], { ar: "القاهرة", en: "Cairo", tr: "Kahire" }),
   karachi: city(24.8607, 67.0011, 1, ["ur", "en"], { ur: "کراچی", en: "Karachi", tr: "Karaçi" }),
   lahore: city(31.5204, 74.3587, 1, ["ur", "en"], { ur: "لاہور", en: "Lahore", tr: "Lahor" }),
@@ -63,6 +63,10 @@ const CITY_PAGES = {
   pristina: city(42.6629, 21.1655, 13, ["sq", "tr", "en"], { sq: "Prishtina", tr: "Priştine", en: "Pristina" }, { sq: "në Prishtinë" }),
   jakarta: city(-6.2088, 106.8456, 20, ["id", "en"], { id: "Jakarta", en: "Jakarta", tr: "Cakarta" }),
   "kuala-lumpur": city(3.139, 101.6869, 17, ["ms", "en"], { ms: "Kuala Lumpur", en: "Kuala Lumpur", tr: "Kuala Lumpur" }),
+  // Thailand (2026-12-03): /th/ drew Thai "prayer time" queries with nowhere to land. Aladhan has no
+  // Thai method; JAKIM's (Fajr 20°, Isha 18°) is the neighbouring one and the earlier — safer — Fajr.
+  bangkok: city(13.7563, 100.5018, 17, ["th", "en", "tr"], { th: "กรุงเทพฯ", en: "Bangkok", tr: "Bangkok" }),
+  pattani: city(6.8696, 101.2501, 17, ["th", "en"], { th: "ปัตตานี", en: "Pattani", tr: "Pattani" }),
 };
 
 /** Method names; `en` is the fallback for every language. */
@@ -85,14 +89,16 @@ const METHODS = {
   14: { en: "Spiritual Administration of Muslims of Russia", tr: "Rusya Müslümanları Dini İdaresi", ru: "Духовное управление мусульман России" },
   15: { en: "Moonsighting Committee Worldwide" },
   16: { en: "Dubai (UAE)", tr: "Dubai (BAE)", ar: "دبي (الإمارات)", ur: "دبئی (متحدہ عرب امارات)" },
-  17: { en: "JAKIM (Malaysia)", ms: "JAKIM (Jabatan Kemajuan Islam Malaysia)" },
+  17: { en: "JAKIM (Malaysia)", ms: "JAKIM (Jabatan Kemajuan Islam Malaysia)", tr: "JAKIM (Malezya)", th: "JAKIM (มาเลเซีย)" },
   20: { en: "Kemenag (Indonesia)", id: "Kemenag (Kementerian Agama RI)" },
 };
 
 /**
  * Page copy per language. Filled in by build.js: {city}, {cityIn} ("in Berlin",
  * "Berlin'de", "в Москве"), {year}, {deg}, {dir}, {km}, {method}, {start}, {end},
- * {eid}; on the index page {count}. The fast* keys are the Ramadan fasting-hours
+ * {eid}; on the index page {count}. monthH and todayDesc are used only when the deploy
+ * passes VAKIT_NOW (build.js): {month} (monthsNom where months are genitive), {date},
+ * {fajr}, {dhuhr}, {asr}, {maghrib}, {isha}. The fast* keys are the Ramadan fasting-hours
  * page (every city, its first and last day): {start}, {end}, {longest}, {shortest}, {longestH}, {shortestH}. `seg` is the URL folder. Dates are spelled out
  * here (months, days from Sunday, dateLong/dateRow) rather than by Intl: CI builds on
  * another Node, whose locale data names some days differently — the deploy would fail.
@@ -138,6 +144,8 @@ const CITY_COPY = {
     hubH1: "Şehir şehir namaz vakitleri",
     hubLede: "Her şehir için bugünün vakitleri, Ramazan {year} imsakiyesi ve kıble yönü.",
     footLink: "Şehir şehir namaz vakitleri",
+    monthH: "{city} {month} namaz vakitleri",
+    todayDesc: "{city} namaz vakitleri, {date}: İmsak {fajr}, öğle {dhuhr}, ikindi {asr}, akşam {maghrib}, yatsı {isha}. Aylık vakitler, Ramazan {year} imsakiyesi ve kıble yönü.",
   },
   en: {
     durFmt: "{h} h {m} min",
@@ -179,6 +187,8 @@ const CITY_COPY = {
     hubH1: "Prayer times by city",
     hubLede: "Today's times, the Ramadan {year} timetable and the Qibla for each city.",
     footLink: "Prayer times by city",
+    monthH: "{city} prayer times for {month}",
+    todayDesc: "Prayer times in {city} on {date}: Fajr {fajr}, Dhuhr {dhuhr}, Asr {asr}, Maghrib {maghrib}, Isha {isha}. The month's timetable, Ramadan {year} and the Qibla.",
   },
   de: {
     durFmt: "{h} Std. {m} Min.",
@@ -220,6 +230,8 @@ const CITY_COPY = {
     hubH1: "Gebetszeiten nach Städten",
     hubLede: "Die heutigen Zeiten, der Ramadan-Kalender {year} und die Qibla für jede Stadt.",
     footLink: "Gebetszeiten nach Städten",
+    monthH: "Gebetszeiten {city} {month}",
+    todayDesc: "Gebetszeiten in {city} am {date}: Imsak {fajr}, Dhuhr {dhuhr}, Asr {asr}, Maghrib {maghrib}, Isha {isha}. Monatsplan, Ramadan-Kalender {year} und Qibla.",
   },
   nl: {
     durFmt: "{h} u {m} min",
@@ -261,6 +273,8 @@ const CITY_COPY = {
     hubH1: "Gebedstijden per stad",
     hubLede: "De tijden van vandaag, het ramadanrooster {year} en de qibla voor elke stad.",
     footLink: "Gebedstijden per stad",
+    monthH: "Gebedstijden {city} {month}",
+    todayDesc: "Gebedstijden in {city} op {date}: Fajr {fajr}, Dhuhr {dhuhr}, Asr {asr}, Maghrib {maghrib}, Isha {isha}. Maandrooster, ramadanrooster {year} en qibla.",
   },
   fr: {
     durFmt: "{h} h {m} min",
@@ -302,6 +316,8 @@ const CITY_COPY = {
     hubH1: "Horaires de prière par ville",
     hubLede: "Les horaires du jour, le calendrier du Ramadan {year} et la qibla pour chaque ville.",
     footLink: "Horaires de prière par ville",
+    monthH: "Horaires de prière {cityIn} — {month}",
+    todayDesc: "Horaires de prière {cityIn} le {date} : Fajr {fajr}, Dhuhr {dhuhr}, Asr {asr}, Maghrib {maghrib}, Isha {isha}. Horaires du mois, Ramadan {year} et qibla.",
   },
   ur: {
     durFmt: "{h} گھنٹے {m} منٹ",
@@ -343,6 +359,8 @@ const CITY_COPY = {
     hubH1: "شہروں کے لحاظ سے نماز کے اوقات",
     hubLede: "ہر شہر کے لیے آج کے اوقات، رمضان {year} کی سحری و افطار اور قبلہ۔",
     footLink: "شہروں کے لحاظ سے نماز کے اوقات",
+    monthH: "{cityIn} نماز کے اوقات — {month}",
+    todayDesc: "{cityIn} نماز کے اوقات، {date}: فجر {fajr}، ظہر {dhuhr}، عصر {asr}، مغرب {maghrib}، عشاء {isha}۔ پورے مہینے کے اوقات، رمضان {year} سحری و افطار اور قبلہ۔",
   },
   ar: {
     durFmt: "{h} س {m} د",
@@ -384,6 +402,8 @@ const CITY_COPY = {
     hubH1: "مواقيت الصلاة حسب المدينة",
     hubLede: "مواقيت اليوم وإمساكية رمضان {year} والقبلة لكل مدينة.",
     footLink: "مواقيت الصلاة حسب المدينة",
+    monthH: "مواقيت الصلاة {cityIn} لشهر {month}",
+    todayDesc: "مواقيت الصلاة {cityIn} يوم {date}: الفجر {fajr}، الظهر {dhuhr}، العصر {asr}، المغرب {maghrib}، العشاء {isha}. مواقيت الشهر وإمساكية رمضان {year} واتجاه القبلة.",
   },
   ru: {
     durFmt: "{h} ч {m} мин",
@@ -425,6 +445,9 @@ const CITY_COPY = {
     hubH1: "Время намаза по городам",
     hubLede: "Время на сегодня, расписание Рамадана {year} и кибла для каждого города.",
     footLink: "Время намаза по городам",
+    monthH: "Время намаза {cityIn} — {month}",
+    todayDesc: "Время намаза {cityIn} на {date}: фаджр {fajr}, зухр {dhuhr}, аср {asr}, магриб {maghrib}, иша {isha}. Расписание на месяц, Рамадан {year} и кибла.",
+    monthsNom: ["январь", "февраль", "март", "апрель", "май", "июнь", "июль", "август", "сентябрь", "октябрь", "ноябрь", "декабрь"],
   },
   sq: {
     durFmt: "{h} orë {m} min",
@@ -466,6 +489,8 @@ const CITY_COPY = {
     hubH1: "Vaktet e namazit sipas qytetit",
     hubLede: "Vaktet e sotme, takvimi i Ramazanit {year} dhe kibla për çdo qytet.",
     footLink: "Vaktet e namazit sipas qytetit",
+    monthH: "Vaktet e namazit {cityIn} — {month}",
+    todayDesc: "Vaktet e namazit {cityIn} më {date}: imsaku {fajr}, dreka {dhuhr}, ikindia {asr}, akshami {maghrib}, jacia {isha}. Vaktet e muajit, Ramazani {year} dhe kibla.",
   },
   az: {
     durFmt: "{h} saat {m} dəq",
@@ -507,6 +532,8 @@ const CITY_COPY = {
     hubH1: "Şəhərlər üzrə namaz vaxtları",
     hubLede: "Hər şəhər üçün bugünkü vaxtlar, Ramazan {year} imsakiyyəsi və qiblə.",
     footLink: "Şəhərlər üzrə namaz vaxtları",
+    monthH: "{city} namaz vaxtları — {month}",
+    todayDesc: "{city} namaz vaxtları, {date}: imsak {fajr}, zöhr {dhuhr}, əsr {asr}, məğrib {maghrib}, işa {isha}. Aylıq vaxtlar, Ramazan {year} imsakiyyəsi və qiblə.",
   },
   id: {
     durFmt: "{h} jam {m} menit",
@@ -548,6 +575,8 @@ const CITY_COPY = {
     hubH1: "Jadwal sholat per kota",
     hubLede: "Jadwal hari ini, imsakiyah Ramadhan {year} dan kiblat untuk setiap kota.",
     footLink: "Jadwal sholat per kota",
+    monthH: "Jadwal sholat {city} {month}",
+    todayDesc: "Jadwal sholat {city} {date}: Subuh {fajr}, Dzuhur {dhuhr}, Ashar {asr}, Maghrib {maghrib}, Isya {isha}. Jadwal sebulan, imsakiyah Ramadhan {year} dan arah kiblat.",
   },
   ms: {
     durFmt: "{h} jam {m} minit",
@@ -589,6 +618,53 @@ const CITY_COPY = {
     hubH1: "Waktu solat mengikut bandar",
     hubLede: "Waktu hari ini, jadual imsak Ramadan {year} dan kiblat untuk setiap bandar.",
     footLink: "Waktu solat mengikut bandar",
+    monthH: "Waktu solat {city} {month}",
+    todayDesc: "Waktu solat {city} {date}: Subuh {fajr}, Zohor {dhuhr}, Asar {asr}, Maghrib {maghrib}, Isyak {isha}. Jadual sebulan, jadual imsak Ramadan {year} dan arah kiblat.",
+  },
+  // Thai (2026-12-03). Prayer names as on the /th/ page (PRAYERS.th: อิมซาก for Fajr — Thai searches
+  // ask "เวลาอิมซาก"); Thai writes no space between words, so "{city}" follows its noun directly.
+  th: {
+    durFmt: "{h} ชม. {m} นาที",
+    fastSlug: "ramadan-{year}-wela-thue-sinot",
+    fastTitle: "รอมฎอน {year}: ถือศีลอดกี่ชั่วโมงใน {count} เมือง — เวลาซะฮูรและละศีลอด | Vakit",
+    fastDescription: "รอมฎอน {year} ถือศีลอดนานกี่ชั่วโมง? ระยะเวลาตั้งแต่อิมซากถึงมัฆริบในวันแรกและวันสุดท้าย พร้อมเวลาซะฮูรและละศีลอด ใน {count} เมือง Vakit ใช้ฟรีและไม่มีโฆษณา",
+    fastH1: "รอมฎอน {year} ถือศีลอดกี่ชั่วโมง?",
+    fastLede: "รอมฎอน: {start} – {end} ระยะเวลาตั้งแต่อิมซากถึงมัฆริบในวันแรกและวันสุดท้าย แยกตามเมือง ถือศีลอดนานที่สุด: {longest} ({longestH}) สั้นที่สุด: {shortest} ({shortestH})",
+    fastCols: ["เมือง", "อิมซาก", "ละศีลอด", "วันแรก", "วันสุดท้าย"],
+    fastNote: "ระยะเวลานับจากอิมซาก (สิ้นสุดซะฮูร) ถึงมัฆริบ และคำนวณตามวิธีที่ระบุในหน้าของแต่ละเมือง วิธีคำนวณทำให้ระยะเวลาต่างกันได้ วันที่เป็นไปตามปฏิทิน และอาจคลาดเคลื่อนหนึ่งวันตามการดูจันทร์เสี้ยวในท้องถิ่น",
+    fastLink: "รอมฎอน {year}: ระยะเวลาถือศีลอด →",
+    months: ["มกราคม", "กุมภาพันธ์", "มีนาคม", "เมษายน", "พฤษภาคม", "มิถุนายน", "กรกฎาคม", "สิงหาคม", "กันยายน", "ตุลาคม", "พฤศจิกายน", "ธันวาคม"],
+    days: ["อา.", "จ.", "อ.", "พ.", "พฤ.", "ศ.", "ส."],
+    dateLong: "{d} {M} {y}",
+    dateRow: "{w} {d} {M}",
+    seg: "wela-lamat",
+    inPattern: "{city}",
+    title: "เวลาละหมาด{city}วันนี้ และตารางรอมฎอน {year} | Vakit",
+    description: "เวลาละหมาด{city}วันนี้ ตารางเวลารอมฎอน {year} (ซะฮูรและละศีลอด) และทิศกิบลัต Vakit ใช้ฟรี ไม่มีโฆษณา ดูเวลาละหมาดได้แม้ไม่มีอินเทอร์เน็ต",
+    h1: "เวลาละหมาด{city}",
+    lede: "อิมซาก ตะวันขึ้น ซุฮฺริ อัศริ มัฆริบ และอิชาอ์ — วันนี้ ตามเวลาท้องถิ่น",
+    ramadanH: "ตารางเวลารอมฎอน {year}",
+    ramadanP: "รอมฎอน: {start} – {end} วันอีดิลฟิฏริ: {eid} วันที่เป็นไปตามปฏิทิน และอาจคลาดเคลื่อนหนึ่งวันตามการดูจันทร์เสี้ยวในท้องถิ่น ซะฮูรสิ้นสุดเมื่อเข้าเวลาอิมซาก และละศีลอดเมื่อเข้าเวลามัฆริบ",
+    cols: ["วันที่ถือศีลอด", "วันที่", "อิมซาก (ซะฮูร)", "มัฆริบ (ละศีลอด)"],
+    qiblaH: "ทิศกิบลัต",
+    qiblaP: "จาก{city} กิบลัตอยู่ที่ {deg}° ตามเข็มนาฬิกาจากทิศเหนือ ({dir}) กะอ์บะฮ์อยู่ห่างออกไป {km} กม. เข็มทิศกิบลัตของ Vakit จะสั่นเมื่อโทรศัพท์หันไปทางที่ถูกต้อง",
+    dirs: ["ทิศเหนือ", "ทิศตะวันออกเฉียงเหนือ", "ทิศตะวันออก", "ทิศตะวันออกเฉียงใต้", "ทิศใต้", "ทิศตะวันตกเฉียงใต้", "ทิศตะวันตก", "ทิศตะวันตกเฉียงเหนือ"],
+    methodNote: "เวลาคำนวณด้วยวิธี {method} (ที่มา: Aladhan) แอป Vakit คำนวณเวลาบนอุปกรณ์ของคุณตามตำแหน่งที่คุณอยู่ จึงอาจต่างกันไม่กี่นาที",
+    appH: "เวลาละหมาดในกระเป๋าคุณ ใช้ได้แม้ไม่มีอินเทอร์เน็ต",
+    appP: "Vakit ใช้ฟรี ไม่มีโฆษณา และไม่ต้องมีบัญชี แจ้งเตือนเมื่อเข้าเวลาละหมาดแต่ละเวลา บอกทิศกิบลัต และมีอัลกุรอานในตัว — บน iPhone, Apple Watch และ Android",
+    otherH: "เมืองอื่น ๆ",
+    homeLink: "รู้จักแอป Vakit →",
+    faq: [
+      { q: "รอมฎอน {year} ที่{city}เริ่มเมื่อไร?", a: "ตามปฏิทิน รอมฎอนเริ่มวันที่ {start} ซะฮูรแรกสิ้นสุดเมื่อเข้าเวลาอิมซากของเช้าวันนั้น วันอีดิลฟิฏริคือวันที่ {eid}" },
+      { q: "เวลาละหมาด{city}คำนวณด้วยวิธีใด?", a: "เวลาในหน้านี้ใช้วิธี {method} ในแอป Vakit คุณเลือกได้จาก 12 วิธี" },
+    ],
+    hubTitle: "เวลาละหมาดแยกตามเมือง และตารางรอมฎอน {year} | Vakit",
+    hubDescription: "เวลาละหมาด ตารางรอมฎอน {year} และทิศกิบลัตของ {count} เมือง Vakit ใช้ฟรี ไม่มีโฆษณา ดูเวลาละหมาดได้แม้ไม่มีอินเทอร์เน็ต",
+    hubH1: "เวลาละหมาดแยกตามเมือง",
+    hubLede: "เวลาวันนี้ ตารางรอมฎอน {year} และทิศกิบลัตของแต่ละเมือง",
+    footLink: "เวลาละหมาดแยกตามเมือง",
+    monthH: "เวลาละหมาด{city} {month}",
+    todayDesc: "เวลาละหมาด{city} {date}: อิมซาก {fajr} ซุฮฺริ {dhuhr} อัศริ {asr} มัฆริบ {maghrib} อิชาอ์ {isha} พร้อมตารางทั้งเดือน ตารางรอมฎอน {year} และทิศกิบลัต",
   },
 };
 

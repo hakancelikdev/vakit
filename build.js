@@ -45,6 +45,25 @@ const LEGAL_COPY = {
 
 const DOCS = path.join(__dirname, "docs");
 const BUILD_DATE = SITE.updated;
+
+/**
+ * The deploy's "now" (VAKIT_NOW, an ISO instant). CI sets it on every deploy and on a
+ * schedule (.github/workflows/deploy.yml), so the city pages ship today's times, this
+ * month's table and a description naming the times in plain HTML — what Google shows
+ * in the result. Without it (a local build, CI's freshness check) the pages carry no
+ * date-bound content, so the committed docs/ stay deterministic.
+ */
+const NOW = process.env.VAKIT_NOW ? new Date(process.env.VAKIT_NOW) : null;
+if (NOW && isNaN(NOW)) throw new Error(`VAKIT_NOW is not a date: ${process.env.VAKIT_NOW}`);
+/** NOW's calendar date (YYYY-MM-DD) in a time zone. */
+function dateIn(tz) {
+  const p = Object.fromEntries(
+    new Intl.DateTimeFormat("en-US", { timeZone: tz, year: "numeric", month: "2-digit", day: "2-digit" })
+      .formatToParts(NOW)
+      .map((x) => [x.type, x.value])
+  );
+  return `${p.year}-${p.month}-${p.day}`;
+}
 const ALL = Object.keys(LANGS);
 
 // Every other language: all three documents translated from English, one module
@@ -436,10 +455,13 @@ ${cells}
     .join("\n");
 }
 
-/** The six prayer rows, rendered with placeholder times so the band doesn't jump when real ones arrive. */
-function clockRows(lang) {
+/**
+ * The six prayer rows, with placeholder times so the band doesn't jump when real ones
+ * arrive — or, on a city page built with VAKIT_NOW, today's times (script.js redraws them).
+ */
+function clockRows(lang, times) {
   return ["Fajr", "Sunrise", "Dhuhr", "Asr", "Maghrib", "Isha"]
-    .map((k) => `        <div class="clock-row"><span class="clock-name"><span class="dot"></span>${esc(PRAYERS[lang][k])}</span><span class="clock-t">--:--</span></div>`)
+    .map((k, i) => `        <div class="clock-row"><span class="clock-name"><span class="dot"></span>${esc(PRAYERS[lang][k])}</span><span class="clock-t">${times ? times[i] : "--:--"}</span></div>`)
     .join("\n");
 }
 
@@ -1388,6 +1410,9 @@ const CITY_STYLE = `      .city-head { padding: 88px var(--gutter) 28px; max-wid
       .city-fast td:nth-child(4), .city-fast td:nth-child(5) { font-weight: 600; white-space: nowrap }
       .city-fast td:nth-child(2), .city-fast td:nth-child(3) { font-weight: 400 }
       .city-card > .city-note { margin-top: 16px; margin-bottom: 0 }
+      .city-scroll { overflow-x: auto; margin: 0 -10px; padding: 0 10px }
+      .city-table.city-month td { font-weight: 400; white-space: nowrap }
+      .city-table.city-month td:nth-child(2), .city-table.city-month td:nth-child(6) { font-weight: 600 }
       @media (max-width: 734px) {
         .city-head { padding: 56px 20px 16px } .city-body { padding: 24px 20px }
         .city-card { padding: 24px 18px } .city-app { grid-template-columns: 1fr } .city-shots .phone { width: 128px }
@@ -1551,6 +1576,10 @@ function cityPage(id, lang) {
   const longDate = (iso) => date(iso, K.dateLong);
 
   const R = ramadanOf(T);
+  // Built with VAKIT_NOW: today's row and this month, by the city's own calendar date.
+  const todayIso = NOW && dateIn(T.tz);
+  const today = todayIso && T.days.find((d) => d[0] === todayIso);
+  const month = today ? T.days.filter((d) => d[0].slice(0, 7) === todayIso.slice(0, 7)) : [];
   const q = qibla(P.lat, P.lon);
   const method = METHODS[P.method][lang] || METHODS[P.method].en;
   const fill = (s) =>
@@ -1565,14 +1594,33 @@ function cityPage(id, lang) {
       .replaceAll("{start}", longDate(R.days[0][0]))
       .replaceAll("{end}", longDate(R.days[R.days.length - 1][0]))
       .replaceAll("{eid}", longDate(R.eid));
+  const todayFill = (s) =>
+    fill(s)
+      .replaceAll("{date}", longDate(todayIso))
+      .replaceAll("{month}", `${(K.monthsNom || K.months)[+todayIso.slice(5, 7) - 1]} ${todayIso.slice(0, 4)}`)
+      .replace(/\{(fajr|sunrise|dhuhr|asr|maghrib|isha)\}/g, (_, k) => today[4 + ["fajr", "sunrise", "dhuhr", "asr", "maghrib", "isha"].indexOf(k)]);
 
   const title = fill(K.title);
-  const description = fill(K.description);
+  const description = today ? todayFill(K.todayDesc) : fill(K.description);
   const faq = K.faq.map((f) => ({ q: fill(f.q), a: fill(f.a) }));
   const others = citiesIn(lang).filter((o) => o !== id);
+  const isToday = (iso) => (iso === todayIso ? ' class="today"' : "");
   const rows = R.days
-    .map((d) => `          <tr data-date="${d[0]}"><td>${d[1]}</td><td>${esc(date(d[0], K.dateRow))}</td><td>${d[4]}</td><td>${d[8]}</td></tr>`)
+    .map((d) => `          <tr data-date="${d[0]}"${isToday(d[0])}><td>${d[1]}</td><td>${esc(date(d[0], K.dateRow))}</td><td>${d[4]}</td><td>${d[8]}</td></tr>`)
     .join("\n");
+  const monthCard = today ? `
+
+    <section class="city-card" id="month">
+      <h2>${esc(todayFill(K.monthH))}</h2>
+      <div class="city-scroll">
+        <table class="city-table city-month">
+          <thead><tr><th scope="col">${esc(K.cols[1])}</th>${["Fajr", "Sunrise", "Dhuhr", "Asr", "Maghrib", "Isha"].map((k) => `<th scope="col">${esc(PRAYERS[lang][k])}</th>`).join("")}</tr></thead>
+          <tbody>
+${month.map((d) => `            <tr data-date="${d[0]}"${isToday(d[0])}><td>${esc(date(d[0], K.dateRow))}</td>${d.slice(4).map((x) => `<td>${x}</td>`).join("")}</tr>`).join("\n")}
+          </tbody>
+        </table>
+      </div>
+    </section>` : "";
 
   // The clock reads today's row from here (script.js) — no API call, works offline.
   const data = {
@@ -1619,7 +1667,7 @@ function cityPage(id, lang) {
   <div class="clock-inner">
     <div class="clock-top">
       <span class="clock-loc" id="loc">${esc(name)}</span>
-      <span class="clock-date" id="date">&nbsp;</span>
+      <span class="clock-date" id="date">${today ? esc(longDate(todayIso)) : "&nbsp;"}</span>
     </div>
     <div class="clock-next">
       <div class="clock-next-lbl">${esc(t(lang, "nextPrayer"))}</div>
@@ -1628,13 +1676,13 @@ function cityPage(id, lang) {
       <div class="clock-bar-wrap"><div class="clock-bar" id="clockBar" style="width:0%"></div></div>
     </div>
     <div class="clock-list" id="clockList">
-${clockRows(lang)}
+${clockRows(lang, today && today.slice(4))}
     </div>
   </div>
 </section>
 
   <div class="city-body">
-${cityAppCard(lang, `city-${id}`)}
+${cityAppCard(lang, `city-${id}`)}${monthCard}
 
     <section class="city-card" id="ramadan">
       <h2>${esc(fill(K.ramadanH))}</h2>
@@ -1800,11 +1848,11 @@ ${cityFinal(lang, "cities")}`;
 /* ------------------------------------------------------------ sitemap/robots */
 
 function sitemap() {
-  const block = (loc, langs, urlFor, changefreq, priority) => `  <url>
+  const block = (loc, langs, urlFor, changefreq, priority, lastmod = BUILD_DATE) => `  <url>
     <loc>${loc}</loc>
 ${langs.map((l) => `    <xhtml:link rel="alternate" hreflang="${LANGS[l].htmlLang}" href="${urlFor(l)}"/>`).join("\n")}
     <xhtml:link rel="alternate" hreflang="x-default" href="${urlFor("en")}"/>
-    <lastmod>${BUILD_DATE}</lastmod>
+    <lastmod>${lastmod}</lastmod>
     <changefreq>${changefreq}</changefreq>
     <priority>${priority}</priority>
   </url>`;
@@ -1828,7 +1876,8 @@ ${langs.map((l) => `    <xhtml:link rel="alternate" hreflang="${LANGS[l].htmlLan
   const cities = Object.entries(CITY_PAGES)
     .map(([id, { langs }]) => {
       const url = (l) => SITE.origin + cityUrl(id, langs.includes(l) ? l : langs[0]);
-      return langs.map((l) => block(url(l), langs, url, "monthly", "0.7")).join("\n");
+      // Built with VAKIT_NOW the city pages change every day (today's times, the month).
+      return langs.map((l) => (NOW ? block(url(l), langs, url, "daily", "0.7", NOW.toISOString().slice(0, 10)) : block(url(l), langs, url, "monthly", "0.7"))).join("\n");
     })
     .join("\n");
   const hubUrl = (l) => SITE.origin + cityHubUrl(l);
@@ -2044,6 +2093,7 @@ function check() {
 
 function main() {
   check();
+  if (NOW) console.log(`Date-bound city content for ${NOW.toISOString()} (VAKIT_NOW)`);
 
   console.log("Building Vakit landing page...");
   for (const lang of ALL) write(path.join(LANGS[lang].dir, "index.html"), page(lang));
@@ -2071,4 +2121,6 @@ function main() {
   );
 }
 
-main();
+// Required (test-build.js renders a city page with VAKIT_NOW set) → no files written.
+if (require.main === module) main();
+else module.exports = { cityPage, sitemap };

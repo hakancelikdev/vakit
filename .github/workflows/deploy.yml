@@ -32,6 +32,18 @@ on:
       - 'apps.json'
       - '.github/workflows/deploy.yml'
 
+  # City pages carry today's times and this month's table (build.js → VAKIT_NOW), so the
+  # site is rebuilt and redeployed every 6 hours: each city's page has its own date
+  # (New York to Kuala Lumpur span 13 hours) and stays at most 6 hours behind.
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+
+# A scheduled run and a push may overlap; Pages takes one deployment at a time.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
 permissions:
   contents: read
   pages: write
@@ -63,6 +75,11 @@ jobs:
           exit 1
         fi
 
+    # The committed docs/ are date-free (checked above); the deployed ones carry the
+    # deploy's date: today's times, the month's table and a description naming them.
+    - name: Build date-bound city content
+      run: VAKIT_NOW="$(date -u +%Y-%m-%dT%H:%M:%SZ)" node build.js
+
     - name: Setup Pages
       uses: actions/configure-pages@v6
 
@@ -78,7 +95,8 @@ jobs:
 
     # Bing/Yandex recrawl the changed pages within hours (Bing feeds ChatGPT Search
     # and Copilot). A failed ping must not fail a deploy that already went out.
+    # Only on a push: the scheduled redeploys would resubmit every URL four times a day.
     - name: Notify IndexNow
-      if: github.ref == 'refs/heads/main'
+      if: github.ref == 'refs/heads/main' && github.event_name == 'push'
       continue-on-error: true
       run: node tools/indexnow.js
