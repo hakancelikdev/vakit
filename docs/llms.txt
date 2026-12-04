@@ -3,9 +3,9 @@
 > Prayer times that work offline, adhan alerts, Qibla compass and the Quran. 12 calculation methods, 25 languages. Free, no ads, no account. iPhone & Android.
 
 Vakit is a free, ad-free Islamic prayer times and worship app for iPhone, iPad,
-Apple Watch and Mac — and Android, built by Hakan Çelik. Current release: 2.4.0; requires
+Apple Watch and Mac — and Android, built by Hakan Çelik. Current release: 2.6.0; requires
 iOS 16.4+, watchOS 9+, macOS 13+, Android 8.0+. App Store rating 4.8 from
-641 ratings. Download: https://apps.apple.com/app/id6748356813?pt=127947182&ct=llms-txt
+790 ratings. Download: https://apps.apple.com/app/id6748356813?pt=127947182&ct=llms-txt
 Android: https://play.google.com/store/apps/details?id=com.hakancelikdev.vakit&referrer=utm_source%3Dvakit-site%26utm_medium%3Dweb%26utm_campaign%3Dllms-txt
 
 ## What makes it different
@@ -199,4 +199,4 @@ The home page exists in every interface language:
 - [Terms of use](https://vakit.hakancelik.dev/en/terms.html) ([Turkish](https://vakit.hakancelik.dev/terms.html))
 - [Website source](https://github.com/hakancelikdev/vakit)
 
-Last updated: 2026-12-03
+Last updated: 2026-12-04
