@@ -3,7 +3,7 @@ module.exports = {
   META: {
     title: "Vakit: Nyakati za Swala, Kibla, Qurani",
     description:
-      "Bila malipo, bila matangazo, bila akaunti; nyakati za swala zinafanya kazi bila intaneti. Fuatilia nyakati za swala, pata Kibla, soma Qurani. iPhone, iPad, Apple Watch, Mac na Android; lugha 25, mbinu 12 za kukokotoa, Shughuli Hai, wijeti za Skrini ya Kufuli, khutba ya Ijumaa, ufuatiliaji wa kadhaa.",
+      "Bila malipo, bila matangazo, bila akaunti; nyakati za swala zinafanya kazi bila intaneti. Fuatilia nyakati za swala, pata Kibla, soma Qurani. iPhone, iPad, Apple Watch, Mac na Android; lugha 25, mbinu 23 za kukokotoa, Shughuli Hai, wijeti za Skrini ya Kufuli, khutba ya Ijumaa, ufuatiliaji wa kadhaa.",
     keywords:
       "nyakati za swala, ratiba ya swala, kibla, qurani, adhana, muislamu, uislamu, programu ya kiislamu, hadithi, dhikri, tasbihi, ramadhani, funga, daku, msikiti, zaka, kalenda ya hijria, swala za kadhaa, prayer times, qibla",
   },
@@ -46,7 +46,7 @@ module.exports = {
     downloadCta2: "Pakua kwenye App Store", explore: "Gundua vipengele →",
     playCta: "Pakua kwenye Google Play",
     "faq-android-q": "Je, Vakit inapatikana kwenye Android?",
-    "faq-android-a": "Ndiyo. Vakit iko kwenye Google Play kwa Android 8.0 na matoleo mapya zaidi — bila malipo na bila matangazo, ikiwa na mbinu zilezile 12 za hesabu na lugha 25. Apple Watch, Mac na usawazishaji wa iCloud ni kwa vifaa vya Apple pekee.",
+    "faq-android-a": "Ndiyo. Vakit iko kwenye Google Play kwa Android 8.0 na matoleo mapya zaidi — bila malipo na bila matangazo, ikiwa na mbinu 12 za hesabu na lugha 25. Apple Watch, Mac na usawazishaji wa iCloud ni kwa vifaa vya Apple pekee.",
     playTestCta: "Ijaribu kwenye Android",
     "and-h1": "Kwenye Android,",
     "and-h2": "iko kwenye majaribio ya faragha.",
@@ -54,7 +54,7 @@ module.exports = {
     "and-s1": "Kwanza, jiunge na kikundi cha majaribio",
     "and-s2": "Kisha ipakue kutoka Google Play",
     "and-note": "Katika hatua zote mbili unaingia kwa akaunti yako ya Google — ileile unayotumia kwenye Play.",
-    "faq-android-a-test": "Ndiyo — kwa sasa iko kwenye majaribio ya faragha ndani ya Google Play (Android 8.0 na mapya zaidi). Kwanza jiunge na groups.google.com/g/vakit-android-test, kisha isakinishe kutoka play.google.com/apps/testing/com.hakancelikdev.vakit. Bila malipo na bila matangazo, ikiwa na mbinu zilezile 12 za hesabu na lugha 25. Apple Watch, Mac na usawazishaji wa iCloud ni kwa vifaa vya Apple pekee.",
+    "faq-android-a-test": "Ndiyo — kwa sasa iko kwenye majaribio ya faragha ndani ya Google Play (Android 8.0 na mapya zaidi). Kwanza jiunge na groups.google.com/g/vakit-android-test, kisha isakinishe kutoka play.google.com/apps/testing/com.hakancelikdev.vakit. Bila malipo na bila matangazo, ikiwa na mbinu 12 za hesabu na lugha 25. Apple Watch, Mac na usawazishaji wa iCloud ni kwa vifaa vya Apple pekee.",
     footContact: "Mawasiliano", footFeedback: "Maoni yako",
     footPrivacy: "Faragha", footTerms: "Masharti", footPress: "Habari",
     footSig: "Imetengenezwa kwa uangalifu · © 2026 Hakan Çelik",
@@ -73,7 +73,7 @@ module.exports = {
   },
 
   FEATURES: [
-    { n: "Nyakati za Swala", d: "Mbinu 12 za kukokotoa, zinazozingatia saa za eneo na kutambua unaposafiri." },
+    { n: "Nyakati za Swala", d: "Mbinu 23 za kukokotoa, zinazozingatia saa za eneo na kutambua unaposafiri." },
     { n: "Anga Hai", d: "Nyota halisi na mwezi kwenye upinde wa siku — kwa mahali ulipo, sasa hivi." },
     { n: "Nyakati za Swala za Sunna", d: "Ishraki, Dhuha, Awwabin na sehemu za usiku; kwa hiari." },
     { n: "Mahali kwa Mkono", d: "Weka mahali ulipo mwenyewe, au iache ikufuate unaposafiri." },
@@ -148,7 +148,7 @@ module.exports = {
     { f: "Matangazo", o: "Matangazo ya kasino na yasiyofaa, kando ya maudhui ya dini.", v: "Bila matangazo kabisa. Isipokuwa jambo moja tu: ukitaka kuiunga mkono Vakit, unaweza kuchagua kutazama tangazo." },
     { f: "Bila intaneti", o: "Vipengele vya msingi vinahitaji intaneti.", v: "Nyakati za swala, arifa, kibla na dhikri hufanya kazi bila intaneti tangu mara ya kwanza; Qurani na hadithi baada ya kupakuliwa mara moja." },
     { f: "Skrini ya Kufuli", o: "Wijeti huharibika kila iOS inaposasishwa.", v: "Shughuli Hai na Dynamic Island; StandBy kuanzia iOS 17." },
-    { f: "Usahihi", o: "Makosa ya saa za majira ya joto, mbinu chache za kukokotoa.", v: "Mbinu 12, huzingatia saa za eneo, hutambua unaposafiri." },
+    { f: "Usahihi", o: "Makosa ya saa za majira ya joto, mbinu chache za kukokotoa.", v: "Mbinu 23, huzingatia saa za eneo, hutambua unaposafiri." },
     { f: "Vifaa", o: "Simu pekee; saa na kompyuta hazipo au zimekamilika nusu.", v: "iPhone, iPad na Mac kupitia iCloud; Apple Watch husawazishwa kupitia iPhone." },
     { f: "Muundo", o: "Violesura vilivyopitwa na wakati; hurudi nyuma kila sasisho.", v: "Liquid Glass kwenye iOS 26, inafanya kazi kuanzia iOS 16.4. Tulivu, ya kisasa, ya haraka." },
     { f: "Gharama", o: "Kuta za malipo, usajili, viwango vya “premium”.", v: "Bila malipo. Hakuna viwango, hakuna kushawishiwa kununua zaidi." },
@@ -173,7 +173,7 @@ module.exports = {
     { q: "Inafanya kazi bila intaneti?", a: "Ndiyo. Nyakati za swala zinakokotolewa kwenye simu yako kulingana na mahali ulipo; arifa, wijeti, kibla, dhikri, tasbihi na Asmaul-Husna hufanya kazi bila intaneti tangu unapoifungua mara ya kwanza. Maandishi na tarjuma ya Qurani, mikusanyiko ya hadithi na tafsiri hupakuliwa mara moja, kisha hufanya kazi bila intaneti." },
     { q: "Nitapata arifa hata nisipofungua programu?", a: "Ndiyo. Arifa hupangwa kwenye kifaa chenyewe, kwa hiyo utazipata hata programu ikiwa imefungwa. Ukiruhusu mahali pako “Kila Wakati”, Vakit hukokotoa upya kimya kimya baada ya kusafiri." },
     { q: "Je, kila kitu ni bila malipo kweli?", a: "Ndiyo. Programu yote ni bila malipo: hakuna kuta za malipo, hakuna kiwango cha “premium”, na hakuna kilichofungwa. Ukitaka kuiunga mkono, unaweza kutoa mchango wa mara moja au wa kila mwezi; mchango haufungui chochote, kwa sababu hakuna kilichofungwa." },
-    { q: "Nyakati za swala zinatoka wapi?", a: "Hazichukuliwi kutoka kwenye seva. Vakit huzikokotoa kwenye kifaa chako kwa mbinu unayochagua — zipo 12 — na viwianishi vya mahali ulipo." },
+    { q: "Nyakati za swala zinatoka wapi?", a: "Hazichukuliwi kutoka kwenye seva. Vakit huzikokotoa kwenye kifaa chako kwa mbinu unayochagua — zipo 23 — na viwianishi vya mahali ulipo." },
     { q: "Inapatikana kwa lugha zipi?", a: "Kiolesura cha programu kiko katika lugha 25: Kituruki, Kiingereza, Kiarabu, Kijerumani, Kifaransa, Kihispania, Kiitaliano, Kiholanzi, Kireno, Kidenmaki, Kirusi, Kiazerbaijani, Kialbania, Kiindonesia, Kimalei, Kichina, Kijapani, Kithai, Kihindi, Kibengali, Kiurdu, Kiajemi, Kiuyghur, Kiswahili na Kifula. Ikiwa lugha ya kifaa chako inatumika, programu hufunguka kwa lugha hiyo yenyewe; unaweza kuibadilisha katika Mipangilio wakati wowote. Kwa Kiarabu, Kiurdu, Kiajemi na Kiuyghur, kiolesura chote huenda kutoka kulia kwenda kushoto. Tarjuma ya Qurani inaweza kupakuliwa kwa lugha zote 24 isipokuwa Kiarabu, tafsiri kwa lugha 20 na tarjuma za hadithi kwa lugha 16; maudhui yasiyopatikana kwa lugha yako hufunguka kwa Kiingereza. Khutba ya Ijumaa huja kwa lugha ambazo Diyanet huichapisha (Kituruki, na katika baadhi ya wiki Kiingereza na Kiarabu)." },
     { q: "Inafanya kazi kwenye vifaa gani?", a: "iPhone, iPad, Apple Watch na Mac. Kwenye iPad ni programu ileile katika skrini kubwa, na kumbukumbu zako hubaki sawa kwenye vifaa vyote kupitia iCloud. Tangu toleo la 1.7.0 Vakit inafanya kazi pia kwenye Mac: swala inayofuata na hesabu ya muda kwenye upau wa menyu, njia za mkato za kibodi, wijeti za eneo-kazi, na vichupo kwenye utepe wa pembeni kuanzia macOS 15. Nyakati za swala, Qurani, hadithi, dhikri na kumbukumbu za ibada husawazishwa na iPhone yako kupitia akaunti ileile ya iCloud. Kichupo cha Kibla huonyesha mwelekeo na umbali hadi Al-Kaaba kwa maandishi, kwa kuwa Mac haina dira." },
     { q: "Naweza kuchagua sauti ya adhana?", a: "Ndiyo. Ukichagua adhana, kila swala husomwa kwa makamu yake: Alfajiri saba, Adhuhuri ussak, Alasiri rast, Magharibi segah, Isha hicaz. Unaweza pia kuweka sauti tofauti ya arifa kwa kila swala; sauti maalum za arifa hupakuliwa mara moja unapozichagua kwa mara ya kwanza. Rekodi zimo ndani ya programu, kwa hiyo kuzicheza hakuhitaji intaneti." },

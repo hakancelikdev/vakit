@@ -4,7 +4,7 @@ module.exports = {
   META: {
     title: "Vakit: Vaktet e namazit, Kibla, Kurani",
     description:
-      "Vaktet e namazit dhe ezani pa internet; 12 metoda llogaritjeje, kibla, Kurani. Falas, pa reklama, pa llogari. iPhone dhe Android.",
+      "Vaktet e namazit dhe ezani pa internet; 23 metoda llogaritjeje, kibla, Kurani. Falas, pa reklama, pa llogari. iPhone dhe Android.",
     keywords:
       "kohët e namazit, takvimi, vaktet e namazit, kibla, drejtimi i kiblës, kurani, aplikacion islam, mysliman, namaz, ezan, dhikër, tesbih, hadith, kalendari hixhri, ramazan, syfyr, iftar, xhami, namazet kaza, esmaul husna",
   },
@@ -46,7 +46,7 @@ module.exports = {
     downloadCta2: "Shkarkojeni nga App Store", explore: "Zbuloni veçoritë →",
     playCta: "Shkarkojeni nga Google Play",
     "faq-android-q": "A është Vakit në Android?",
-    "faq-android-a": "Po. Vakit është në Google Play për Android 8.0 e më të ri — falas dhe pa reklama, me të njëjtat 12 metoda llogaritjeje dhe 25 gjuhë. Apple Watch, Mac dhe sinkronizimi me iCloud janë vetëm për pajisjet Apple.",
+    "faq-android-a": "Po. Vakit është në Google Play për Android 8.0 e më të ri — falas dhe pa reklama, me 12 metoda llogaritjeje dhe 25 gjuhë. Apple Watch, Mac dhe sinkronizimi me iCloud janë vetëm për pajisjet Apple.",
     playTestCta: "Provoje në Android",
     "and-h1": "Në Android,",
     "and-h2": "në testim të mbyllur.",
@@ -54,7 +54,7 @@ module.exports = {
     "and-s1": "Së pari, bashkohu me grupin e testimit",
     "and-s2": "Pastaj shkarkoje nga Google Play",
     "and-note": "Në të dy hapat hyn me llogarinë tënde Google — të njëjtën që përdor në Play.",
-    "faq-android-a-test": "Po — tani është në testim të mbyllur në Google Play (Android 8.0 e më të ri). Së pari bashkohu me groups.google.com/g/vakit-android-test, pastaj instaloje nga play.google.com/apps/testing/com.hakancelikdev.vakit. Falas dhe pa reklama, me të njëjtat 12 metoda llogaritjeje dhe 25 gjuhë. Apple Watch, Mac dhe sinkronizimi me iCloud janë vetëm për pajisjet Apple.",
+    "faq-android-a-test": "Po — tani është në testim të mbyllur në Google Play (Android 8.0 e më të ri). Së pari bashkohu me groups.google.com/g/vakit-android-test, pastaj instaloje nga play.google.com/apps/testing/com.hakancelikdev.vakit. Falas dhe pa reklama, me 12 metoda llogaritjeje dhe 25 gjuhë. Apple Watch, Mac dhe sinkronizimi me iCloud janë vetëm për pajisjet Apple.",
     footContact: "Kontakt", footFeedback: "Komente",
     footPrivacy: "Privatësia", footTerms: "Kushtet", footPress: "Shtypi",
     footSig: "Bërë me kujdes · © 2026 Hakan Çelik",
@@ -70,7 +70,7 @@ module.exports = {
     moscow: "Moska", tirana: "Tirana", nairobi: "Nairobi", bangkok: "Bangkoku", urumqi: "Urumqi", beijing: "Pekini",
   },
   FEATURES: [
-    { n: "Kohët e namazit", d: "12 metoda llogaritjeje, sipas zonës kohore, e dallon kur udhëtoni." },
+    { n: "Kohët e namazit", d: "23 metoda llogaritjeje, sipas zonës kohore, e dallon kur udhëtoni." },
     { n: "Qielli i gjallë", d: "Yje të vërtetë dhe hëna mbi harkun e ditës — për vendin ku jeni, tani." },
     { n: "Kohët e namazeve nafile", d: "Ishraku, duhaja, evvabini dhe pjesët e natës; sipas dëshirës." },
     { n: "Vendndodhje manuale", d: "Zgjidheni vendndodhjen vetë, ose lëreni t'ju ndjekë kur udhëtoni." },
@@ -143,7 +143,7 @@ module.exports = {
     { f: "Reklamat", o: "Reklama kazinosh dhe të papërshtatshme, pranë përmbajtjes fetare.", v: "Plotësisht pa reklama, as opsionale: Vakit nuk shfaq fare reklama." },
     { f: "Pa internet", o: "Veçoritë bazë kërkojnë lidhje me internetin.", v: "Kohët e namazit, njoftimet, kibla dhe dhikri punojnë pa internet që në hapjen e parë; Kurani dhe hadithet pasi shkarkohen një herë." },
     { f: "Ekrani i kyçjes", o: "Widget-et prishen nga një përditësim i iOS te tjetri.", v: "Live Activity dhe Dynamic Island; StandBy nga iOS 17." },
-    { f: "Saktësia", o: "Gabime me orën verore, metoda të kufizuara llogaritjeje.", v: "12 metoda, sipas zonës kohore, e dallon udhëtimin." },
+    { f: "Saktësia", o: "Gabime me orën verore, metoda të kufizuara llogaritjeje.", v: "23 metoda, sipas zonës kohore, e dallon udhëtimin." },
     { f: "Pajisjet", o: "Vetëm telefoni; ora dhe kompjuteri mungojnë ose janë gjysmake.", v: "iPhone, iPad dhe Mac përmes iCloud; Apple Watch sinkronizohet përmes iPhone-it." },
     { f: "Dizajni", o: "Ndërfaqe të vjetruara; kthime prapa pas çdo përditësimi.", v: "Liquid Glass në iOS 26, punon që nga iOS 16.4. I qetë, modern, i shpejtë." },
     { f: "Kostoja", o: "Mure pagese, abonime, nivele «premium».", v: "Falas. Pa nivele, pa shitje shtesë." },
@@ -166,7 +166,7 @@ module.exports = {
     { q: "A punon pa internet?", a: "Po. Kohët e namazit llogariten në telefonin tuaj sipas vendndodhjes suaj; njoftimet, widget-et, kibla, dhikri, tesbihati dhe Esmaul-Husna punojnë pa internet që në hapjen e parë. Teksti dhe përkthimi i Kuranit, koleksionet e hadithit dhe tefsiri shkarkohen një herë, pastaj punojnë pa internet." },
     { q: "A vijnë njoftimet edhe nëse nuk e hap kurrë aplikacionin?", a: "Po. Ato planifikohen lokalisht në pajisjen tuaj, kështu që i merrni edhe kur aplikacioni është i mbyllur. Nëse jepni leje vendndodhjeje «Gjithmonë», Vakit i rillogarit kohët në heshtje pasi udhëtoni." },
     { q: "A është vërtet gjithçka falas?", a: "Po. I gjithë aplikacioni është falas: pa mure pagese, pa nivel «premium», dhe asgjë nuk është e kyçur. Nëse doni ta mbështetni, mund të bëni një dhurim të njëhershëm ose mujor; ai nuk zhbllokon asgjë, sepse asgjë nuk është e kyçur." },
-    { q: "Nga vijnë kohët e namazit?", a: "Nuk merren nga ndonjë server. Vakit i llogarit në pajisjen tuaj me metodën që zgjidhni (ka 12 në dispozicion) dhe me koordinatat tuaja." },
+    { q: "Nga vijnë kohët e namazit?", a: "Nuk merren nga ndonjë server. Vakit i llogarit në pajisjen tuaj me metodën që zgjidhni (ka 23 në dispozicion) dhe me koordinatat tuaja." },
     { q: "Në cilat gjuhë është i disponueshëm?", a: "Ndërfaqja e aplikacionit është në 25 gjuhë: turqisht, anglisht, arabisht, gjermanisht, frëngjisht, spanjisht, italisht, holandisht, portugalisht, danisht, rusisht, azerbajxhanisht, shqip, indonezisht, malajisht, kinezisht, japonisht, tajlandisht, hindisht, bengalisht, urdisht, persisht, ujgurisht, suahilisht dhe fula. Nëse gjuha e pajisjes suaj mbështetet, aplikacioni hapet vetvetiu në të; mund ta ndryshoni kur të doni te Cilësimet. Në arabisht, urdisht, persisht dhe ujgurisht e gjithë ndërfaqja rrjedh nga e djathta në të majtë. Përkthimi i Kuranit mund të shkarkohet në të 24 gjuhët përveç arabishtes, tefsiri në 20 dhe përkthimet e hadithit në 16; përmbajtja që nuk është në gjuhën tuaj hapet në anglisht. Hutbeja e xhumasë vjen në gjuhët në të cilat e publikon Diyanet (turqisht, dhe disa javë anglisht e arabisht)." },
     { q: "Në cilat pajisje punon?", a: "iPhone, iPad, Apple Watch dhe Mac. Në iPad është i njëjti aplikacion në ekran më të madh, dhe regjistrimet tuaja mbeten të njëjta në të gjitha pajisjet përmes iCloud. Që nga versioni 1.7.0, Vakit punon edhe në Mac: namazi i radhës dhe numërimi mbrapsht në shiritin e menysë, shkurtore tastiere, widget në desktop dhe, që nga macOS 15, skedat në shiritin anësor. Kohët e namazit, Kurani, hadithet, dhikri dhe regjistrimet e ibadetit sinkronizohen me iPhone-in tuaj përmes së njëjtës llogari iCloud. Meqë Mac-ët nuk kanë busull, skeda Kibla e tregon me tekst drejtimin dhe largësinë deri te Qabja." },
     { q: "A mund ta zgjedh zërin e ezanit?", a: "Po. Me opsionin Ezan, çdo namaz luhet në makamin e vet: sabahu saba, dreka ushak, ikindia rast, akshami segah, jacia hixhaz. Mund të caktoni edhe një zë njoftimi të ndryshëm për çdo namaz; zërat shtesë të njoftimit shkarkohen një herë, kur i zgjidhni për herë të parë. Regjistrimet vijnë bashkë me aplikacionin, ndaj nuk kanë nevojë për internet që të luhen." },

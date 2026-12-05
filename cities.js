@@ -137,7 +137,7 @@ const CITY_COPY = {
     homeLink: "Vakit uygulamasını tanı →",
     faq: [
       { q: "{cityIn} Ramazan {year} ne zaman başlıyor?", a: "Takvime göre Ramazan {start} günü başlar; ilk sahur o sabah imsakta biter. Ramazan Bayramı: {eid}." },
-      { q: "{cityIn} vakitler hangi yöntemle hesaplanıyor?", a: "Bu sayfadaki vakitler {method} yöntemiyle hesaplanmıştır. Vakit uygulamasında 12 yöntemden birini seçebilirsin." },
+      { q: "{cityIn} vakitler hangi yöntemle hesaplanıyor?", a: "Bu sayfadaki vakitler {method} yöntemiyle hesaplanmıştır. Vakit uygulamasında 23 yöntemden birini seçebilirsin." },
     ],
     hubTitle: "Şehir Şehir Namaz Vakitleri ve Ramazan {year} İmsakiyeleri | Vakit",
     hubDescription: "{count} şehir için namaz vakitleri, Ramazan {year} imsakiyesi ve kıble yönü. Vakit ücretsiz, reklamsız; vakitler internetsiz.",
@@ -180,7 +180,7 @@ const CITY_COPY = {
     homeLink: "Meet the Vakit app →",
     faq: [
       { q: "When does Ramadan {year} begin {cityIn}?", a: "By the calendar, Ramadan begins on {start}; the first suhoor ends at Fajr that morning. Eid al-Fitr is on {eid}." },
-      { q: "Which calculation method is used for {city}?", a: "The times on this page use the {method} method. In the Vakit app you can choose from 12 methods." },
+      { q: "Which calculation method is used for {city}?", a: "The times on this page use the {method} method. In the Vakit app you can choose from 23 methods." },
     ],
     hubTitle: "Prayer Times by City and Ramadan {year} Timetables | Vakit",
     hubDescription: "Prayer times, Ramadan {year} timetables and the Qibla direction for {count} cities. Vakit is free and ad-free; prayer times work offline.",
@@ -223,7 +223,7 @@ const CITY_COPY = {
     homeLink: "Die Vakit-App kennenlernen →",
     faq: [
       { q: "Wann beginnt der Ramadan {year} in {city}?", a: "Nach dem Kalender beginnt der Ramadan am {start}; der erste Sahur endet an diesem Morgen mit Imsak. Das Ramadanfest ist am {eid}." },
-      { q: "Nach welcher Methode werden die Zeiten für {city} berechnet?", a: "Die Zeiten auf dieser Seite folgen der Methode {method}. In der Vakit-App kannst du zwischen 12 Methoden wählen." },
+      { q: "Nach welcher Methode werden die Zeiten für {city} berechnet?", a: "Die Zeiten auf dieser Seite folgen der Methode {method}. In der Vakit-App kannst du zwischen 23 Methoden wählen." },
     ],
     hubTitle: "Gebetszeiten nach Städten und Ramadan-Kalender {year} | Vakit",
     hubDescription: "Gebetszeiten, Ramadan-Kalender {year} und Qibla-Richtung für {count} Städte. Vakit ist kostenlos und werbefrei; Gebetszeiten auch offline.",
@@ -266,7 +266,7 @@ const CITY_COPY = {
     homeLink: "Maak kennis met de Vakit-app →",
     faq: [
       { q: "Wanneer begint de ramadan {year} in {city}?", a: "Volgens de kalender begint de ramadan op {start}; de eerste suhoor eindigt die ochtend bij Fajr. Het Suikerfeest is op {eid}." },
-      { q: "Welke rekenmethode wordt voor {city} gebruikt?", a: "De tijden op deze pagina volgen de methode {method}. In de Vakit-app kies je uit 12 methoden." },
+      { q: "Welke rekenmethode wordt voor {city} gebruikt?", a: "De tijden op deze pagina volgen de methode {method}. In de Vakit-app kies je uit 23 methoden." },
     ],
     hubTitle: "Gebedstijden per stad en ramadanroosters {year} | Vakit",
     hubDescription: "Gebedstijden, ramadanroosters {year} en de qibla-richting voor {count} steden. Vakit is gratis en zonder advertenties; gebedstijden werken offline.",
@@ -309,7 +309,7 @@ const CITY_COPY = {
     homeLink: "Découvrir l'application Vakit →",
     faq: [
       { q: "Quand commence le Ramadan {year} {cityIn} ?", a: "Selon le calendrier, le Ramadan commence le {start} ; le premier suhur se termine au Fajr ce matin-là. L'Aïd al-Fitr est le {eid}." },
-      { q: "Quelle méthode de calcul est utilisée pour {city} ?", a: "Les horaires de cette page suivent la méthode {method}. Dans l'application Vakit, vous pouvez choisir parmi 12 méthodes." },
+      { q: "Quelle méthode de calcul est utilisée pour {city} ?", a: "Les horaires de cette page suivent la méthode {method}. Dans l'application Vakit, vous pouvez choisir parmi 23 méthodes." },
     ],
     hubTitle: "Horaires de prière par ville et calendriers du Ramadan {year} | Vakit",
     hubDescription: "Horaires de prière, calendriers du Ramadan {year} et direction de la qibla pour {count} villes. Vakit est gratuit et sans publicité ; les horaires fonctionnent hors ligne.",
@@ -352,7 +352,7 @@ const CITY_COPY = {
     homeLink: "Vakit ایپ کے بارے میں جانیں ←",
     faq: [
       { q: "{cityIn} رمضان {year} کب شروع ہوگا؟", a: "کیلنڈر کے مطابق رمضان {start} کو شروع ہوگا؛ پہلی سحری اسی صبح فجر پر ختم ہوگی۔ عید الفطر {eid} کو ہے۔" },
-      { q: "{city} کے اوقات کس طریقے سے حساب کیے جاتے ہیں؟", a: "اس صفحے کے اوقات {method} کے طریقے کے مطابق ہیں۔ Vakit ایپ میں آپ 12 طریقوں میں سے انتخاب کر سکتے ہیں۔" },
+      { q: "{city} کے اوقات کس طریقے سے حساب کیے جاتے ہیں؟", a: "اس صفحے کے اوقات {method} کے طریقے کے مطابق ہیں۔ Vakit ایپ میں آپ 23 طریقوں میں سے انتخاب کر سکتے ہیں۔" },
     ],
     hubTitle: "شہروں کے لحاظ سے نماز کے اوقات اور رمضان {year} سحری و افطار | Vakit",
     hubDescription: "{count} شہروں کے لیے نماز کے اوقات، رمضان {year} کی سحری و افطار اور قبلہ کا رخ۔ Vakit مفت اور اشتہارات کے بغیر ہے۔",
@@ -395,7 +395,7 @@ const CITY_COPY = {
     homeLink: "تعرّف على تطبيق Vakit ←",
     faq: [
       { q: "متى يبدأ رمضان {year} {cityIn}؟", a: "وفق التقويم يبدأ رمضان يوم {start}، وينتهي أول سحور عند فجر ذلك اليوم. عيد الفطر يوم {eid}." },
-      { q: "ما طريقة الحساب المستخدمة {cityIn}؟", a: "تتبع المواقيت في هذه الصفحة طريقة {method}. ويمكنك في تطبيق Vakit الاختيار بين 12 طريقة." },
+      { q: "ما طريقة الحساب المستخدمة {cityIn}؟", a: "تتبع المواقيت في هذه الصفحة طريقة {method}. ويمكنك في تطبيق Vakit الاختيار بين 23 طريقة." },
     ],
     hubTitle: "مواقيت الصلاة حسب المدينة وإمساكيات رمضان {year} | Vakit",
     hubDescription: "مواقيت الصلاة وإمساكية رمضان {year} واتجاه القبلة لمدن حول العالم. Vakit مجاني وبلا إعلانات، والمواقيت تعمل دون إنترنت.",
@@ -438,7 +438,7 @@ const CITY_COPY = {
     homeLink: "Узнать о приложении Vakit →",
     faq: [
       { q: "Когда начинается Рамадан {year} {cityIn}?", a: "По календарю Рамадан начинается {start}; первый сухур заканчивается в то утро с фаджром. Ураза-байрам — {eid}." },
-      { q: "По какому методу рассчитывается время {cityIn}?", a: "Время на этой странице рассчитано по методу «{method}». В приложении Vakit можно выбрать один из 12 методов." },
+      { q: "По какому методу рассчитывается время {cityIn}?", a: "Время на этой странице рассчитано по методу «{method}». В приложении Vakit можно выбрать один из 23 методов." },
     ],
     hubTitle: "Время намаза по городам и расписание Рамадана {year} | Vakit",
     hubDescription: "Время намаза, расписание Рамадана {year} и направление киблы для городов мира. Vakit бесплатный и без рекламы; время намаза работает без интернета.",
@@ -482,7 +482,7 @@ const CITY_COPY = {
     homeLink: "Njihuni me aplikacionin Vakit →",
     faq: [
       { q: "Kur fillon Ramazani {year} {cityIn}?", a: "Sipas kalendarit, Ramazani fillon më {start}; syfyri i parë mbaron atë mëngjes me imsakun. Fitër Bajrami është më {eid}." },
-      { q: "Me cilën metodë llogariten vaktet {cityIn}?", a: "Vaktet në këtë faqe ndjekin metodën {method}. Në aplikacionin Vakit mund të zgjidhni mes 12 metodave." },
+      { q: "Me cilën metodë llogariten vaktet {cityIn}?", a: "Vaktet në këtë faqe ndjekin metodën {method}. Në aplikacionin Vakit mund të zgjidhni mes 23 metodave." },
     ],
     hubTitle: "Vaktet e namazit sipas qytetit dhe takvimet e Ramazanit {year} | Vakit",
     hubDescription: "Vaktet e namazit, takvimi i Ramazanit {year} dhe drejtimi i kiblës për {count} qytete. Vakit është falas dhe pa reklama; vaktet punojnë pa internet.",
@@ -525,7 +525,7 @@ const CITY_COPY = {
     homeLink: "Vakit tətbiqi ilə tanış olun →",
     faq: [
       { q: "{cityIn} Ramazan {year} nə vaxt başlayır?", a: "Təqvimə görə Ramazan {start} tarixində başlayır; ilk sahur həmin səhər imsakla bitir. Ramazan bayramı: {eid}." },
-      { q: "{city} üçün vaxtlar hansı metodla hesablanır?", a: "Bu səhifədəki vaxtlar {method} metoduna əsaslanır. Vakit tətbiqində 12 metoddan birini seçə bilərsiniz." },
+      { q: "{city} üçün vaxtlar hansı metodla hesablanır?", a: "Bu səhifədəki vaxtlar {method} metoduna əsaslanır. Vakit tətbiqində 23 metoddan birini seçə bilərsiniz." },
     ],
     hubTitle: "Şəhərlər üzrə namaz vaxtları və Ramazan {year} imsakiyyəsi | Vakit",
     hubDescription: "{count} şəhər üçün namaz vaxtları, Ramazan {year} imsakiyyəsi və qiblə istiqaməti. Vakit pulsuz və reklamsızdır; vaxtlar internetsiz işləyir.",
@@ -568,7 +568,7 @@ const CITY_COPY = {
     homeLink: "Kenali aplikasi Vakit →",
     faq: [
       { q: "Kapan Ramadhan {year} dimulai di {city}?", a: "Menurut kalender, Ramadhan dimulai pada {start}; sahur pertama berakhir saat Subuh pagi itu. Idul Fitri jatuh pada {eid}." },
-      { q: "Metode perhitungan apa yang dipakai untuk {city}?", a: "Waktu di halaman ini mengikuti metode {method}. Di aplikasi Vakit Anda bisa memilih dari 12 metode." },
+      { q: "Metode perhitungan apa yang dipakai untuk {city}?", a: "Waktu di halaman ini mengikuti metode {method}. Di aplikasi Vakit Anda bisa memilih dari 23 metode." },
     ],
     hubTitle: "Jadwal Sholat per Kota dan Imsakiyah Ramadhan {year} | Vakit",
     hubDescription: "Jadwal sholat, imsakiyah Ramadhan {year} dan arah kiblat untuk {count} kota. Vakit gratis dan tanpa iklan; jadwal sholat bisa dipakai tanpa internet.",
@@ -611,7 +611,7 @@ const CITY_COPY = {
     homeLink: "Kenali aplikasi Vakit →",
     faq: [
       { q: "Bilakah Ramadan {year} bermula di {city}?", a: "Mengikut kalendar, Ramadan bermula pada {start}; sahur pertama berakhir pada waktu Subuh pagi itu. Hari Raya Aidilfitri jatuh pada {eid}." },
-      { q: "Kaedah pengiraan apakah yang digunakan untuk {city}?", a: "Waktu di halaman ini mengikut kaedah {method}. Dalam aplikasi Vakit anda boleh memilih daripada 12 kaedah." },
+      { q: "Kaedah pengiraan apakah yang digunakan untuk {city}?", a: "Waktu di halaman ini mengikut kaedah {method}. Dalam aplikasi Vakit anda boleh memilih daripada 23 kaedah." },
     ],
     hubTitle: "Waktu Solat Mengikut Bandar dan Jadual Imsak Ramadan {year} | Vakit",
     hubDescription: "Waktu solat, jadual imsak Ramadan {year} dan arah kiblat untuk {count} bandar. Vakit percuma dan tanpa iklan; waktu solat berfungsi tanpa internet.",
@@ -656,7 +656,7 @@ const CITY_COPY = {
     homeLink: "รู้จักแอป Vakit →",
     faq: [
       { q: "รอมฎอน {year} ที่{city}เริ่มเมื่อไร?", a: "ตามปฏิทิน รอมฎอนเริ่มวันที่ {start} ซะฮูรแรกสิ้นสุดเมื่อเข้าเวลาอิมซากของเช้าวันนั้น วันอีดิลฟิฏริคือวันที่ {eid}" },
-      { q: "เวลาละหมาด{city}คำนวณด้วยวิธีใด?", a: "เวลาในหน้านี้ใช้วิธี {method} ในแอป Vakit คุณเลือกได้จาก 12 วิธี" },
+      { q: "เวลาละหมาด{city}คำนวณด้วยวิธีใด?", a: "เวลาในหน้านี้ใช้วิธี {method} ในแอป Vakit คุณเลือกได้จาก 23 วิธี" },
     ],
     hubTitle: "เวลาละหมาดแยกตามเมือง และตารางรอมฎอน {year} | Vakit",
     hubDescription: "เวลาละหมาด ตารางรอมฎอน {year} และทิศกิบลัตของ {count} เมือง Vakit ใช้ฟรี ไม่มีโฆษณา ดูเวลาละหมาดได้แม้ไม่มีอินเทอร์เน็ต",

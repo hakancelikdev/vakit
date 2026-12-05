@@ -3,7 +3,7 @@ module.exports = {
   META: {
     title: "Vakit: Jadwal Sholat & Adzan",
     description:
-      "Gratis, tanpa iklan, tanpa akun; jadwal salat bisa offline. Pantau jadwal salat, temukan arah kiblat, baca Al-Qur'an. iPhone, iPad, Apple Watch, Mac, dan Android; 25 bahasa, 12 metode perhitungan, Aktivitas Langsung, widget Layar Terkunci, khotbah Jumat, catatan salat kada.",
+      "Gratis, tanpa iklan, tanpa akun; jadwal salat bisa offline. Pantau jadwal salat, temukan arah kiblat, baca Al-Qur'an. iPhone, iPad, Apple Watch, Mac, dan Android; 25 bahasa, 23 metode perhitungan, Aktivitas Langsung, widget Layar Terkunci, khotbah Jumat, catatan salat kada.",
     keywords:
       "jadwal sholat, jadwal salat, waktu sholat, adzan, azan, arah kiblat, kompas kiblat, al quran, alquran offline, murottal, yasin, tasbih digital, dzikir, doa, hadis, puasa, imsakiyah, kalender hijriah, widget sholat, aplikasi muslim",
   },
@@ -45,7 +45,7 @@ module.exports = {
     downloadCta2: "Unduh di App Store", explore: "Jelajahi fitur →",
     playCta: "Unduh di Google Play",
     "faq-android-q": "Apakah Vakit ada di Android?",
-    "faq-android-a": "Ya. Vakit ada di Google Play untuk Android 8.0 dan yang lebih baru — gratis dan tanpa iklan, dengan 12 metode perhitungan dan 25 bahasa yang sama. Apple Watch, Mac, dan sinkronisasi iCloud hanya untuk perangkat Apple.",
+    "faq-android-a": "Ya. Vakit ada di Google Play untuk Android 8.0 dan yang lebih baru — gratis dan tanpa iklan, dengan 12 metode perhitungan dan 25 bahasa. Apple Watch, Mac, dan sinkronisasi iCloud hanya untuk perangkat Apple.",
     playTestCta: "Coba di Android",
     "and-h1": "Di Android,",
     "and-h2": "dalam uji tertutup.",
@@ -53,7 +53,7 @@ module.exports = {
     "and-s1": "Pertama, gabung ke grup pengujian",
     "and-s2": "Lalu unduh di Google Play",
     "and-note": "Di kedua langkah kamu masuk dengan akun Google — akun yang sama dengan di Play.",
-    "faq-android-a-test": "Ya — saat ini dalam uji tertutup di Google Play (Android 8.0 dan yang lebih baru). Pertama gabung ke groups.google.com/g/vakit-android-test, lalu pasang dari play.google.com/apps/testing/com.hakancelikdev.vakit. Gratis dan tanpa iklan, dengan 12 metode perhitungan dan 25 bahasa yang sama. Apple Watch, Mac, dan sinkronisasi iCloud hanya untuk perangkat Apple.",
+    "faq-android-a-test": "Ya — saat ini dalam uji tertutup di Google Play (Android 8.0 dan yang lebih baru). Pertama gabung ke groups.google.com/g/vakit-android-test, lalu pasang dari play.google.com/apps/testing/com.hakancelikdev.vakit. Gratis dan tanpa iklan, dengan 12 metode perhitungan dan 25 bahasa. Apple Watch, Mac, dan sinkronisasi iCloud hanya untuk perangkat Apple.",
     footContact: "Kontak", footFeedback: "Masukan",
     footPrivacy: "Privasi", footTerms: "Ketentuan", footPress: "Pers",
     footSig: "Dibuat dengan sepenuh hati · © 2026 Hakan Çelik",
@@ -69,7 +69,7 @@ module.exports = {
     moscow: "Moskow", tirana: "Tirana", nairobi: "Nairobi", bangkok: "Bangkok", urumqi: "Urumqi", beijing: "Beijing",
   },
   FEATURES: [
-    { n: "Jadwal Salat", d: "12 metode perhitungan, mengikuti zona waktu, mendeteksi perjalanan." },
+    { n: "Jadwal Salat", d: "23 metode perhitungan, mengikuti zona waktu, mendeteksi perjalanan." },
     { n: "Langit Hidup", d: "Bintang dan bulan sungguhan di busur hari — sesuai tempatmu, saat ini juga." },
     { n: "Waktu Salat Sunah", d: "Isyraq, Duha, Awwabin, dan bagian-bagian malam; opsional." },
     { n: "Lokasi Manual", d: "Atur lokasi sendiri, atau biarkan ia mengikutimu saat bepergian." },
@@ -142,7 +142,7 @@ module.exports = {
     { f: "Iklan", o: "Iklan kasino dan iklan tak pantas, tampil di samping konten agama.", v: "Sepenuhnya bebas iklan, bahkan yang opsional pun tidak: Vakit tidak menampilkan iklan sama sekali." },
     { f: "Offline", o: "Fitur utama butuh koneksi internet.", v: "Jadwal salat, notifikasi, kiblat, dan zikir jalan offline sejak pertama dibuka; Al-Qur'an dan hadis setelah diunduh sekali." },
     { f: "Layar Terkunci", o: "Widget rusak setiap kali iOS diperbarui.", v: "Aktivitas Langsung dan Dynamic Island; StandBy sejak iOS 17." },
-    { f: "Akurasi", o: "Meleset saat pergantian jam musim panas, metode perhitungan terbatas.", v: "12 metode, mengikuti zona waktu, mendeteksi perjalanan." },
+    { f: "Akurasi", o: "Meleset saat pergantian jam musim panas, metode perhitungan terbatas.", v: "23 metode, mengikuti zona waktu, mendeteksi perjalanan." },
     { f: "Perangkat", o: "Hanya ponsel; jam tangan dan desktop tidak ada atau setengah jadi.", v: "iPhone, iPad, dan Mac lewat iCloud; Apple Watch tersinkron melalui iPhone." },
     { f: "Desain", o: "Tampilan usang; ada saja yang mundur tiap kali diperbarui.", v: "Liquid Glass di iOS 26, berjalan sejak iOS 16.4. Tenang, modern, cepat." },
     { f: "Biaya", o: "Dinding berbayar, langganan, tingkatan ‘premium’.", v: "Gratis. Tanpa tingkatan, tanpa bujukan upgrade." },
@@ -165,7 +165,7 @@ module.exports = {
     { q: "Apakah bisa dipakai tanpa internet?", a: "Bisa. Jadwal salat dihitung di ponselmu berdasarkan lokasimu, dan notifikasi, widget, kiblat, zikir, tasbih, serta Asmaul Husna bekerja offline sejak pertama dibuka. Teks dan terjemahan Al-Qur'an, kitab-kitab hadis, dan tafsir cukup diunduh sekali, lalu bisa dipakai tanpa internet." },
     { q: "Apakah notifikasi tetap datang meski aplikasi tidak pernah dibuka?", a: "Ya. Notifikasi dijadwalkan secara lokal di perangkat, jadi tetap datang meski aplikasi ditutup. Jika kamu memberi izin lokasi ‘Selalu’, Vakit akan menghitung ulang jadwal secara diam-diam setelah kamu bepergian." },
     { q: "Apakah semuanya benar-benar gratis?", a: "Ya. Seluruh aplikasi gratis: tanpa dinding berbayar, tanpa tingkatan ‘premium’, dan tidak ada yang dikunci. Kalau kamu ingin mendukungnya, kamu bisa berdonasi sekali atau bulanan; donasi tidak membuka apa pun, karena tidak ada yang dikunci." },
-    { q: "Dari mana jadwal salat berasal?", a: "Tidak diambil dari server. Vakit menghitungnya di perangkatmu dengan metode pilihanmu — ada 12 metode — dan koordinat lokasimu." },
+    { q: "Dari mana jadwal salat berasal?", a: "Tidak diambil dari server. Vakit menghitungnya di perangkatmu dengan metode pilihanmu — ada 23 metode — dan koordinat lokasimu." },
     { q: "Tersedia dalam bahasa apa saja?", a: "Antarmuka aplikasi tersedia dalam 25 bahasa: Turki, Inggris, Arab, Jerman, Prancis, Spanyol, Italia, Belanda, Portugis, Denmark, Rusia, Azerbaijan, Albania, Indonesia, Melayu, Mandarin, Jepang, Thai, Hindi, Bengali, Urdu, Persia, Uighur, Swahili, dan Fula. Jika bahasa perangkatmu didukung, aplikasi otomatis terbuka dalam bahasa itu; kamu bisa menggantinya kapan saja di Pengaturan. Dalam bahasa Arab, Urdu, Persia, dan Uighur, seluruh antarmuka berjalan dari kanan ke kiri. Terjemahan Al-Qur'an bisa diunduh dalam semua 24 bahasa selain Arab, tafsir dalam 20 bahasa, dan terjemahan hadis dalam 16 bahasa; konten yang tidak tersedia dalam bahasamu dibuka dalam bahasa Inggris. Khotbah Jumat hadir dalam bahasa yang diterbitkan Diyanet (Turki, dan pada sebagian pekan Inggris serta Arab)." },
     { q: "Bisa dipakai di perangkat apa saja?", a: "iPhone, iPad, Apple Watch, dan Mac. Di iPad, ini aplikasi yang sama di layar yang lebih besar, dan catatanmu tetap sama di semua perangkat lewat iCloud. Sejak versi 1.7.0, Vakit juga hadir di Mac: salat berikutnya dan hitung mundurnya di bilah menu, pintasan keyboard, widget desktop, serta tab di bilah samping sejak macOS 15. Jadwal salat, Al-Qur'an, hadis, zikir, dan catatan ibadah tersinkron dengan iPhone lewat akun iCloud yang sama. Karena Mac tidak punya kompas, tab Kiblat di Mac menampilkan arah dan jarak ke Ka'bah dalam bentuk teks." },
     { q: "Bisakah saya memilih suara azan?", a: "Bisa. Dengan pilihan Azan, setiap waktu salat dikumandangkan dalam maqamnya sendiri: Subuh saba, Zuhur ussak, Asar rast, Magrib segah, Isya hicaz. Kamu juga bisa memasang suara notifikasi berbeda untuk tiap waktu salat; suara notifikasi khusus diunduh sekali saat pertama kali kamu memilihnya. Rekaman azan sudah ada di dalam aplikasi, jadi memutarnya tidak butuh internet." },

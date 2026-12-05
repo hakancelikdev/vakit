@@ -3,7 +3,7 @@ module.exports = {
   META: {
     title: "Vakit: Waktu Solat & Azan",
     description:
-      "Percuma, tanpa iklan, tanpa akaun; waktu solat berfungsi luar talian. Semak waktu solat, cari arah kiblat, baca Al-Quran. iPhone, iPad, Apple Watch, Mac dan Android; 25 bahasa, 12 kaedah pengiraan, Aktiviti Langsung, widget Skrin Kunci, khutbah Jumaat, catatan solat qada.",
+      "Percuma, tanpa iklan, tanpa akaun; waktu solat berfungsi luar talian. Semak waktu solat, cari arah kiblat, baca Al-Quran. iPhone, iPad, Apple Watch, Mac dan Android; 25 bahasa, 23 kaedah pengiraan, Aktiviti Langsung, widget Skrin Kunci, khutbah Jumaat, catatan solat qada.",
     keywords:
       "waktu solat, jadual solat, azan, arah kiblat, kompas kiblat, qiblat finder, al quran, quran offline, yasin, surah, tasbih digital, zikir, doa, azkar, hadis, puasa, imsak, kalendar hijrah, widget solat, aplikasi muslim malaysia",
   },
@@ -45,7 +45,7 @@ module.exports = {
     downloadCta2: "Muat turun di App Store", explore: "Terokai ciri →",
     playCta: "Muat turun di Google Play",
     "faq-android-q": "Adakah Vakit untuk Android?",
-    "faq-android-a": "Ya. Vakit ada di Google Play untuk Android 8.0 dan ke atas — percuma dan tanpa iklan, dengan 12 kaedah pengiraan dan 25 bahasa yang sama. Apple Watch, Mac dan penyegerakan iCloud hanya untuk peranti Apple.",
+    "faq-android-a": "Ya. Vakit ada di Google Play untuk Android 8.0 dan ke atas — percuma dan tanpa iklan, dengan 12 kaedah pengiraan dan 25 bahasa. Apple Watch, Mac dan penyegerakan iCloud hanya untuk peranti Apple.",
     playTestCta: "Cuba di Android",
     "and-h1": "Di Android,",
     "and-h2": "dalam ujian tertutup.",
@@ -53,7 +53,7 @@ module.exports = {
     "and-s1": "Mula-mula, sertai kumpulan ujian",
     "and-s2": "Kemudian muat turun di Google Play",
     "and-note": "Kedua-dua langkah meminta anda log masuk dengan akaun Google — yang sama anda guna di Play.",
-    "faq-android-a-test": "Ya — kini dalam ujian tertutup di Google Play (Android 8.0 dan ke atas). Mula-mula sertai groups.google.com/g/vakit-android-test, kemudian pasang dari play.google.com/apps/testing/com.hakancelikdev.vakit. Percuma dan tanpa iklan, dengan 12 kaedah pengiraan dan 25 bahasa yang sama. Apple Watch, Mac dan penyegerakan iCloud hanya untuk peranti Apple.",
+    "faq-android-a-test": "Ya — kini dalam ujian tertutup di Google Play (Android 8.0 dan ke atas). Mula-mula sertai groups.google.com/g/vakit-android-test, kemudian pasang dari play.google.com/apps/testing/com.hakancelikdev.vakit. Percuma dan tanpa iklan, dengan 12 kaedah pengiraan dan 25 bahasa. Apple Watch, Mac dan penyegerakan iCloud hanya untuk peranti Apple.",
     footContact: "Hubungi", footFeedback: "Maklum Balas",
     footPrivacy: "Privasi", footTerms: "Terma", footPress: "Media",
     footSig: "Dibuat dengan teliti · © 2026 Hakan Çelik",
@@ -69,7 +69,7 @@ module.exports = {
     moscow: "Moscow", tirana: "Tirana", nairobi: "Nairobi", bangkok: "Bangkok", urumqi: "Urumqi", beijing: "Beijing",
   },
   FEATURES: [
-    { n: "Waktu Solat", d: "12 kaedah pengiraan, peka zon waktu, mengesan perjalanan." },
+    { n: "Waktu Solat", d: "23 kaedah pengiraan, peka zon waktu, mengesan perjalanan." },
     { n: "Langit Hidup", d: "Bintang dan bulan sebenar pada lengkung hari — ikut tempat anda, pada saat ini." },
     { n: "Waktu Solat Sunat", d: "Isyraq, Duha, Awwabin dan bahagian-bahagian malam; pilihan." },
     { n: "Lokasi Manual", d: "Tetapkan lokasi sendiri, atau biar ia mengikut anda semasa bermusafir." },
@@ -142,7 +142,7 @@ module.exports = {
     { f: "Iklan", o: "Iklan kasino dan iklan tidak sesuai, dipaparkan di sebelah kandungan agama.", v: "Bebas iklan sepenuhnya, termasuk yang pilihan: Vakit langsung tidak memaparkan iklan." },
     { f: "Luar talian", o: "Ciri utama memerlukan sambungan internet.", v: "Waktu solat, pemberitahuan, kiblat dan zikir berfungsi luar talian sejak kali pertama dibuka; Al-Quran dan hadis selepas dimuat turun sekali." },
     { f: "Skrin Kunci", o: "Widget rosak setiap kali iOS dikemas kini.", v: "Aktiviti Langsung dan Dynamic Island; StandBy sejak iOS 17." },
-    { f: "Ketepatan", o: "Ralat waktu musim panas, kaedah pengiraan terhad.", v: "12 kaedah, peka zon waktu, mengesan perjalanan." },
+    { f: "Ketepatan", o: "Ralat waktu musim panas, kaedah pengiraan terhad.", v: "23 kaedah, peka zon waktu, mengesan perjalanan." },
     { f: "Peranti", o: "Telefon sahaja; jam tangan dan desktop tiada atau separuh siap.", v: "iPhone, iPad dan Mac melalui iCloud; Apple Watch diselaraskan melalui iPhone." },
     { f: "Reka bentuk", o: "Antara muka lapuk; ada sahaja yang rosak selepas setiap kemas kini.", v: "Liquid Glass pada iOS 26, berfungsi sejak iOS 16.4. Tenang, moden, pantas." },
     { f: "Kos", o: "Dinding bayaran, langganan, peringkat ‘premium’.", v: "Percuma. Tiada peringkat, tiada desakan naik taraf." },
@@ -165,7 +165,7 @@ module.exports = {
     { q: "Bolehkah ia berfungsi tanpa internet?", a: "Boleh. Waktu solat dikira dalam telefon anda berdasarkan lokasi anda, dan pemberitahuan, widget, kiblat, zikir, tasbih serta Asmaul Husna berfungsi luar talian sejak kali pertama dibuka. Teks dan terjemahan Al-Quran, kitab hadis dan tafsir perlu dimuat turun sekali, kemudian berfungsi tanpa internet." },
     { q: "Adakah pemberitahuan tetap sampai walaupun saya tidak membuka aplikasi?", a: "Ya. Pemberitahuan dijadualkan secara setempat dalam peranti, jadi ia tetap sampai walaupun aplikasi ditutup. Jika anda memberi kebenaran lokasi ‘Sentiasa’, Vakit akan mengira semula waktu secara senyap selepas anda bermusafir." },
     { q: "Adakah semuanya benar-benar percuma?", a: "Ya. Seluruh aplikasi percuma: tanpa dinding bayaran atau peringkat ‘premium’, dan tiada apa-apa yang dikunci. Jika anda ingin menyokongnya, anda boleh menderma sekali atau setiap bulan; dermaan tidak membuka kunci apa-apa kerana tiada apa-apa yang dikunci." },
-    { q: "Dari mana datangnya waktu solat?", a: "Ia tidak diambil dari pelayan. Vakit mengiranya dalam peranti anda menggunakan kaedah pilihan anda — terdapat 12 kaedah — dan koordinat lokasi anda." },
+    { q: "Dari mana datangnya waktu solat?", a: "Ia tidak diambil dari pelayan. Vakit mengiranya dalam peranti anda menggunakan kaedah pilihan anda — terdapat 23 kaedah — dan koordinat lokasi anda." },
     { q: "Dalam bahasa apakah aplikasi ini tersedia?", a: "Antara muka aplikasi tersedia dalam 25 bahasa: Turki, Inggeris, Arab, Jerman, Perancis, Sepanyol, Itali, Belanda, Portugis, Denmark, Rusia, Azerbaijan, Albania, Indonesia, Melayu, Cina, Jepun, Thai, Hindi, Bengali, Urdu, Parsi, Uighur, Swahili dan Fula. Jika bahasa peranti anda disokong, aplikasi dibuka dalam bahasa itu secara automatik; anda boleh menukarnya di Tetapan pada bila-bila masa. Dalam bahasa Arab, Urdu, Parsi dan Uighur, keseluruhan antara muka bergerak dari kanan ke kiri. Terjemahan Al-Quran boleh dimuat turun dalam kesemua 24 bahasa selain bahasa Arab, tafsir dalam 20 bahasa dan terjemahan hadis dalam 16 bahasa; kandungan yang tiada dalam bahasa anda dibuka dalam bahasa Inggeris. Khutbah Jumaat hadir dalam bahasa yang diterbitkan oleh Diyanet (Turki, dan pada sesetengah minggu Inggeris dan Arab)." },
     { q: "Pada peranti apakah ia berfungsi?", a: "iPhone, iPad, Apple Watch dan Mac. Di iPad, ia aplikasi yang sama pada skrin lebih besar, dan catatan anda kekal sama di semua peranti melalui iCloud. Sejak versi 1.7.0, Vakit turut berfungsi di Mac: solat seterusnya dan kiraan detik di bar menu, pintasan papan kekunci, widget desktop, dan tab di bar sisi sejak macOS 15. Waktu solat, Al-Quran, hadis, zikir dan catatan ibadah diselaraskan dengan iPhone anda melalui akaun iCloud yang sama. Tab Kiblat di Mac memaparkan arah dan jarak ke Kaabah dalam bentuk teks, kerana Mac tidak mempunyai perkakasan kompas." },
     { q: "Bolehkah saya memilih bunyi azan?", a: "Boleh. Dengan pilihan Azan, setiap waktu dikumandangkan dalam maqamnya sendiri: Subuh saba, Zohor ussak, Asar rast, Maghrib segah, Isyak hicaz. Anda juga boleh menetapkan bunyi pemberitahuan berbeza bagi setiap waktu solat; bunyi pemberitahuan khas dimuat turun sekali apabila anda mula-mula memilihnya. Rakaman azan disertakan bersama aplikasi, jadi memainkannya tidak memerlukan internet." },

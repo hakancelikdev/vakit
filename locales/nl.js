@@ -3,7 +3,7 @@ module.exports = {
   META: {
     title: "Vakit: Gebedstijden & Widget",
     description:
-      "Gratis, zonder advertenties, zonder account; gebedstijden werken offline. Volg de gebedstijden, vind de qibla, lees de Koran. iPhone, iPad, Apple Watch, Mac en Android; 25 talen, 12 berekeningsmethoden, live activiteiten, widgets voor het toegangsscherm, vrijdagpreek, qada bijhouden.",
+      "Gratis, zonder advertenties, zonder account; gebedstijden werken offline. Volg de gebedstijden, vind de qibla, lees de Koran. iPhone, iPad, Apple Watch, Mac en Android; 25 talen, 23 berekeningsmethoden, live activiteiten, widgets voor het toegangsscherm, vrijdagpreek, qada bijhouden.",
     keywords:
       "gebedstijden, namaz vakitleri, qibla, koran app, islamitische app, moslim app, gebeds app, ezan, adhan, athan, azan, gebedstijden widget, dhikr teller, hadith, ramadan, vasten, moskee, hidjri kalender, namaz, dua",
   },
@@ -45,7 +45,7 @@ module.exports = {
     downloadCta2: "Download in de App Store", explore: "Ontdek de functies →",
     playCta: "Download op Google Play",
     "faq-android-q": "Is Vakit er ook voor Android?",
-    "faq-android-a": "Ja. Vakit staat op Google Play voor Android 8.0 en nieuwer — gratis en zonder advertenties, met dezelfde 12 berekeningsmethoden en 25 talen. Apple Watch, Mac en iCloud-synchronisatie zijn er alleen op Apple-apparaten.",
+    "faq-android-a": "Ja. Vakit staat op Google Play voor Android 8.0 en nieuwer — gratis en zonder advertenties, met 12 berekeningsmethoden en 25 talen. Apple Watch, Mac en iCloud-synchronisatie zijn er alleen op Apple-apparaten.",
     playTestCta: "Probeer het op Android",
     "and-h1": "Op Android",
     "and-h2": "in gesloten test.",
@@ -53,7 +53,7 @@ module.exports = {
     "and-s1": "Word eerst lid van de testgroep",
     "and-s2": "Download het daarna op Google Play",
     "and-note": "Bij beide stappen log je in met je Google-account — hetzelfde dat je in Play gebruikt.",
-    "faq-android-a-test": "Ja — het is in gesloten test op Google Play (Android 8.0 en nieuwer). Word eerst lid van groups.google.com/g/vakit-android-test en installeer het daarna via play.google.com/apps/testing/com.hakancelikdev.vakit. Gratis en zonder advertenties, met dezelfde 12 berekeningsmethoden en 25 talen. Apple Watch, Mac en iCloud-synchronisatie zijn er alleen op Apple-apparaten.",
+    "faq-android-a-test": "Ja — het is in gesloten test op Google Play (Android 8.0 en nieuwer). Word eerst lid van groups.google.com/g/vakit-android-test en installeer het daarna via play.google.com/apps/testing/com.hakancelikdev.vakit. Gratis en zonder advertenties, met 12 berekeningsmethoden en 25 talen. Apple Watch, Mac en iCloud-synchronisatie zijn er alleen op Apple-apparaten.",
     footContact: "Contact", footFeedback: "Feedback",
     footPrivacy: "Privacy", footTerms: "Voorwaarden", footPress: "Pers",
     footSig: "Met zorg gemaakt · © 2026 Hakan Çelik",
@@ -69,7 +69,7 @@ module.exports = {
     moscow: "Moskou", tirana: "Tirana", nairobi: "Nairobi", bangkok: "Bangkok", urumqi: "Ürümqi", beijing: "Peking",
   },
   FEATURES: [
-    { n: "Gebedstijden", d: "12 berekeningsmethoden, houdt rekening met tijdzones, merkt het als je reist." },
+    { n: "Gebedstijden", d: "23 berekeningsmethoden, houdt rekening met tijdzones, merkt het als je reist." },
     { n: "Levende hemel", d: "Echte sterren en de maan op de dagboog – voor waar jij nu bent." },
     { n: "Vrijwillige gebedstijden", d: "Isjraq, Doeha, Awwabin en de delen van de nacht; optioneel." },
     { n: "Handmatige locatie", d: "Stel je locatie zelf in, of laat die je volgen als je reist." },
@@ -142,7 +142,7 @@ module.exports = {
     { f: "Advertenties", o: "Casino- en ongepaste advertenties naast religieuze inhoud.", v: "Volledig reclamevrij, ook niet vrijwillig: Vakit toont helemaal geen advertenties." },
     { f: "Offline", o: "Basisfuncties hebben internet nodig.", v: "Gebedstijden, meldingen, qibla en dhikr werken offline vanaf de eerste keer openen; de Koran en hadith na één download." },
     { f: "Toegangsscherm", o: "Widgets gaan stuk bij iOS-updates.", v: "Live activiteit en Dynamic Island; StandBy vanaf iOS 17." },
-    { f: "Nauwkeurigheid", o: "Fouten rond zomer- en wintertijd, weinig berekeningsmethoden.", v: "12 methoden, houdt rekening met tijdzones, merkt het als je reist." },
+    { f: "Nauwkeurigheid", o: "Fouten rond zomer- en wintertijd, weinig berekeningsmethoden.", v: "23 methoden, houdt rekening met tijdzones, merkt het als je reist." },
     { f: "Apparaten", o: "Alleen de telefoon; horloge en desktop ontbreken of zijn half af.", v: "iPhone, iPad en Mac via iCloud; de Apple Watch synchroniseert via de iPhone." },
     { f: "Ontwerp", o: "Verouderde interfaces; na elke update een stap terug.", v: "Liquid Glass op iOS 26, werkt vanaf iOS 16.4. Rustig, modern, snel." },
     { f: "Kosten", o: "Betaalmuren, abonnementen, 'premium'-niveaus.", v: "Gratis. Geen niveaus, geen upsell." },
@@ -165,7 +165,7 @@ module.exports = {
     { q: "Werkt de app zonder internet?", a: "Ja. Gebedstijden worden op je telefoon berekend op basis van je locatie, en meldingen, widgets, qibla, dhikr, tesbihat en de 99 namen van Allah werken offline vanaf de eerste keer openen. De Korantekst en vertaling, de hadithverzamelingen en de tafsir download je één keer; daarna werken ze zonder internet." },
     { q: "Krijg ik meldingen, ook als ik de app nooit open?", a: "Ja. Ze worden lokaal op je apparaat ingepland, dus je krijgt ze ook als de app gesloten is. Geef je 'Altijd' locatietoegang, dan rekent Vakit na een reis de tijden stilletjes opnieuw uit." },
     { q: "Is echt alles gratis?", a: "Ja. De hele app is gratis: geen betaalmuur, geen 'premium'-niveau, niets zit op slot. Wil je Vakit steunen, dan kun je eenmalig of maandelijks doneren; dat ontgrendelt niets, want er zit niets op slot." },
-    { q: "Waar komen de gebedstijden vandaan?", a: "Ze worden niet van een server gehaald. Vakit berekent ze op je apparaat, met de methode die je kiest (er zijn er 12) en je coördinaten." },
+    { q: "Waar komen de gebedstijden vandaan?", a: "Ze worden niet van een server gehaald. Vakit berekent ze op je apparaat, met de methode die je kiest (er zijn er 23) en je coördinaten." },
     { q: "In welke talen is de app beschikbaar?", a: "De interface van de app is er in 25 talen: Turks, Engels, Arabisch, Duits, Frans, Spaans, Italiaans, Nederlands, Portugees, Deens, Russisch, Azerbeidzjaans, Albanees, Indonesisch, Maleis, Chinees, Japans, Thai, Hindi, Bengaals, Urdu, Perzisch, Oeigoers, Swahili en Fula. Wordt de taal van je apparaat ondersteund, dan opent de app daar automatisch in; je kunt dit altijd wijzigen in Instellingen. In het Arabisch, Urdu, Perzisch en Oeigoers loopt de hele interface van rechts naar links. De Koranvertaling kun je downloaden in alle 24 talen behalve het Arabisch, de tafsir in 20 en de hadithvertalingen in 16; inhoud die niet in jouw taal bestaat, opent in het Engels. De vrijdagpreek verschijnt in de talen waarin Diyanet hem publiceert (Turks, en sommige weken ook Engels en Arabisch)." },
     { q: "Op welke apparaten werkt de app?", a: "iPhone, iPad, Apple Watch en Mac. Op de iPad is het dezelfde app op een groter scherm, en via iCloud blijven je gegevens op al je apparaten gelijk. Sinds versie 1.7.0 werkt Vakit ook op de Mac: het volgende gebed en de aftelling in de menubalk, toetscombinaties, bureaubladwidgets en vanaf macOS 15 tabbladen in de navigatiekolom. Gebedstijden, Koran, hadith, dhikr en je ibada-gegevens synchroniseren met je iPhone via hetzelfde iCloud-account. Omdat een Mac geen kompas heeft, toont het qibla-tabblad de richting en afstand tot de Kaäba als tekst." },
     { q: "Kan ik het adhan-geluid kiezen?", a: "Ja. Met de optie Adhan klinkt elk gebed in zijn eigen makam: Fajr saba, Dhuhr uşşak, Asr rast, Maghrib segah, Isha hicaz. Je kunt ook per gebed een ander meldingsgeluid instellen; extra meldingsgeluiden worden één keer gedownload, wanneer je ze voor het eerst kiest. De opnames zitten in de app, dus afspelen kan zonder verbinding." },

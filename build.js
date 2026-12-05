@@ -1959,7 +1959,7 @@ Android (closed testing): join ${SITE.play.test.group}, then install from ${SITE
   monthly donations unlock nothing.
 - **Completely ad-free.** No screen shows an ad, and there is no opt-in ad either.
 - **Offline-first.** Prayer times are calculated on the device from your coordinates
-  using one of 12 calculation methods — not fetched from a server. Quran, qibla,
+  using one of 23 calculation methods — not fetched from a server. Quran, qibla,
   dhikr and the calendar all work with no connection.
 - **Private by design.** Coordinates never reach Vakit's servers — only country, city
   and district do. To show the place name and nearby mosques, the device sends

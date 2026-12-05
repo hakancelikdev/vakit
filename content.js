@@ -57,7 +57,7 @@ const SITE = {
   },
   // Methods the user can pick: CalculationMethod.userSelectableCases in
   // VakitApp-Swift (every case except .other, which the menu hides).
-  calcMethods: 12,
+  calcMethods: 23,
 };
 
 /**
@@ -243,14 +243,14 @@ const META = {
   tr: {
     title: "Vakit: Namaz Vakitleri, Ezan Vakti, Kıble ve Kur'an",
     description:
-      "Namaz vakitleri ve ezan vakti internetsiz; Diyanet dahil 12 hesaplama yöntemi, kıble pusulası, Kur'an. Ücretsiz, reklamsız, hesapsız. iPhone ve Android.",
+      "Namaz vakitleri ve ezan vakti internetsiz; Diyanet dahil 23 hesaplama yöntemi, kıble pusulası, Kur'an. Ücretsiz, reklamsız, hesapsız. iPhone ve Android.",
     keywords:
       "namaz vakitleri, vakit, kıble yönü, namaz vakti, kuran, kur'an-ı kerim, hatim, tefsir, zikir, zikirmatik, ibadet takibi, kaza namazı takibi, cuma hutbesi, kerahat vakitleri, sahur alarmı, apple watch, ipad, mac uygulaması, ezan sesi, hatim takibi, islamic app, prayer times, qibla direction, quran, hicri takvim, live activities, widget, dynamic island, namaz uygulaması",
   },
   en: {
     title: "Vakit: Prayer Times, Adhan, Qibla & Quran",
     description:
-      "Prayer times that work offline, adhan alerts, Qibla compass and the Quran. 12 calculation methods, 25 languages. Free, no ads, no account. iPhone & Android.",
+      "Prayer times that work offline, adhan alerts, Qibla compass and the Quran. 23 calculation methods, 25 languages. Free, no ads, no account. iPhone & Android.",
     keywords:
       "prayer times, qibla direction, quran app, islamic app, muslim prayer app, adhan, salah tracker, qada tracker, dhikr counter, hijri calendar, apple watch prayer times, ipad prayer times, mac prayer times, live activities, prayer widget, free prayer app, ad-free islamic app",
   },
@@ -295,7 +295,7 @@ const COPY = {
     downloadCta2: "App Store'dan İndir", explore: "Özellikleri keşfet →",
     playCta: "Google Play'den İndir",
     "faq-android-q": "Android'de var mı?",
-    "faq-android-a": "Evet. Vakit, Android 8.0 ve üzeri cihazlarda Google Play'de; ücretsiz ve reklamsız, aynı 12 hesaplama yöntemi ve 25 dille. Apple Watch, Mac ve iCloud senkronu Apple cihazlarına özel.",
+    "faq-android-a": "Evet. Vakit, Android 8.0 ve üzeri cihazlarda Google Play'de; ücretsiz ve reklamsız, 12 hesaplama yöntemi ve 25 dille. Apple Watch, Mac ve iCloud senkronu Apple cihazlarına özel.",
     playTestCta: "Android'de dene",
     "and-h1": "Android'de",
     "and-h2": "kapalı testte.",
@@ -303,7 +303,7 @@ const COPY = {
     "and-s1": "Önce test grubuna katıl",
     "and-s2": "Sonra Google Play'den indir",
     "and-note": "İki adımda da Google hesabınla giriş yaparsın; Play'de kullandığın hesapla aynı olmalı.",
-    "faq-android-a-test": "Evet, şu an Google Play'de kapalı testte (Android 8.0 ve üzeri). Önce groups.google.com/g/vakit-android-test grubuna katıl, sonra play.google.com/apps/testing/com.hakancelikdev.vakit adresinden indir. Ücretsiz ve reklamsız; aynı 12 hesaplama yöntemi ve 25 dil. Apple Watch, Mac ve iCloud senkronu Apple cihazlarına özel.",
+    "faq-android-a-test": "Evet, şu an Google Play'de kapalı testte (Android 8.0 ve üzeri). Önce groups.google.com/g/vakit-android-test grubuna katıl, sonra play.google.com/apps/testing/com.hakancelikdev.vakit adresinden indir. Ücretsiz ve reklamsız; 12 hesaplama yöntemi ve 25 dil. Apple Watch, Mac ve iCloud senkronu Apple cihazlarına özel.",
     footContact: "İletişim", footFeedback: "Geri Bildirim",
     footPrivacy: "Gizlilik", footTerms: "Şartlar", footPress: "Basın",
     footSig: "Özenle yapıldı · © 2026 Hakan Çelik",
@@ -348,7 +348,7 @@ const COPY = {
     downloadCta2: "Download on the App Store", explore: "Explore features →",
     playCta: "Download on Google Play",
     "faq-android-q": "Is Vakit on Android?",
-    "faq-android-a": "Yes. Vakit is on Google Play for Android 8.0 and later — free and ad-free, with the same 12 calculation methods and 25 languages. Apple Watch, Mac and iCloud sync are Apple-only.",
+    "faq-android-a": "Yes. Vakit is on Google Play for Android 8.0 and later — free and ad-free, with 12 calculation methods and 25 languages. Apple Watch, Mac and iCloud sync are Apple-only.",
     playTestCta: "Try it on Android",
     "and-h1": "On Android,",
     "and-h2": "in closed testing.",
@@ -356,7 +356,7 @@ const COPY = {
     "and-s1": "First, join the test group",
     "and-s2": "Then get it on Google Play",
     "and-note": "Both steps ask you to sign in with your Google account — the same one you use on Play.",
-    "faq-android-a-test": "Yes — it is in closed testing on Google Play (Android 8.0 and later). First join groups.google.com/g/vakit-android-test, then install from play.google.com/apps/testing/com.hakancelikdev.vakit. Free and ad-free, with the same 12 calculation methods and 25 languages. Apple Watch, Mac and iCloud sync are Apple-only.",
+    "faq-android-a-test": "Yes — it is in closed testing on Google Play (Android 8.0 and later). First join groups.google.com/g/vakit-android-test, then install from play.google.com/apps/testing/com.hakancelikdev.vakit. Free and ad-free, with 12 calculation methods and 25 languages. Apple Watch, Mac and iCloud sync are Apple-only.",
     footContact: "Contact", footFeedback: "Feedback",
     footPrivacy: "Privacy", footTerms: "Terms", footPress: "Press",
     footSig: "Made with care · © 2026 Hakan Çelik",
@@ -395,7 +395,7 @@ const CITIES = {
 // in every language.
 const FEATURES = {
   tr: [
-    { n: "Namaz Vakitleri", d: "12 hesaplama yöntemi, zaman dilimine duyarlı, seyahat algılayan." },
+    { n: "Namaz Vakitleri", d: "23 hesaplama yöntemi, zaman dilimine duyarlı, seyahat algılayan." },
     { n: "Canlı Gökyüzü", d: "Gün yayında gerçek yıldızlar ve ay — bulunduğun yere ve saate göre." },
     { n: "Nafile Vakitleri", d: "İşrak, Kuşluk, Evvâbin ve gecenin bölümleri; isteğe bağlı." },
     { n: "Manuel Konum", d: "Konumu elle seç ya da seyahatte kendiliğinden güncellensin." },
@@ -453,7 +453,7 @@ const FEATURES = {
     { n: "Karanlık Mod", d: "Geç saatler için sıcak, sakin karanlık." },
   ],
   en: [
-    { n: "Prayer Times", d: "12 calculation methods, timezone-aware, travel-detecting." },
+    { n: "Prayer Times", d: "23 calculation methods, timezone-aware, travel-detecting." },
     { n: "Live Sky", d: "Real stars and the moon on the day arc — for where you are, right now." },
     { n: "Voluntary Prayer Times", d: "Ishraq, Duha, Awwabin and the parts of the night; optional." },
     { n: "Manual Location", d: "Set your location by hand, or let it follow you as you travel." },
@@ -546,7 +546,7 @@ const COMPARE = {
     { f: "Reklam", o: "Dini içeriğin yanında casino ve uygunsuz reklamlar.", v: "Tamamen reklamsız. İsteğe bağlısı da yok: Vakit hiç reklam göstermez." },
     { f: "Çevrimdışı", o: "Temel özellikler internet gerektirir.", v: "Namaz vakitleri, bildirimler, kıble ve zikir ilk açılıştan internetsiz; Kur'an ve hadis bir kez indirildikten sonra." },
     { f: "Kilit Ekranı", o: "Widget'lar iOS güncellemelerinde bozulur.", v: "Live Activity ve Dynamic Island; iOS 17'den itibaren StandBy." },
-    { f: "Doğruluk", o: "Yaz/kış saati hataları, sınırlı hesaplama.", v: "12 yöntem, zaman dilimi bilinci, seyahat algılama." },
+    { f: "Doğruluk", o: "Yaz/kış saati hataları, sınırlı hesaplama.", v: "23 yöntem, zaman dilimi bilinci, seyahat algılama." },
     { f: "Cihazlar", o: "Yalnız telefon; saat ve masaüstü yok ya da yarım.", v: "iPhone, iPad ve Mac iCloud ile; Apple Watch iPhone üzerinden senkron." },
     { f: "Tasarım", o: "Eski arayüzler; her güncellemede geriye dönüşler.", v: "iOS 26'da Liquid Glass, iOS 16.4'ten itibaren. Sade, modern, hızlı." },
     { f: "Maliyet", o: "Paywall, abonelik, 'premium' seviyeler.", v: "Ücretsiz. Seviye yok, upsell yok." },
@@ -555,7 +555,7 @@ const COMPARE = {
     { f: "Advertising", o: "Casino and inappropriate ads, shown beside religious content.", v: "Completely ad-free. Not even optional ones: Vakit shows no ads at all." },
     { f: "Offline", o: "Core features require an internet connection.", v: "Prayer times, notifications, qibla and dhikr work offline from the first launch; the Quran and hadith after a one-time download." },
     { f: "Lock Screen", o: "Widgets break between iOS updates.", v: "Live Activity and Dynamic Island; StandBy from iOS 17." },
-    { f: "Accuracy", o: "DST errors, limited calculation methods.", v: "12 methods, timezone-aware, travel-detecting." },
+    { f: "Accuracy", o: "DST errors, limited calculation methods.", v: "23 methods, timezone-aware, travel-detecting." },
     { f: "Devices", o: "Phone only; watch and desktop missing or half-built.", v: "iPhone, iPad and Mac over iCloud; Apple Watch syncs through iPhone." },
     { f: "Design", o: "Dated interfaces; regressions after each update.", v: "Liquid Glass on iOS 26, runs from iOS 16.4. Quiet, modern, fast." },
     { f: "Cost", o: "Paywalls, subscriptions, 'premium' tiers.", v: "Free. No tier, no upsell." },
@@ -602,7 +602,7 @@ const FAQ = {
     { q: "İnternet bağlantısı olmadan çalışır mı?", a: "Evet. Namaz vakitleri konumuna göre telefonunda hesaplanır; bildirimler, widget'lar, kıble, zikir, tesbihat ve esmâ ilk açılıştan internetsiz çalışır. Kur'an metni ve meali, hadis koleksiyonları ve tefsir ise bir kez indirilir, sonra internetsiz kullanılır." },
     { q: "Uygulamayı açmasam bile bildirimler gelir mi?", a: "Evet. Bildirimler cihazında yerel olarak planlanır. Uygulama kapalıyken bile bildirim alırsın. 'Her Zaman' konum izni verirsen, seyahat sonrası vakitler sessizce yeniden hesaplanır." },
     { q: "Her şey gerçekten ücretsiz mi?", a: "Evet. Uygulamanın tamamı ücretsiz: paywall ya da 'premium' yok, hiçbir özellik kilitli değil. Destek olmak isteyen tek seferlik ya da aylık bağış yapabilir; bağış hiçbir şeyin kilidini açmaz — zaten kilitli bir şey yok." },
-    { q: "Namaz vakitleri nereden geliyor?", a: "Bir sunucudan çekilmiyor. Vakit bunları cihazında, seçtiğin yönteme (12 yöntem mevcut) ve konumuna göre hesaplar." },
+    { q: "Namaz vakitleri nereden geliyor?", a: "Bir sunucudan çekilmiyor. Vakit bunları cihazında, seçtiğin yönteme (23 yöntem mevcut) ve konumuna göre hesaplar." },
     { q: "Hangi dillerde kullanılabiliyor?", a: "Uygulamanın arayüzü 25 dilde: Türkçe, İngilizce, Arapça, Almanca, Fransızca, İspanyolca, İtalyanca, Hollandaca, Portekizce, Danca, Rusça, Azerice, Arnavutça, Endonezce, Malayca, Çince, Japonca, Tayca, Hintçe, Bengalce, Urduca, Farsça, Uygurca, Svahili ve Fulahça. Cihazının dili destekleniyorsa uygulama kendiliğinden o dilde açılır; istediğin zaman Ayarlar'dan değiştirebilirsin. Arapça, Urduca, Farsça ve Uygurca'da arayüz baştan sona sağdan sola akar. Kur'an meali Arapça dışındaki 24 dilde, tefsir 20 dilde, hadis tercümesi 16 dilde indirilebilir; kendi dilinde olmayan içerik İngilizce açılır. Cuma hutbesi Diyanet'in yayımladığı dillerde gelir (Türkçe; yayımlandığı haftalarda İngilizce ve Arapça)." },
     { q: "Hangi cihazlarda çalışıyor?", a: "iPhone, iPad, Apple Watch ve Mac. iPad'de aynı uygulama büyük ekranda çalışır; kayıtların iCloud üzerinden bütün cihazlarında aynı kalır. Vakit 1.7.0 ile Mac'e de geldi: menü çubuğunda sonraki vakit ve geri sayım, klavye kısayolları, masaüstü widget'ları ve macOS 15'ten itibaren kenar çubuğunda sekmeler. Namaz vakitleri, Kur'an, hadis, zikirmatik ve ibadet kayıtları iPhone'unla aynı iCloud hesabı üzerinden senkron. Kıble sekmesi Mac'te pusula donanımı olmadığı için yönü ve Kâbe'ye uzaklığı yazıyla gösterir." },
     { q: "Ezan sesini seçebiliyor muyum?", a: "Evet. Ezan seçeneğinde her vakit kendi makamında okunur: sabah saba, öğle uşşak, ikindi rast, akşam segah, yatsı hicaz. İstersen her vakte ayrı bir bildirim sesi de seçebilirsin; özel bildirim sesleri ilk seçtiğinde bir kez iner. Ezanlar uygulamayla birlikte geldiği için çalmaları internet gerektirmez." },
@@ -618,7 +618,7 @@ const FAQ = {
     { q: "Does it work without internet?", a: "Yes. Prayer times are computed on your phone from your location, and notifications, widgets, the qibla, dhikr, tasbihat and the Names of Allah work offline from the first launch. The Quran text and translation, the hadith collections and tafsir are downloaded once, then work without internet." },
     { q: "Will notifications arrive if I never open the app?", a: "Yes. They're scheduled locally. You'll receive them even when the app is closed. If you grant 'Always' location access, Vakit quietly recalculates after you travel." },
     { q: "Is everything really free?", a: "Yes. The whole app is free: no paywall, no 'premium' tier, nothing locked. If you want to support it you can make a one-time or monthly donation; a donation unlocks nothing, because nothing is locked." },
-    { q: "Where do prayer times come from?", a: "They're not fetched from a server. Vakit calculates them on your device using the method you pick — 12 are available — and your local coordinates." },
+    { q: "Where do prayer times come from?", a: "They're not fetched from a server. Vakit calculates them on your device using the method you pick — 23 are available — and your local coordinates." },
     { q: "Which languages is it available in?", a: "The app's interface is in 25 languages: Turkish, English, Arabic, German, French, Spanish, Italian, Dutch, Portuguese, Danish, Russian, Azerbaijani, Albanian, Indonesian, Malay, Chinese, Japanese, Thai, Hindi, Bengali, Urdu, Persian, Uyghur, Swahili and Fula. If your device language is supported, the app opens in it automatically; you can change it in Settings at any time. In Arabic, Urdu, Persian and Uyghur the whole interface runs right to left. Quran translations can be downloaded in all 24 languages other than Arabic, tafsir in 20 and hadith translations in 16; content not available in your language opens in English. The Friday sermon comes in the languages Diyanet publishes it in (Turkish, and in some weeks English and Arabic)." },
     { q: "Which devices does it run on?", a: "iPhone, iPad, Apple Watch and Mac. On iPad it is the same app on a bigger screen, and your records stay identical across devices through iCloud. Since 1.7.0 Vakit runs on Mac too: next prayer and countdown in the menu bar, keyboard shortcuts, desktop widgets, and tabs in the sidebar from macOS 15. Prayer times, Quran, hadith, dhikr and worship records sync with your iPhone over the same iCloud account. The Qibla tab shows the bearing and distance to the Ka'bah as text, since Macs have no compass hardware." },
     { q: "Can I choose the adhan sound?", a: "Yes. With the Adhan option each prayer plays in its own makam: Fajr saba, Dhuhr ussak, Asr rast, Maghrib segah, Isha hicaz. You can also set a different notification sound per prayer; custom notification sounds download once when you first choose them. The recordings ship with the app, so playing them needs no connection." },

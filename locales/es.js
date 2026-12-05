@@ -3,7 +3,7 @@ module.exports = {
   META: {
     title: "Vakit: Hora de oración, Salat",
     description:
-      "Gratis, sin anuncios y sin cuenta; los horarios de oración funcionan sin conexión. Consulta los horarios de oración, encuentra la alquibla y lee el Corán. iPhone, iPad, Apple Watch, Mac y Android; 25 idiomas, 12 métodos de cálculo, Actividades en vivo, widgets en la pantalla bloqueada, sermón del viernes y seguimiento de oraciones pendientes.",
+      "Gratis, sin anuncios y sin cuenta; los horarios de oración funcionan sin conexión. Consulta los horarios de oración, encuentra la alquibla y lee el Corán. iPhone, iPad, Apple Watch, Mac y Android; 25 idiomas, 23 métodos de cálculo, Actividades en vivo, widgets en la pantalla bloqueada, sermón del viernes y seguimiento de oraciones pendientes.",
     keywords:
       "horarios de oración, hora de oración, alquibla, qibla, Corán, quran, app musulmana, islam, salat, namaz, adhán, athan, azkar, dhikr, dua, hadiz, tasbih, calendario hégira, Ramadán, mezquita, oraciones pendientes",
   },
@@ -45,7 +45,7 @@ module.exports = {
     downloadCta2: "Descárgalo en el App Store", explore: "Explorar funciones →",
     playCta: "Descárgalo en Google Play",
     "faq-android-q": "¿Está Vakit en Android?",
-    "faq-android-a": "Sí. Vakit está en Google Play para Android 8.0 y posteriores: gratis y sin anuncios, con los mismos 12 métodos de cálculo y 25 idiomas. Apple Watch, Mac y la sincronización con iCloud son exclusivos de Apple.",
+    "faq-android-a": "Sí. Vakit está en Google Play para Android 8.0 y posteriores: gratis y sin anuncios, con 12 métodos de cálculo y 25 idiomas. Apple Watch, Mac y la sincronización con iCloud son exclusivos de Apple.",
     playTestCta: "Pruébalo en Android",
     "and-h1": "En Android,",
     "and-h2": "en prueba cerrada.",
@@ -53,7 +53,7 @@ module.exports = {
     "and-s1": "Primero, únete al grupo de prueba",
     "and-s2": "Después, descárgalo en Google Play",
     "and-note": "En los dos pasos inicias sesión con tu cuenta de Google, la misma que usas en Play.",
-    "faq-android-a-test": "Sí: está en prueba cerrada en Google Play (Android 8.0 y posteriores). Primero únete a groups.google.com/g/vakit-android-test y después instálalo desde play.google.com/apps/testing/com.hakancelikdev.vakit. Gratis y sin anuncios, con los mismos 12 métodos de cálculo y 25 idiomas. Apple Watch, Mac y la sincronización con iCloud son exclusivos de Apple.",
+    "faq-android-a-test": "Sí: está en prueba cerrada en Google Play (Android 8.0 y posteriores). Primero únete a groups.google.com/g/vakit-android-test y después instálalo desde play.google.com/apps/testing/com.hakancelikdev.vakit. Gratis y sin anuncios, con 12 métodos de cálculo y 25 idiomas. Apple Watch, Mac y la sincronización con iCloud son exclusivos de Apple.",
     footContact: "Contacto", footFeedback: "Comentarios",
     footPrivacy: "Privacidad", footTerms: "Condiciones", footPress: "Prensa",
     footSig: "Hecho con cariño · © 2026 Hakan Çelik",
@@ -69,7 +69,7 @@ module.exports = {
     moscow: "Moscú", tirana: "Tirana", nairobi: "Nairobi", bangkok: "Bangkok", urumqi: "Urumqi", beijing: "Pekín",
   },
   FEATURES: [
-    { n: "Horarios de oración", d: "12 métodos de cálculo, atentos a la zona horaria y a tus viajes." },
+    { n: "Horarios de oración", d: "23 métodos de cálculo, atentos a la zona horaria y a tus viajes." },
     { n: "Cielo en vivo", d: "Estrellas reales y la luna sobre el arco del día, según dónde estás y la hora." },
     { n: "Oraciones voluntarias", d: "Ishraq, Duha, Awwabin y las partes de la noche; opcionales." },
     { n: "Ubicación manual", d: "Elige tu ubicación a mano o deja que te acompañe cuando viajas." },
@@ -142,7 +142,7 @@ module.exports = {
     { f: "Publicidad", o: "Anuncios de casinos e inapropiados junto a contenido religioso.", v: "Totalmente sin anuncios. La única excepción: si quieres apoyar a Vakit, puedes elegir ver un anuncio." },
     { f: "Sin conexión", o: "Las funciones básicas necesitan internet.", v: "Horarios de oración, notificaciones, alquibla y dhikr funcionan sin conexión desde el primer uso; el Corán y los hadices, tras descargarlos una vez." },
     { f: "Pantalla bloqueada", o: "Los widgets fallan de una actualización de iOS a otra.", v: "Actividad en vivo y Dynamic Island; StandBy desde iOS 17." },
-    { f: "Precisión", o: "Errores con el horario de verano, pocos métodos de cálculo.", v: "12 métodos, atentos a la zona horaria y a tus viajes." },
+    { f: "Precisión", o: "Errores con el horario de verano, pocos métodos de cálculo.", v: "23 métodos, atentos a la zona horaria y a tus viajes." },
     { f: "Dispositivos", o: "Solo el teléfono; reloj y ordenador ausentes o a medias.", v: "iPhone, iPad y Mac con iCloud; el Apple Watch se sincroniza a través del iPhone." },
     { f: "Diseño", o: "Interfaces anticuadas; retrocesos tras cada actualización.", v: "Liquid Glass en iOS 26; funciona desde iOS 16.4. Sereno, moderno y rápido." },
     { f: "Coste", o: "Muros de pago, suscripciones, niveles «premium».", v: "Gratis. Sin niveles ni ventas adicionales." },
@@ -165,7 +165,7 @@ module.exports = {
     { q: "¿Funciona sin internet?", a: "Sí. Los horarios de oración se calculan en tu teléfono a partir de tu ubicación, y las notificaciones, los widgets, la alquibla, el dhikr, el tasbihat y los Asma al-Husna funcionan sin conexión desde el primer uso. El texto y la traducción del Corán, las colecciones de hadices y el tafsir se descargan una vez y después funcionan sin internet." },
     { q: "¿Recibiré notificaciones aunque no abra la app?", a: "Sí. Se programan de forma local en tu dispositivo, así que te llegan incluso con la app cerrada. Si das acceso a la ubicación «Siempre», Vakit recalcula los horarios discretamente después de un viaje." },
     { q: "¿De verdad es todo gratis?", a: "Sí. Toda la app es gratuita: sin muros de pago, sin nivel «premium» y sin nada bloqueado. Si quieres apoyarla, puedes hacer una donación única o mensual; no desbloquea nada, porque nada está bloqueado." },
-    { q: "¿De dónde salen los horarios de oración?", a: "No se descargan de ningún servidor. Vakit los calcula en tu dispositivo con el método que elijas (hay 12 disponibles) y con tus coordenadas." },
+    { q: "¿De dónde salen los horarios de oración?", a: "No se descargan de ningún servidor. Vakit los calcula en tu dispositivo con el método que elijas (hay 23 disponibles) y con tus coordenadas." },
     { q: "¿En qué idiomas está disponible?", a: "La interfaz de la app está en 25 idiomas: turco, inglés, árabe, alemán, francés, español, italiano, neerlandés, portugués, danés, ruso, azerí, albanés, indonesio, malayo, chino, japonés, tailandés, hindi, bengalí, urdu, persa, uigur, suajili y fula. Si el idioma de tu dispositivo es compatible, la app se abre directamente en él; puedes cambiarlo cuando quieras en Ajustes. En árabe, urdu, persa y uigur toda la interfaz va de derecha a izquierda. La traducción del Corán se puede descargar en los 24 idiomas distintos del árabe, el tafsir en 20 y la traducción de los hadices en 16; el contenido que no está en tu idioma se abre en inglés. El sermón del viernes llega en los idiomas en que lo publica Diyanet (turco y, algunas semanas, inglés y árabe)." },
     { q: "¿En qué dispositivos funciona?", a: "iPhone, iPad, Apple Watch y Mac. En el iPad es la misma app en una pantalla más grande, y tus registros se mantienen iguales en todos tus dispositivos gracias a iCloud. Desde la versión 1.7.0, Vakit también funciona en el Mac: la próxima oración y la cuenta atrás en la barra de menús, atajos de teclado, widgets de escritorio y, desde macOS 15, pestañas en la barra lateral. Los horarios de oración, el Corán, los hadices, el dhikr y los registros de adoración se sincronizan con tu iPhone a través de la misma cuenta de iCloud. Como el Mac no tiene brújula, la pestaña Alquibla muestra en texto la dirección y la distancia a la Kaaba." },
     { q: "¿Puedo elegir el sonido del adhán?", a: "Sí. Con la opción Adhán, cada oración suena en su propio maqam: Fajr en saba, Duhr en ussak, Asr en rast, Magrib en segah e Isha en hicaz. También puedes poner un sonido de notificación distinto para cada oración; los sonidos de notificación adicionales se descargan una sola vez, la primera vez que los eliges. Las grabaciones vienen con la app, así que no necesitan conexión para sonar." },

@@ -3,7 +3,7 @@ module.exports = {
   META: {
     title: "Vakit: Gebetszeiten & Widget",
     description:
-      "Kostenlos, werbefrei, ohne Konto; Gebetszeiten funktionieren offline. Gebetszeiten verfolgen, die Qibla finden, den Koran lesen. iPhone, iPad, Apple Watch, Mac und Android; 25 Sprachen, 12 Berechnungsmethoden, Live-Aktivitäten, Widgets für den Sperrbildschirm, Freitagspredigt, Qada-Buch.",
+      "Kostenlos, werbefrei, ohne Konto; Gebetszeiten funktionieren offline. Gebetszeiten verfolgen, die Qibla finden, den Koran lesen. iPhone, iPad, Apple Watch, Mac und Android; 25 Sprachen, 23 Berechnungsmethoden, Live-Aktivitäten, Widgets für den Sperrbildschirm, Freitagspredigt, Qada-Buch.",
     keywords:
       "gebetszeiten, namaz vakitleri, qibla, koran app, islam app, muslim app, gebets app, ezan, adhan, azan, gebetszeiten widget, dhikr zähler, hadith, ramadan, fasten, moschee, hidschri kalender, apple watch gebetszeiten, namaz, dua",
   },
@@ -45,7 +45,7 @@ module.exports = {
     downloadCta2: "Laden im App Store", explore: "Funktionen entdecken →",
     playCta: "Laden bei Google Play",
     "faq-android-q": "Gibt es Vakit für Android?",
-    "faq-android-a": "Ja. Vakit ist bei Google Play für Android 8.0 und neuer erhältlich – kostenlos und werbefrei, mit denselben 12 Berechnungsmethoden und 25 Sprachen. Apple Watch, Mac und die iCloud-Synchronisierung gibt es nur auf Apple-Geräten.",
+    "faq-android-a": "Ja. Vakit ist bei Google Play für Android 8.0 und neuer erhältlich – kostenlos und werbefrei, mit 12 Berechnungsmethoden und 25 Sprachen. Apple Watch, Mac und die iCloud-Synchronisierung gibt es nur auf Apple-Geräten.",
     playTestCta: "Auf Android testen",
     "and-h1": "Auf Android",
     "and-h2": "im geschlossenen Test.",
@@ -53,7 +53,7 @@ module.exports = {
     "and-s1": "Zuerst der Testgruppe beitreten",
     "and-s2": "Dann bei Google Play laden",
     "and-note": "In beiden Schritten meldest du dich mit deinem Google-Konto an – demselben, das du bei Play nutzt.",
-    "faq-android-a-test": "Ja – Vakit ist bei Google Play im geschlossenen Test (Android 8.0 und neuer). Tritt zuerst groups.google.com/g/vakit-android-test bei und installiere es dann über play.google.com/apps/testing/com.hakancelikdev.vakit. Kostenlos und werbefrei, mit denselben 12 Berechnungsmethoden und 25 Sprachen. Apple Watch, Mac und die iCloud-Synchronisierung gibt es nur auf Apple-Geräten.",
+    "faq-android-a-test": "Ja – Vakit ist bei Google Play im geschlossenen Test (Android 8.0 und neuer). Tritt zuerst groups.google.com/g/vakit-android-test bei und installiere es dann über play.google.com/apps/testing/com.hakancelikdev.vakit. Kostenlos und werbefrei, mit 12 Berechnungsmethoden und 25 Sprachen. Apple Watch, Mac und die iCloud-Synchronisierung gibt es nur auf Apple-Geräten.",
     footContact: "Kontakt", footFeedback: "Feedback",
     footPrivacy: "Datenschutz", footTerms: "Nutzungsbedingungen", footPress: "Presse",
     footSig: "Mit Sorgfalt gemacht · © 2026 Hakan Çelik",
@@ -69,7 +69,7 @@ module.exports = {
     moscow: "Moskau", tirana: "Tirana", nairobi: "Nairobi", bangkok: "Bangkok", urumqi: "Ürümqi", beijing: "Peking",
   },
   FEATURES: [
-    { n: "Gebetszeiten", d: "12 Berechnungsmethoden, zeitzonenbewusst, erkennt Reisen." },
+    { n: "Gebetszeiten", d: "23 Berechnungsmethoden, zeitzonenbewusst, erkennt Reisen." },
     { n: "Lebendiger Himmel", d: "Echte Sterne und der Mond auf dem Tagesbogen – für deinen Ort, genau jetzt." },
     { n: "Zeiten freiwilliger Gebete", d: "Ischraq, Duha, Awwabin und die Teile der Nacht; optional." },
     { n: "Manueller Standort", d: "Lege deinen Standort von Hand fest oder lass ihn dir auf Reisen folgen." },
@@ -142,7 +142,7 @@ module.exports = {
     { f: "Werbung", o: "Casino- und unpassende Werbung direkt neben religiösen Inhalten.", v: "Komplett werbefrei, auch nicht freiwillig: Vakit zeigt überhaupt keine Werbung." },
     { f: "Offline", o: "Grundfunktionen brauchen eine Internetverbindung.", v: "Gebetszeiten, Mitteilungen, Qibla und Dhikr funktionieren ab dem ersten Start offline; Koran und Hadith nach einem einmaligen Download." },
     { f: "Sperrbildschirm", o: "Widgets gehen bei iOS-Updates kaputt.", v: "Live-Aktivität und Dynamic Island; StandBy ab iOS 17." },
-    { f: "Genauigkeit", o: "Fehler bei der Zeitumstellung, wenige Berechnungsmethoden.", v: "12 Methoden, zeitzonenbewusst, erkennt Reisen." },
+    { f: "Genauigkeit", o: "Fehler bei der Zeitumstellung, wenige Berechnungsmethoden.", v: "23 Methoden, zeitzonenbewusst, erkennt Reisen." },
     { f: "Geräte", o: "Nur das Telefon; Uhr und Desktop fehlen oder sind halbfertig.", v: "iPhone, iPad und Mac über iCloud; die Apple Watch synchronisiert über das iPhone." },
     { f: "Design", o: "Veraltete Oberflächen; Rückschritte nach jedem Update.", v: "Liquid Glass unter iOS 26, läuft ab iOS 16.4. Ruhig, modern, schnell." },
     { f: "Kosten", o: "Bezahlschranken, Abos, „Premium“-Stufen.", v: "Kostenlos. Keine Stufen, kein Upselling." },
@@ -165,7 +165,7 @@ module.exports = {
     { q: "Funktioniert Vakit ohne Internet?", a: "Ja. Die Gebetszeiten werden auf deinem Telefon aus deinem Standort berechnet; Mitteilungen, Widgets, Qibla, Dhikr, Tasbihat und die 99 Namen Allahs funktionieren ab dem ersten Start offline. Korantext und Übersetzung, die Hadith-Sammlungen und der Tafsir werden einmal heruntergeladen und laufen danach ohne Internet." },
     { q: "Kommen Mitteilungen, auch wenn ich die App nie öffne?", a: "Ja. Sie werden lokal auf deinem Gerät geplant und kommen auch an, wenn die App geschlossen ist. Erlaubst du den Standortzugriff „Immer“, rechnet Vakit die Zeiten nach einer Reise still neu." },
     { q: "Ist wirklich alles kostenlos?", a: "Ja. Die ganze App ist kostenlos: keine Bezahlschranke, keine „Premium“-Stufe, nichts ist gesperrt. Wenn du sie unterstützen möchtest, kannst du einmalig oder monatlich spenden; das schaltet nichts frei, denn nichts ist gesperrt." },
-    { q: "Woher kommen die Gebetszeiten?", a: "Sie werden nicht von einem Server abgerufen. Vakit berechnet sie auf deinem Gerät – mit der Methode deiner Wahl (12 stehen zur Verfügung) und deinen Koordinaten." },
+    { q: "Woher kommen die Gebetszeiten?", a: "Sie werden nicht von einem Server abgerufen. Vakit berechnet sie auf deinem Gerät – mit der Methode deiner Wahl (23 stehen zur Verfügung) und deinen Koordinaten." },
     { q: "In welchen Sprachen gibt es die App?", a: "Die Oberfläche der App gibt es in 25 Sprachen: Türkisch, Englisch, Arabisch, Deutsch, Französisch, Spanisch, Italienisch, Niederländisch, Portugiesisch, Dänisch, Russisch, Aserbaidschanisch, Albanisch, Indonesisch, Malaiisch, Chinesisch, Japanisch, Thailändisch, Hindi, Bengalisch, Urdu, Persisch, Uigurisch, Suaheli und Fulfulde. Wird die Sprache deines Geräts unterstützt, öffnet sich die App automatisch darin; in den Einstellungen kannst du sie jederzeit ändern. Auf Arabisch, Urdu, Persisch und Uigurisch läuft die gesamte Oberfläche von rechts nach links. Herunterladen lassen sich Koranübersetzungen in allen 24 Sprachen außer Arabisch, Tafsir in 20 und Hadith-Übersetzungen in 16; Inhalte, die es in deiner Sprache nicht gibt, öffnen sich auf Englisch. Die Freitagspredigt erscheint in den Sprachen, in denen die Diyanet sie veröffentlicht (Türkisch, in manchen Wochen auch Englisch und Arabisch)." },
     { q: "Auf welchen Geräten läuft Vakit?", a: "iPhone, iPad, Apple Watch und Mac. Auf dem iPad ist es dieselbe App auf größerem Bildschirm, und deine Einträge bleiben über iCloud auf allen Geräten gleich. Seit Version 1.7.0 läuft Vakit auch auf dem Mac: nächstes Gebet und Countdown in der Menüleiste, Tastaturkürzel, Schreibtisch-Widgets und ab macOS 15 Tabs in der Seitenleiste. Gebetszeiten, Koran, Hadithe, Dhikr und Ibada-Einträge werden über dasselbe iCloud-Konto mit deinem iPhone synchronisiert. Da Macs keinen Kompass haben, zeigt der Qibla-Tab Richtung und Entfernung zur Kaaba als Text an." },
     { q: "Kann ich den Adhan-Klang auswählen?", a: "Ja. Mit der Option Adhan erklingt jedes Gebet in seinem eigenen Makam: Fajr Saba, Dhuhr Uşşak, Asr Rast, Maghrib Segah, Isha Hicaz. Außerdem kannst du für jedes Gebet einen eigenen Mitteilungston festlegen; zusätzliche Mitteilungstöne werden einmalig heruntergeladen, wenn du sie zum ersten Mal auswählst. Die Aufnahmen sind in der App enthalten, zum Abspielen brauchst du also keine Verbindung." },
