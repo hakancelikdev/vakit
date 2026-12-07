@@ -4020,24 +4020,6 @@
     <priority>0.4</priority>
   </url>
   <url>
-    <loc>https://vakit.hakancelik.dev/support.html</loc>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://vakit.hakancelik.dev/support.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://vakit.hakancelik.dev/en/support.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://vakit.hakancelik.dev/en/support.html"/>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://vakit.hakancelik.dev/en/support.html</loc>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://vakit.hakancelik.dev/support.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://vakit.hakancelik.dev/en/support.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://vakit.hakancelik.dev/en/support.html"/>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://vakit.hakancelik.dev/namaz-vakitleri/</loc>
     <xhtml:link rel="alternate" hreflang="tr" href="https://vakit.hakancelik.dev/namaz-vakitleri/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://vakit.hakancelik.dev/en/prayer-times/"/>
