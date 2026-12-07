@@ -34,6 +34,7 @@ Page copy lives in **`content.js`** (Turkish + English, page metadata, language 
 | `docs/{privacy,terms}.html` | Turkish legal pages |
 | `docs/<lang>/{privacy,terms}.html` | the same two documents in every other language |
 | `docs/manifesto.html`, `docs/<lang>/manifesto.html` | the Vakit Manifesto in every language |
+| `docs/support.html`, `docs/en/support.html` | "Vakit'i Yaşat" live support board (`support.js`, TR + EN): live numbers from the `get_support_live()` RPC (aggregates only, fetched in the browser every minute), the cost basis (must match the app's `AppConfig.SupportImpactBasis`), organization support + sponsor list (`SUPPORT.sponsors`, names only). `?overlay` = large-type board for a live stream (OBS browser source) with a toast on each new support |
 | `docs/android/privacy.html`, `docs/<lang>/android/privacy.html` | the **Android** app's privacy policy (Google Play's privacy-policy URL) in every language |
 | `docs/sitemap.xml` | every page, cross-linked with hreflang |
 | `docs/robots.txt` | search + AI crawler rules |

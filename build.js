@@ -35,6 +35,7 @@ const MANIFESTO_RAW = require("./manifesto.js");
 
 // Long-form legal prose: the Turkish + English originals, one module per document.
 const PRESS = require("./press.js");
+const SUPPORT = require("./support.js");
 
 const LEGAL_COPY = {
   privacy: require("./legal/privacy.js"),
@@ -1186,46 +1187,34 @@ const PRESS_STYLE = `      .press-block { background: var(--bg-2); border-radius
       .press-note { font-size: 13px; color: var(--ink-3); margin-top: 14px; line-height: 1.6 }
       @media (max-width: 768px) { .press-facts td:first-child { width: 46% } }`;
 
-function pressPage(lang) {
+/** Shared frame of the Turkish + English sub-pages (press kit, support board): head, nav, footer. */
+function subPage({ lang, file, langs, meta, campaign, style, main, script = "" }) {
   const L = LANGS[lang];
-  const doc = PRESS[lang];
-  const file = "press.html";
   const canonical = SITE.origin + localUrl(lang, file);
   const home = localUrl(lang);
-  const alternates = PRESS_LANGS.map(
+  const alternates = langs.map(
     (l) => `<link rel="alternate" hreflang="${LANGS[l].htmlLang}" href="${SITE.origin}${localUrl(l, file)}">`
   ).join("\n    ");
-
-  const facts = doc.facts
-    .map(([k, v]) => `      <tr><td>${esc(k)}</td><td>${esc(String(v))}</td></tr>`)
-    .join("\n");
-  const assets = PRESS.assets
-    .map((a) => `    <li><a href="${a.href}" download>${esc(a[lang])}</a></li>`)
-    .join("\n");
-  const sections = doc.sections
-    .map((s) => `  <div class="press-block"><h2>${esc(s.t)}</h2><p>${esc(s.b)}</p></div>`)
-    .join("\n");
-
   return `<!DOCTYPE html>
 <html ${htmlAttrs(lang)}>
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>${esc(doc.meta.title)}</title>
-    <meta name="description" content="${esc(doc.meta.description)}">
+    <title>${esc(meta.title)}</title>
+    <meta name="description" content="${esc(meta.description)}">
     <meta name="robots" content="index, follow">
     <meta name="author" content="${esc(SITE.author)}">
     <meta property="og:type" content="article">
     <meta property="og:url" content="${canonical}">
-    <meta property="og:title" content="${esc(doc.meta.title)}">
-    <meta property="og:description" content="${esc(doc.meta.description)}">
+    <meta property="og:title" content="${esc(meta.title)}">
+    <meta property="og:description" content="${esc(meta.description)}">
     <meta property="og:image" content="${SITE.origin}${ogUrl(lang)}">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:locale" content="${L.ogLocale}">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="${esc(doc.meta.title)}">
-    <meta name="twitter:description" content="${esc(doc.meta.description)}">
+    <meta name="twitter:title" content="${esc(meta.title)}">
+    <meta name="twitter:description" content="${esc(meta.description)}">
     <link rel="canonical" href="${canonical}">
     ${alternates}
     <link rel="alternate" hreflang="x-default" href="${SITE.origin}${localUrl("en", file)}">
@@ -1235,7 +1224,7 @@ function pressPage(lang) {
     <link rel="stylesheet" href="${asset("styles.css")}">
     <style>
 ${LEGAL_STYLE}
-${PRESS_STYLE}
+${style}
     </style>
     ${THEME_BOOT}
 </head>
@@ -1256,12 +1245,58 @@ ${PRESS_STYLE}
       <a href="${localUrl("en", file)}" data-lang="en"${lang === "en" ? ' class="on" aria-current="page"' : ' hreflang="en"'}>EN</a>
       <a href="${localUrl("tr", file)}" data-lang="tr"${lang === "tr" ? ' class="on" aria-current="page"' : ' hreflang="tr"'}>TR</a>
     </div>
-    <a href="${storeLink(`site-press-${lang}`)}" class="nav-dl">${esc(t(lang, "download"))}</a>
+    <a href="${storeLink(campaign)}" class="nav-dl">${esc(t(lang, "download"))}</a>
   </div>
   <button class="nav-toggle" aria-label="${esc(t(lang, "menuLabel"))}">&#8801;</button>
 </nav>
 
-<main class="legal-page">
+${main}<footer>
+  <div class="foot-brand">
+    <img src="/assets/app-icon-24.png" alt="" class="foot-mark-img" width="26" height="26">
+    ${esc(SITE.appName)}
+  </div>
+  <div class="foot-links">
+    <a href="${localUrl(lang, "privacy.html")}">${esc(t(lang, "footPrivacy"))}</a>
+    <a href="${localUrl(lang, "terms.html")}">${esc(t(lang, "footTerms"))}</a>
+    <a href="${localUrl(pressLang(lang), "press.html")}">${esc(t(lang, "footPress"))}</a>
+    <a href="${SITE.repoUrl}">GitHub</a>
+  </div>
+  <div class="foot-sig">${esc(t(lang, "footSig"))}</div>
+</footer>
+
+<script>
+  document.querySelectorAll('.nav-lang a[data-lang]').forEach(function (a) {
+    a.addEventListener('click', function () { localStorage.setItem('preferredLanguage', a.dataset.lang); });
+  });
+  (function () {
+    var toggle = document.querySelector('.nav-toggle');
+    var links = document.querySelector('.nav-links');
+    if (!toggle || !links) return;
+    toggle.addEventListener('click', function () {
+      links.classList.toggle('open');
+      toggle.textContent = links.classList.contains('open') ? '\\u00D7' : '\\u2261';
+    });
+  })();
+</script>
+${script}</body>
+</html>
+`;
+}
+
+function pressPage(lang) {
+  const doc = PRESS[lang];
+  const facts = doc.facts
+    .map(([k, v]) => `      <tr><td>${esc(k)}</td><td>${esc(String(v))}</td></tr>`)
+    .join("\n");
+  const assets = PRESS.assets
+    .map((a) => `    <li><a href="${a.href}" download>${esc(a[lang])}</a></li>`)
+    .join("\n");
+  const sections = doc.sections
+    .map((s) => `  <div class="press-block"><h2>${esc(s.t)}</h2><p>${esc(s.b)}</p></div>`)
+    .join("\n");
+  return subPage({
+    lang, file: "press.html", langs: PRESS_LANGS, meta: doc.meta, campaign: `site-press-${lang}`, style: PRESS_STYLE,
+    main: `<main class="legal-page">
   <h1>${doc.title}</h1>
   <p class="legal-desc">${esc(doc.desc)}</p>
 
@@ -1309,37 +1344,167 @@ ${assets}
   </div>
 </main>
 
-<footer>
-  <div class="foot-brand">
-    <img src="/assets/app-icon-24.png" alt="" class="foot-mark-img" width="26" height="26">
-    ${esc(SITE.appName)}
-  </div>
-  <div class="foot-links">
-    <a href="${localUrl(lang, "privacy.html")}">${esc(t(lang, "footPrivacy"))}</a>
-    <a href="${localUrl(lang, "terms.html")}">${esc(t(lang, "footTerms"))}</a>
-    <a href="${localUrl(pressLang(lang), "press.html")}">${esc(t(lang, "footPress"))}</a>
-    <a href="${SITE.repoUrl}">GitHub</a>
-  </div>
-  <div class="foot-sig">${esc(t(lang, "footSig"))}</div>
-</footer>
-
-<script>
-  document.querySelectorAll('.nav-lang a[data-lang]').forEach(function (a) {
-    a.addEventListener('click', function () { localStorage.setItem('preferredLanguage', a.dataset.lang); });
+`,
   });
+}
+
+/* ---------------------------------------------------------- support board */
+
+/* "Vakit'i Yaşat" public board (Turkish + English): live numbers from the server's
+   get_support_live() RPC (aggregates only), the cost basis, organization support.
+   `?overlay` turns the same page into a large-type board for a live stream (OBS
+   browser source): only the live block, transparent-friendly dark background, and a
+   toast whenever a new support arrives. */
+const SUPPORT_STYLE = `      .sp-block { background: var(--bg-2); border-radius: 22px; padding: 28px 30px; margin-bottom: 16px }
+      .sp-block h2 { font-size: 21px; font-weight: 600; letter-spacing: -0.01em; margin-bottom: 12px }
+      .sp-block p { font-size: 15px; line-height: 1.7; color: var(--ink-2) }
+      .sp-goal-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; font-weight: 600 }
+      .sp-pct { font-variant-numeric: tabular-nums; font-size: 22px }
+      .sp-bar { height: 12px; border-radius: 6px; background: var(--rule); overflow: hidden; margin: 10px 0 8px }
+      .sp-bar > span { display: block; height: 100%; width: 0; background: #c0475a; border-radius: 6px; transition: width .8s ease }
+      .sp-stage { font-size: 14px; font-weight: 600; color: var(--ink) }
+      .sp-note { font-size: 13px; color: var(--ink-3); margin-top: 4px }
+      .sp-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 14px; margin-top: 20px }
+      .sp-stat b { display: block; font-size: 28px; font-variant-numeric: tabular-nums; letter-spacing: -0.02em }
+      .sp-stat span { font-size: 13px; color: var(--ink-3) }
+      .sp-latest { margin-top: 16px; font-size: 14px; color: var(--ink-2) }
+      .sp-table { width: 100%; border-collapse: collapse; font-size: 15px }
+      .sp-table td { padding: 10px 0; border-bottom: 1px solid var(--rule-2); color: var(--ink-2); vertical-align: top }
+      .sp-table tr:last-child td { border-bottom: 0 }
+      .sp-table td:last-child { text-align: end; white-space: nowrap; padding-inline-start: 16px; font-variant-numeric: tabular-nums }
+      .sp-cta { display: inline-block; margin-top: 14px; padding: 10px 18px; border-radius: 999px; background: var(--ink); color: var(--bg); font-weight: 600; text-decoration: none }
+      .sp-toast { position: fixed; inset-inline: 0; bottom: 24px; margin: 0 auto; width: fit-content; max-width: 90vw; padding: 14px 22px; border-radius: 16px; background: #c0475a; color: #fff; font-weight: 600; opacity: 0; transform: translateY(12px); transition: opacity .4s, transform .4s; pointer-events: none }
+      .sp-toast.on { opacity: 1; transform: none }
+      body.overlay { background: #0b1020; color: #fff }
+      body.overlay nav, body.overlay footer, body.overlay .sp-static, body.overlay .legal-desc, body.overlay h1 { display: none }
+      body.overlay .legal-page { max-width: 1100px; padding-top: 32px }
+      body.overlay .sp-block { background: rgba(255,255,255,.06) }
+      body.overlay .sp-pct { font-size: 48px }
+      body.overlay .sp-bar { height: 22px }
+      body.overlay .sp-stat b { font-size: 56px }
+      body.overlay .sp-stat span, body.overlay .sp-note, body.overlay .sp-latest, body.overlay .sp-stage { font-size: 20px; color: rgba(255,255,255,.8) }
+      body.overlay .sp-toast { font-size: 28px; bottom: 48px }
+      @media (prefers-reduced-motion: reduce) { .sp-bar > span, .sp-toast { transition: none } }`;
+
+function supportPage(lang) {
+  const doc = SUPPORT[lang];
+  const live = doc.live;
+  const rows = (list) => list.map(([k, v]) => `      <tr><td>${esc(k)}</td><td>${esc(v)}</td></tr>`).join("\n");
+  const sponsors = SUPPORT.sponsors.length
+    ? `<ul>${SUPPORT.sponsors.map((n) => `<li>${esc(n)}</li>`).join("")}</ul>`
+    : `<p>${esc(doc.sponsor.listEmpty)}</p>`;
+  const config = JSON.stringify({ rpc: SUPPORT.rpcUrl, basis: SUPPORT.BASIS, live, lang: LANGS[lang].htmlLang });
+  const script = `<script>
   (function () {
-    var toggle = document.querySelector('.nav-toggle');
-    var links = document.querySelector('.nav-links');
-    if (!toggle || !links) return;
-    toggle.addEventListener('click', function () {
-      links.classList.toggle('open');
-      toggle.textContent = links.classList.contains('open') ? '\\u00D7' : '\\u2261';
-    });
+    var C = ${config.replace(/</g, "\\u003c")};
+    if (/[?&]overlay(?:[=&]|$)/.test(location.search)) document.body.classList.add('overlay');
+    var $ = function (id) { return document.getElementById(id); };
+    var nf = new Intl.NumberFormat(C.lang);
+    var pf = new Intl.NumberFormat(C.lang, { style: 'percent', maximumFractionDigits: 0 });
+    var rf = window.Intl && Intl.RelativeTimeFormat ? new Intl.RelativeTimeFormat(C.lang, { numeric: 'auto' }) : null;
+    var lastSeen = null;
+    function rel(at) {
+      var s = Math.round((new Date(at) - Date.now()) / 1000);
+      if (!rf) return new Date(at).toLocaleString(C.lang);
+      var a = Math.abs(s);
+      if (a < 60) return rf.format(s, 'second');
+      if (a < 3600) return rf.format(Math.round(s / 60), 'minute');
+      if (a < 86400) return rf.format(Math.round(s / 3600), 'hour');
+      return rf.format(Math.round(s / 86400), 'day');
+    }
+    function toast(cadence) {
+      var t = $('sp-toast');
+      t.textContent = (C.live.toast[cadence] || C.live.toast.one_time) + ' \\uD83E\\uDD32';
+      t.classList.add('on');
+      setTimeout(function () { t.classList.remove('on'); }, 8000);
+    }
+    function render(d) {
+      var b = C.basis;
+      var net = Math.max(0, d.month_donation_try) * b.netShare / b.tryPerUSD;
+      var stageLabor = net >= b.operatingUSD;
+      var frac = stageLabor ? Math.min(1, (net - b.operatingUSD) / b.laborUSD) : Math.min(1, net / b.operatingUSD);
+      $('sp-pct').textContent = pf.format(frac);
+      $('sp-bar').style.width = (frac * 100).toFixed(1) + '%';
+      $('sp-stage').textContent = stageLabor ? C.live.stageLabor : C.live.stageOperating;
+      $('sp-donors').textContent = nf.format(d.month_donor_count);
+      $('sp-recurring').textContent = nf.format(d.recurring_supporters);
+      $('sp-users').textContent = nf.format(d.active_users_30d);
+      $('sp-countries').textContent = nf.format(d.countries_30d);
+      var latest = (d.recent || [])[0];
+      if (latest) {
+        $('sp-latest').textContent = C.live.latest + ': ' + (C.live.cadence[latest.cadence] || '') + ' \\u00B7 ' + rel(latest.at);
+        if (lastSeen && latest.at > lastSeen) toast(latest.cadence);
+        lastSeen = latest.at;
+      }
+      $('sp-live').hidden = false;
+      $('sp-offline').hidden = true;
+    }
+    function load() {
+      fetch(C.rpc, { headers: { Accept: 'application/json' }, cache: 'no-store' })
+        .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+        .then(render)
+        .catch(function () { if ($('sp-live').hidden) $('sp-offline').hidden = false; });
+    }
+    load();
+    setInterval(load, 60000);
   })();
 </script>
-</body>
-</html>
 `;
+  return subPage({
+    lang, file: "support.html", langs: PRESS_LANGS, meta: doc.meta, campaign: `site-support-${lang}`, style: SUPPORT_STYLE, script,
+    main: `<main class="legal-page">
+  <h1>${doc.title}</h1>
+  <p class="legal-desc">${esc(doc.desc)}</p>
+
+  <div class="sp-block" id="sp-live" hidden>
+    <div class="sp-goal-head"><span>${esc(live.goal)}</span><span class="sp-pct" id="sp-pct"></span></div>
+    <div class="sp-bar" aria-hidden="true"><span id="sp-bar"></span></div>
+    <div class="sp-stage" id="sp-stage"></div>
+    <div class="sp-note">${esc(live.stageNote)}</div>
+    <div class="sp-stats">
+      <div class="sp-stat"><b id="sp-donors"></b><span>${esc(live.donors)}</span></div>
+      <div class="sp-stat"><b id="sp-recurring"></b><span>${esc(live.recurring)}</span></div>
+      <div class="sp-stat"><b id="sp-users"></b><span>${esc(live.users)}</span></div>
+      <div class="sp-stat"><b id="sp-countries"></b><span>${esc(live.countries)}</span></div>
+    </div>
+    <div class="sp-latest" id="sp-latest"></div>
+    <div class="sp-note">${esc(live.updated)}</div>
+  </div>
+  <div class="sp-block" id="sp-offline" hidden><p>${esc(live.offline)}</p></div>
+
+  <div class="sp-block sp-static">
+    <h2>${esc(doc.how.t)}</h2>
+    <p>${esc(doc.how.b)}</p>
+    <a class="sp-cta" href="${storeLink(`site-support-${lang}`)}">${esc(doc.how.cta)}</a>
+  </div>
+
+  <div class="sp-block sp-static">
+    <h2>${esc(doc.costs.t)}</h2>
+    <table class="sp-table">
+${rows(doc.costs.rows)}
+    </table>
+    <p class="sp-note">${esc(doc.costs.note)}</p>
+  </div>
+
+  <div class="sp-block sp-static" id="kurumsal">
+    <h2>${esc(doc.sponsor.t)}</h2>
+    <p>${esc(doc.sponsor.b)}</p>
+    <table class="sp-table">
+${rows(doc.sponsor.units)}
+    </table>
+    <p class="sp-note">${esc(doc.sponsor.gets)}</p>
+    <p class="sp-note">${esc(doc.sponsor.rules)}</p>
+    <p>${esc(doc.sponsor.contact)} <a href="mailto:${SITE.email}">${SITE.email}</a></p>
+  </div>
+
+  <div class="sp-block sp-static">
+    <h2>${esc(doc.sponsor.listTitle)}</h2>
+    ${sponsors}
+  </div>
+  <div class="sp-toast" id="sp-toast" role="status" aria-live="polite"></div>
+</main>
+`,
+  });
 }
 
 /* -------------------------------------------------------------- city pages */
@@ -1872,6 +2037,8 @@ ${langs.map((l) => `    <xhtml:link rel="alternate" hreflang="${LANGS[l].htmlLan
 
   const pressUrl = (l) => SITE.origin + localUrl(l, "press.html");
   const press = PRESS_LANGS.map((l) => block(pressUrl(l), PRESS_LANGS, pressUrl, "monthly", "0.4")).join("\n");
+  const supportUrl = (l) => SITE.origin + localUrl(l, "support.html");
+  const support = PRESS_LANGS.map((l) => block(supportUrl(l), PRESS_LANGS, supportUrl, "daily", "0.5")).join("\n");
 
   const cities = Object.entries(CITY_PAGES)
     .map(([id, { langs }]) => {
@@ -1893,6 +2060,7 @@ ${home}
 ${mf}
 ${legal}
 ${press}
+${support}
 ${hubs}
 ${fasts}
 ${cities}
@@ -2104,6 +2272,7 @@ function main() {
   }
 
   for (const lang of PRESS_LANGS) write(path.join(LANGS[lang].dir, "press.html"), pressPage(lang));
+  for (const lang of PRESS_LANGS) write(path.join(LANGS[lang].dir, "support.html"), supportPage(lang));
 
   for (const [id, { langs }] of Object.entries(CITY_PAGES)) {
     for (const lang of langs) write(path.join(LANGS[lang].dir, CITY_COPY[lang].seg, `${id}.html`), cityPage(id, lang));
