@@ -25,3 +25,6 @@ Then shipped (188b4ce): today's times + month table + time-bearing description b
 
 **Why:** the change only means something against these numbers.
 **How to apply:** from 2026-12-10 on, compare city-page CTR (Dubai, Lahore, Mecca at pos ~10) against the checkpoint, plus Türkiye position and `/en/` + `/ur/` CTR; check `/th/wela-lamat/` got indexed. Urdu copy was checked by a native speaker (2026-11-25); the Thai copy has not been.
+
+**API access (2026-12-10):** the Search Console API works from the terminal: `gcloud auth application-default print-access-token` (hakancelikdev@gmail.com, has the `webmasters` scope) + header `x-goog-user-project: vakitapp-10deb` (API enabled there). POST `https://searchconsole.googleapis.com/webmasters/v3/sites/sc-domain%3Ahakancelik.dev/searchAnalytics/query` with a page filter `contains vakit.hakancelik.dev`; `"scope":"generativeAi"` gives the AI Overviews / AI Mode share (no position, no query dimension).
+AI baseline 2026-05-18 → 12-09: 24 clicks / 681 impr / CTR 3.5% (whole site 95 / 9.8K / 1.0%); monthly clicks Sep 4 · Oct 4 · Nov 9 · Dec 1–9 6. Clicks come from language home pages (`/` 6, `/de/` 4, `/ar/` 3, `/ru/` 3); city pages ~absent from AI; `/en/` 106 AI impr, 0 clicks; Discover AI 0.
